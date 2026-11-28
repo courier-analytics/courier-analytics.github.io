@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-28": {
-      "generated_at": "2026-11-28T17:46:54.360722+00:00",
+      "generated_at": "2026-11-28T18:14:32.323758+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -267,7 +267,7 @@
                       "planned_start": "2026-11-28T08:00:00+03:00",
                       "planned_end": "2026-11-28T21:00:00+03:00",
                       "actual_start": "2026-11-28T00:00:00+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-28T19:00:00+03:00",
                       "status": "Вышел раньше на 8 часов",
                       "late_seconds": null,
                       "removed_at": null,
@@ -1112,10 +1112,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-28T21:00:00+03:00",
                       "planned_end": "2026-11-29T10:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-28T20:39:55+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1214,7 +1214,7 @@
                       "planned_start": "2026-11-28T08:00:00+03:00",
                       "planned_end": "2026-11-28T21:00:00+03:00",
                       "actual_start": "2026-11-28T00:00:00+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-28T19:00:00+03:00",
                       "status": "Вышел раньше на 8 часов",
                       "late_seconds": null,
                       "removed_at": null,
@@ -2368,7 +2368,7 @@
                       "planned_start": "2026-11-28T08:00:00+03:00",
                       "planned_end": "2026-11-28T21:00:00+03:00",
                       "actual_start": "2026-11-28T00:00:00+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-28T19:00:00+03:00",
                       "status": "Вышел раньше на 8 часов",
                       "late_seconds": null,
                       "removed_at": null,
@@ -2556,16 +2556,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 25.0,
-            "numerator": 8,
-            "denominator": 32,
+            "value": 27.27,
+            "numerator": 9,
+            "denominator": 33,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 8,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800136967",
@@ -2750,6 +2750,29 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800080693",
+                  "name": "Шарифов Хуршед Пулодович",
+                  "slots": [
+                    {
+                      "slot_id": "62559",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-28T21:00:00+03:00",
+                      "planned_end": "2026-11-29T10:00:00+03:00",
+                      "actual_start": "2026-11-28T20:39:55+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
@@ -2814,7 +2837,7 @@
                       "planned_start": "2026-11-28T08:00:00+03:00",
                       "planned_end": "2026-11-28T21:00:00+03:00",
                       "actual_start": "2026-11-28T00:00:00+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-28T19:00:00+03:00",
                       "status": "Вышел раньше на 8 часов",
                       "late_seconds": null,
                       "removed_at": null,
@@ -3378,7 +3401,7 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 3,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1800106928",
@@ -3397,6 +3420,29 @@
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799990068",
+                  "name": "Джобирзода Хошимджони Музафар",
+                  "slots": [
+                    {
+                      "slot_id": "62552",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-28T08:00:00+03:00",
+                      "planned_end": "2026-11-28T21:00:00+03:00",
+                      "actual_start": "2026-11-28T00:00:00+03:00",
+                      "actual_end": "2026-11-28T19:00:00+03:00",
+                      "status": "Вышел раньше на 8 часов",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
@@ -3453,7 +3499,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 23,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -3495,29 +3541,6 @@
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1799990068",
-                  "name": "Джобирзода Хошимджони Музафар",
-                  "slots": [
-                    {
-                      "slot_id": "62552",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-28T08:00:00+03:00",
-                      "planned_end": "2026-11-28T21:00:00+03:00",
-                      "actual_start": "2026-11-28T00:00:00+03:00",
-                      "actual_end": null,
-                      "status": "Вышел раньше на 8 часов",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
