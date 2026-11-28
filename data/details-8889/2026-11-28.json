@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-28": {
-      "generated_at": "2026-11-28T15:46:27.598840+00:00",
+      "generated_at": "2026-11-28T16:13:21.169700+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -984,10 +984,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-28T18:30:00+03:00",
                       "planned_end": "2026-11-29T09:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-28T18:46:54+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 1014,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1021,7 +1021,7 @@
                       "planned_end": "2026-11-29T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -1645,7 +1645,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 4,
+              "count": 5,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1738,13 +1738,7 @@
                       "shift_end_source_date": null
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "title": "Ожидаются",
-              "count": 1,
-              "couriers": [
+                },
                 {
                   "courier_id": "1800094891",
                   "name": "Тухлиев Достон Зоир Угли",
@@ -1757,7 +1751,7 @@
                       "planned_end": "2026-11-29T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -1769,6 +1763,11 @@
                   ]
                 }
               ]
+            },
+            {
+              "title": "Ожидаются",
+              "count": 0,
+              "couriers": []
             },
             {
               "title": "Нет подтверждённых данных",
@@ -2487,16 +2486,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 20.69,
-            "numerator": 6,
-            "denominator": 29,
+            "value": 23.33,
+            "numerator": 7,
+            "denominator": 30,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 6,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1800136967",
@@ -2558,6 +2557,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 15 минут",
                       "late_seconds": 943,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800134731",
+                  "name": "Норзикулов Озоджон Хасан Угли",
+                  "slots": [
+                    {
+                      "slot_id": "92989",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-28T18:30:00+03:00",
+                      "planned_end": "2026-11-29T09:00:00+03:00",
+                      "actual_start": "2026-11-28T18:46:54+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 1014,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
