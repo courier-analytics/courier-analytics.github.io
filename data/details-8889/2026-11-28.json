@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-28": {
-      "generated_at": "2026-11-28T21:51:15.926728+00:00",
+      "generated_at": "2026-11-28T22:17:20.348088+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -359,7 +359,7 @@
                       "planned_start": "2026-11-28T08:00:00+03:00",
                       "planned_end": "2026-11-28T21:00:00+03:00",
                       "actual_start": "2026-11-28T12:40:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-28T22:45:00+03:00",
                       "status": "Опоздал на 4 часа 40 мин",
                       "late_seconds": 16823,
                       "removed_at": null,
@@ -1514,7 +1514,7 @@
                       "planned_start": "2026-11-28T08:00:00+03:00",
                       "planned_end": "2026-11-28T21:00:00+03:00",
                       "actual_start": "2026-11-28T12:40:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-28T22:45:00+03:00",
                       "status": "Опоздал на 4 часа 40 мин",
                       "late_seconds": 16823,
                       "removed_at": null,
@@ -2201,7 +2201,7 @@
                       "planned_start": "2026-11-28T08:00:00+03:00",
                       "planned_end": "2026-11-28T21:00:00+03:00",
                       "actual_start": "2026-11-28T12:40:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-28T22:45:00+03:00",
                       "status": "Опоздал на 4 часа 40 мин",
                       "late_seconds": 16823,
                       "removed_at": null,
@@ -3159,7 +3159,7 @@
                       "planned_start": "2026-11-28T08:00:00+03:00",
                       "planned_end": "2026-11-28T21:00:00+03:00",
                       "actual_start": "2026-11-28T12:40:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-28T22:45:00+03:00",
                       "status": "Опоздал на 4 часа 40 мин",
                       "late_seconds": 16823,
                       "removed_at": null,
@@ -3389,13 +3389,13 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "completion_history_incomplete",
+            "reason": "shift_end_or_final_status_missing",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 10,
+              "count": 11,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -3526,6 +3526,29 @@
                       "actual_end": "2026-11-28T14:06:27+03:00",
                       "status": "Опоздал на 1 час 46 мин",
                       "late_seconds": 6369,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800130881",
+                  "name": "Норкобилов Фазлиддин Михлибой",
+                  "slots": [
+                    {
+                      "slot_id": "62552",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-28T08:00:00+03:00",
+                      "planned_end": "2026-11-28T21:00:00+03:00",
+                      "actual_start": "2026-11-28T12:40:23+03:00",
+                      "actual_end": "2026-11-28T22:45:00+03:00",
+                      "status": "Опоздал на 4 часа 40 мин",
+                      "late_seconds": 16823,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -3821,7 +3844,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 10,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800017327",
@@ -3952,29 +3975,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 23 мин",
                       "late_seconds": 5022,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800130881",
-                  "name": "Норкобилов Фазлиддин Михлибой",
-                  "slots": [
-                    {
-                      "slot_id": "62552",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-28T08:00:00+03:00",
-                      "planned_end": "2026-11-28T21:00:00+03:00",
-                      "actual_start": "2026-11-28T12:40:23+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 4 часа 40 мин",
-                      "late_seconds": 16823,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
