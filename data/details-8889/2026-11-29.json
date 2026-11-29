@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-29": {
-      "generated_at": "2026-11-29T06:37:00.871149+00:00",
+      "generated_at": "2026-11-29T07:01:24.645214+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -183,10 +183,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T08:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T09:33:18+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 1 час 33 мин",
+                      "late_seconds": 5598,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1025,8 +1025,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 42.42,
-            "numerator": 14,
+            "value": 45.45,
+            "numerator": 15,
             "denominator": 33,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -1034,8 +1034,31 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 14,
+              "count": 15,
               "couriers": [
+                {
+                  "courier_id": "1800134558",
+                  "name": "Абдугаффоров Саламшох Абдусаторович",
+                  "slots": [
+                    {
+                      "slot_id": "62563",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T08:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:33:18+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 33 мин",
+                      "late_seconds": 5598,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800116805",
                   "name": "Алиджонзода Хусейн",
@@ -1362,31 +1385,8 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 8,
+              "count": 7,
               "couriers": [
-                {
-                  "courier_id": "1800134558",
-                  "name": "Абдугаффоров Саламшох Абдусаторович",
-                  "slots": [
-                    {
-                      "slot_id": "62563",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T08:00:00+03:00",
-                      "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800108273",
                   "name": "Александров Александр Алексеевич",
@@ -1843,17 +1843,40 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 28.57,
-            "numerator": 4,
-            "denominator": 14,
+            "value": 33.33,
+            "numerator": 5,
+            "denominator": 15,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 4,
+              "count": 5,
               "couriers": [
+                {
+                  "courier_id": "1800134558",
+                  "name": "Абдугаффоров Саламшох Абдусаторович",
+                  "slots": [
+                    {
+                      "slot_id": "62563",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T08:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:33:18+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 33 мин",
+                      "late_seconds": 5598,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800133631",
                   "name": "Камолов Саидмурод Меликмуродович",
@@ -2195,9 +2218,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 6.67,
+            "value": 6.25,
             "numerator": 1,
-            "denominator": 15,
+            "denominator": 16,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -2233,8 +2256,31 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 14,
+              "count": 15,
               "couriers": [
+                {
+                  "courier_id": "1800134558",
+                  "name": "Абдугаффоров Саламшох Абдусаторович",
+                  "slots": [
+                    {
+                      "slot_id": "62563",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T08:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:33:18+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 33 мин",
+                      "late_seconds": 5598,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800116805",
                   "name": "Алиджонзода Хусейн",
@@ -2584,8 +2630,31 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 15,
+              "count": 16,
               "couriers": [
+                {
+                  "courier_id": "1800134558",
+                  "name": "Абдугаффоров Саламшох Абдусаторович",
+                  "slots": [
+                    {
+                      "slot_id": "62563",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T08:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:33:18+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 33 мин",
+                      "late_seconds": 5598,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800116805",
                   "name": "Алиджонзода Хусейн",
