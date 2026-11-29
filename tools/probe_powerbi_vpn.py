@@ -129,6 +129,18 @@ def main():
         raise ValueError('Secondary account supports only login verification and read-only pools')
     if os.geteuid() != 0:
         raise ValueError('Run on the VPS as root')
+    if args.onec_login or args.onec_probe or args.onec_route_check or address=='10.210.254.19':
+        from onec_load_control import Paused
+        from onec_session_client import request as session_request
+        try:
+            if args.onec_attendance_case:
+                session_request({'kind':'attendance','case_id':args.onec_attendance_case,'mode':args.onec_attendance_mode})
+            elif args.onec_login and args.onec_pool_id and args.onec_courier_name and not any((args.onec_save_login,args.onec_replace_login,args.onec_inspect_ui,args.onec_inspect_roster,args.onec_test_decrement_zhukov)):
+                session_request({'kind':'pool','courier_id':args.onec_pool_id,'name':args.onec_courier_name,'shop':args.onec_courier_shop})
+            else:raise Paused('Legacy 1C probing and isolated logins disabled')
+            print('Governed 1C session task completed',flush=True);return 0
+        except Paused:
+            print('1C access paused or budget unavailable; no browser or VPN started',flush=True);return 75
     if args.preflight:
         if not args.collect_medical:
             raise ValueError('--preflight requires --collect-medical')
@@ -145,44 +157,10 @@ def main():
     if args.save_login:
         from powerbi_access import save_credentials
         save_credentials(replace=args.replace_login)
-    if args.onec_login:
-        try:
-            import playwright.sync_api
-        except ImportError:
-            raise ValueError('Install the dedicated 1C browser runtime and run with its Python')
-        from onec_browser import save_credentials, load_credentials
-        if args.onec_save_login or args.onec_replace_login:
-            save_credentials(replace=args.onec_replace_login)
-        if args.onec_account=='secondary':
-            from onec_accounts import secondary_credentials
-            load_credentials(secondary_credentials())
-        else:load_credentials()
     from corporate_vpn_session import session
     from shared_vpn_resource import VPNBusy
     try:
         with session(config,[address],seconds=240,wait=0 if args.onec_login else 120) as folder:
-            if args.onec_route_check:
-                from onec_route_check import check
-                from powerbi_access import corporate_interface
-                return 0 if check(interface=corporate_interface(address)) else 1
-            if args.onec_login:
-                from onec_browser import check_login
-                from playwright.sync_api import Error as BrowserError
-                try:
-                    account_options={}
-                    if args.onec_account=='secondary':
-                        account_options={'credentials_path':secondary_credentials(),'private':Path('/opt/courier-analytics/private/onec-secondary')}
-                    return 0 if check_login(address, inspect_ui=args.onec_inspect_ui,
-                                           inspect_roster=args.onec_inspect_roster,
-                                           inspect_courier=(args.onec_courier_shop,args.onec_courier_name) if args.onec_courier_name else None,
-                                           decrement_test=args.onec_test_decrement_zhukov,
-                                           pool_identity=args.onec_pool_id,
-                                           attendance_task=(args.onec_attendance_case,args.onec_attendance_mode) if args.onec_attendance_case else None, **account_options) else 1
-                except BrowserError:
-                    raise ValueError('1C browser operation failed; private details hidden') from None
-            if args.onec_probe:
-                from onec_access import inspect_page
-                return 0 if inspect_page(address, folder, assets=args.onec_assets) else 1
             results = [probe(address, scheme, path, folder) for scheme, path in
                        [('http', '/reports/'), ('http', REPORT_PATH),
                         ('http', '/reports/api/v2.0/PowerBIReports'), ('https', '/reports/')]]

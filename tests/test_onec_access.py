@@ -11,6 +11,11 @@ from onec_access import inspect_page
 
 
 class OneCEntryTests(unittest.TestCase):
+    def setUp(self):
+        # Exercise archived parsing/transport logic with mocked HTTP only.
+        bypass=patch('onec_access.deny_legacy',return_value=None)
+        bypass.start();self.addCleanup(bypass.stop)
+
     def test_static_resource_paths_do_not_allow_api_calls_or_other_hosts(self):
         from onec_access import asset_path
         self.assertEqual(asset_path('scripts/mod_auth.js?sysver=8.3.24'),

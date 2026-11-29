@@ -498,7 +498,9 @@ def save_failure_interface(page, private, stage):
             if os.path.exists(name):os.unlink(name)
 
 
-def check_login(address, private=Path('/opt/courier-analytics/private'), local_mac=False, comparison_credentials=None, sync_vps=False, inspect_ui=False, inspect_roster=False, inspect_courier=None, decrement_test=False, attendance_task=None, pool_identity=None, credentials_path=None):
+def check_login(address, private=Path('/opt/courier-analytics/private'), local_mac=False, comparison_credentials=None, sync_vps=False, inspect_ui=False, inspect_roster=False, inspect_courier=None, decrement_test=False, attendance_task=None, pool_identity=None, credentials_path=None, session_handler=None, governor=None):
+    if session_handler is None or governor is None:
+        raise ValueError('Isolated 1C browser launches disabled; use the governed session service')
     from playwright.sync_api import sync_playwright, TimeoutError as BrowserTimeout
     if local_mac and (sys.platform != 'darwin' or address != '10.210.254.19'):
         raise ValueError('Local comparison requires the authorized Mac and fixed 1C address')
@@ -539,10 +541,25 @@ def check_login(address, private=Path('/opt/courier-analytics/private'), local_m
             except (ValueError, OSError):
                 route.abort()
                 return
+            if governor is not None:
+                try:governor.before_request(id(route.request))
+                except Exception:
+                    route.abort();return
             route.continue_()
         if not local_mac:
             context.route('**/*', route_request)
             context.route_web_socket('**/*', lambda websocket: websocket.close())
+        if governor is not None:
+            context.on('requestfinished',lambda request:governor.finished(id(request)))
+            def failed_request(request):
+                governor.finished(id(request))
+                try:governor.trip('network_failure')
+                except RuntimeError:pass
+            context.on('requestfailed',failed_request)
+            def governed_response(response):
+                try:governor.response(response.status)
+                except RuntimeError:pass
+            context.on('response',governed_response)
         page = context.new_page()
         result['login_failures'] = []
         def dialog_received(dialog):
@@ -596,6 +613,8 @@ def check_login(address, private=Path('/opt/courier-analytics/private'), local_m
             result['authenticated'] = result['authenticated'] and not (
                 result['two_factor_required'] or result['password_change_required'])
             if result['authenticated']:
+                if governor is not None:governor.authenticated=True
+                if session_handler is not None:session_handler(page,private)
                 result['login_failures'] = []
                 if inspect_ui:
                     interface = capture_interface(page, private, inspect_roster=inspect_roster, status=result)

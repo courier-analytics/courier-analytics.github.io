@@ -11,6 +11,11 @@ from onec_route_check import check
 
 
 class OneCRouteTests(unittest.TestCase):
+    def setUp(self):
+        # Exercise archived parsing/transport logic with mocked HTTP only.
+        bypass=patch('onec_route_check.deny_legacy',return_value=None)
+        bypass.start();self.addCleanup(bypass.stop)
+
     @patch('onec_route_check.subprocess.run')
     def test_compare_uses_no_credentials_and_emits_only_safe_shapes(self, run):
         def reply(cmd, **kwargs):

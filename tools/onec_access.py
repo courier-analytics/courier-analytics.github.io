@@ -11,6 +11,7 @@ from urllib.parse import urlsplit, urljoin
 
 from powerbi_access import corporate_interface
 from prepare_openvpn import private_write
+from onec_load_control import deny_legacy
 from probe_powerbi_vpn import private_address, response_metadata
 
 HOST = 'couriers.int.vkusvill.ru'
@@ -52,6 +53,7 @@ def asset_path(value, parent=PATH):
 
 
 def collect_assets(address, interface, folder, private, page):
+    deny_legacy()
     version = re.search(r'var\s+VERSION\s*=\s*["\']([0-9.]{1,40})["\']', page)
     if not version:
         raise ValueError('1C version missing from entry page')
@@ -106,6 +108,7 @@ def collect_assets(address, interface, folder, private, page):
 
 
 def inspect_page(address, folder, private=Path('/opt/courier-analytics/private'), assets=False):
+    deny_legacy()
     address = private_address(address)
     interface = corporate_interface(address)
     headers, body = folder/'onec-headers', folder/'onec-page'

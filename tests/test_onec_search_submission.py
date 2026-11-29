@@ -16,7 +16,7 @@ class Search(unittest.TestCase):
   clear_known_list_filters(page);control.click.assert_not_called()
  def test_search_commits_then_checks_exact_shop_and_query(self):
   page=Mock();search=Mock();point=Mock()
-  search.get_attribute.return_value='form0_ПолеПоиска_i0';search.input_value.return_value='123';point.input_value.return_value='8889'
+  search.get_attribute.return_value='form0_ПолеПоиска_i0';search.input_value.side_effect=['','123'];point.input_value.return_value='8889'
   submit_scoped_search(page,search,point,'123',8889)
   self.assertEqual([c.args[0] for c in search.press.call_args_list][-2:],['Enter','Tab'])
   self.assertEqual(page.wait_for_function.call_args.kwargs['arg'],{'search':'form0_ПолеПоиска_i0','query':'123','shop':'8889'})
@@ -31,3 +31,9 @@ class Search(unittest.TestCase):
   self.assertEqual(page.wait_for_function.call_args.kwargs['arg']['shop'],'')
   point.input_value.return_value='8889'
   with self.assertRaises(ValueError):submit_scoped_search(page,search,point,'1800050823',None)
+
+ def test_same_query_does_not_resubmit_the_list(self):
+  page=Mock();search=Mock();point=Mock()
+  search.input_value.return_value='1800050823';point.input_value.return_value=''
+  submit_scoped_search(page,search,point,'1800050823',None)
+  search.fill.assert_not_called();search.press.assert_not_called()

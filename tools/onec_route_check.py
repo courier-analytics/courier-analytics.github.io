@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
+from onec_load_control import deny_legacy
 
 HOST = 'couriers.int.vkusvill.ru'
 BASE = '/couriers/ru_RU/'
@@ -12,6 +13,7 @@ ADDRESS = '10.210.254.19'
 
 
 def check(interface=None):
+    deny_legacy()
     result = {'host': HOST, 'target_address': ADDRESS, 'requests': []}
     with tempfile.TemporaryDirectory(prefix='onec-route-') as directory:
         folder = Path(directory)
@@ -70,5 +72,5 @@ def check(interface=None):
 if __name__ == '__main__':
     try:
         raise SystemExit(0 if check() else 1)
-    except (ValueError, OSError, subprocess.SubprocessError):
+    except (ValueError, RuntimeError, OSError, subprocess.SubprocessError):
         raise SystemExit('1C route comparison failed; response details hidden.')

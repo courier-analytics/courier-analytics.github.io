@@ -130,8 +130,8 @@ def clear_known_list_filters(page):
 
 def submit_scoped_search(page,search,point,query,shop):
     scope='' if shop is None else str(shop)
-    search.click();search.press('Control+A');search.press('Backspace')
-    search.press_sequentially(query,delay=40);search.press('Enter');search.press('Tab')
+    if search.input_value().strip()!=query:
+        search.fill(query);search.press('Enter');search.press('Tab')
     # Reacquire/check controls after the native callback; never trust only the
     # text typed into a still-pending editor.
     page.wait_for_function('(args)=>{const q=document.getElementById(args.search);const p=document.getElementById("form0_НомерТочки_i0");return q&&p&&!q.disabled&&q.value.trim()===args.query&&p.value.trim()===args.shop}',arg={'search':search.get_attribute('id'),'query':query,'shop':scope},timeout=10000)
@@ -146,9 +146,10 @@ def inspect(page,private,shop,name,expected_id=None):
     status={'shop_id':shop,'requested_name':name,'read_only':True,'record_edited':False,
             'card_opened':False,'limit_verified':False,'stage':'navigation'}
     try:
-        stopped=open_roster_navigation(page)
-        if stopped:raise ValueError('Courier navigation not available')
         grid=page.locator('[id="grid_form0_Список"]')
+        if not grid.is_visible():
+            stopped=open_roster_navigation(page)
+            if stopped:raise ValueError('Courier navigation not available')
         grid.wait_for(state='visible',timeout=20000)
         status['stage']='list_filters'
         # Disable only known list filters; this never changes a courier setting.
@@ -156,34 +157,31 @@ def inspect(page,private,shop,name,expected_id=None):
         _choice(page,'form0_Служба',('','Без отбора','No filter','Without filter'))
         point=page.locator('[id="form0_НомерТочки_i0"]')
         point.wait_for(state='visible',timeout=10000)
-        point.click();point.press('Control+A');point.press('Backspace');point.press_sequentially(str(shop),delay=80)
-        point.press('Enter');point.press('Tab');page.wait_for_timeout(3000)
-        if point.input_value().strip()!=str(shop):raise ValueError('Courier shop filter not retained')
-        status['stage']='verify_list_filters'
-        clear_known_list_filters(page)
-        if point.input_value().strip()!=str(shop):raise ValueError('Courier shop filter not retained')
-        status['stage']='exact_name_search'
-        search,identity=_search_field(page)
-        status['search_control']=identity
-        status['stage']='enter_exact_name'
-        submit_scoped_search(page,search,point,name,shop)
-        status['stage']='verify_search_results'
-        try:
-            second,candidate=wait_for_courier_result(page,name,expected_id)
-        except ValueError:
-            if not expected_id:raise
-            status['stage']='verify_id_search'
-            # Exact ID lookup must not inherit the DS list restriction.
-            point.click();point.press('Control+A');point.press('Backspace')
-            point.press('Enter');point.press('Tab')
+        if expected_id:
+            if point.input_value().strip():
+                point.fill('');point.press('Enter');point.press('Tab')
             page.wait_for_function('()=>{const p=document.getElementById("form0_НомерТочки_i0");return p&&!p.disabled&&p.value.trim()===""}',timeout=10000)
             clear_known_list_filters(page)
-            status['id_search_shop_filter']='cleared'
+            search,identity=_search_field(page);status['search_control']=identity
+            status['stage']='verify_id_search';status['id_search_shop_filter']='cleared'
             submit_scoped_search(page,search,point,expected_id,None)
             try:second,candidate=wait_for_courier_result(page,name,expected_id)
             except ValueError as error:
-                status['search_failure']=str(error)
-                raise
+                status['search_failure']=str(error);raise
+        else:
+            point.click();point.press('Control+A');point.press('Backspace');point.press_sequentially(str(shop),delay=80)
+            point.press('Enter');point.press('Tab');page.wait_for_timeout(3000)
+            if point.input_value().strip()!=str(shop):raise ValueError('Courier shop filter not retained')
+            status['stage']='verify_list_filters'
+            clear_known_list_filters(page)
+            if point.input_value().strip()!=str(shop):raise ValueError('Courier shop filter not retained')
+            status['stage']='exact_name_search'
+            search,identity=_search_field(page)
+            status['search_control']=identity
+            status['stage']='enter_exact_name'
+            submit_scoped_search(page,search,point,name,shop)
+            status['stage']='verify_search_results'
+            second,candidate=wait_for_courier_result(page,name,expected_id)
         status['candidate']=candidate
         status['visible_results']=len(second['rows'])
         status['list_completeness_verified']=False
