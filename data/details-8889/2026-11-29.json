@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-29": {
-      "generated_at": "2026-11-29T08:14:48.059032+00:00",
+      "generated_at": "2026-11-29T08:49:26.836173+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,9 +18,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 72.0,
-            "numerator": 36,
-            "denominator": 50,
+            "value": 73.58,
+            "numerator": 39,
+            "denominator": 53,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -170,8 +170,8 @@
               "planned_start": "2026-11-29T08:00:00+03:00",
               "planned_end": "2026-11-29T20:00:00+03:00",
               "capacity": 7,
-              "occupied": 4,
-              "free": 3,
+              "occupied": 5,
+              "free": 2,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -187,6 +187,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 33 мин",
                       "late_seconds": 5598,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800136967",
+                  "name": "Амонуллоев Абубакр Маликович",
+                  "slots": [
+                    {
+                      "slot_id": "62563",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T08:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -781,6 +804,64 @@
                       "actual_end": null,
                       "status": "Вышел раньше на 52 минуты",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slot_id": "114673",
+              "scope": "8889ДС_ЛиповыйПарк1",
+              "slot_type": "limited",
+              "planned_start": "2026-11-29T12:00:00+03:00",
+              "planned_end": "2026-11-29T21:00:00+03:00",
+              "capacity": 3,
+              "occupied": 2,
+              "free": 1,
+              "couriers": [
+                {
+                  "courier_id": "1799892159",
+                  "name": "Исмайлов Илхам Айдын Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "114673",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T12:00:00+03:00",
+                      "planned_end": "2026-11-29T21:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800035484",
+                  "name": "Мохамед Карим Мохамед Габер",
+                  "slots": [
+                    {
+                      "slot_id": "114673",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T12:00:00+03:00",
+                      "planned_end": "2026-11-29T21:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2959,7 +3040,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
