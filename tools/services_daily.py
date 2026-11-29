@@ -1,5 +1,5 @@
 """Three bounded daily aggregate queries to Superset; never touches 1C or Telegram."""
-import json,math,time
+import json,math,re,time
 from datetime import date,datetime,timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -33,8 +33,9 @@ def query(shop,first,end,day_expression):
     return {'datasource':{'id':3035,'type':'table'},'force':False,'result_format':'json','result_type':'full','queries':[{
         'columns':['shopno',{'expressionType':'SQL','sqlExpression':'toString('+day_expression+')','label':'report_day'}],
         'metrics':list(METRICS),'filters':[{'col':'shopno','op':'IN','val':[shop]},
-          {'col':'delivery_type_group','op':'IN','val':['Курьеры','Такси']}],
-        'time_range':'No filter','row_limit':32,'is_timeseries':False,'orderby':[],
+          {'col':'delivery_type_group','op':'IN','val':['Курьеры','Такси']},
+          {'col':'date_supply','op':'TEMPORAL_RANGE','val':first+'T00:00:00 : '+end+'T00:00:00'}],
+        'granularity':'date_supply','time_range':first+'T00:00:00 : '+end+'T00:00:00','row_limit':32,'is_timeseries':False,'orderby':[],
         'extras':{'where':day_expression+" >= toDate('"+first+"') AND "+day_expression+" < toDate('"+end+"')",'having':''},'post_processing':[]}]}
 
 
@@ -57,8 +58,11 @@ def normalize(rows,shop,first,end):
             item[key]=value
         if item['qty_orders_delivered'] is None or item['qty_couriers'] is None:
             raise ValueError('Source day has no confirmed delivery/courier counts')
+        if item['qty_orders_delivered']>0 and any(item[key] is None for key in METRICS[2:]):
+            raise ValueError('Delivered day has unconfirmed service metrics')
         result[day]=item
-    return [result.get(day,{'date':day,**{key:None for key in METRICS},'source_missing':True}) for day in calendar]
+    if set(result)!=set(calendar):raise ValueError('Daily period incomplete: '+str(len(result))+'/'+str(len(calendar))+' days; report blocked')
+    return [result[day] for day in calendar]
 
 
 def collect(opener,token,first,end):
@@ -67,6 +71,9 @@ def collect(opener,token,first,end):
     print('Daily metrics metadata HTTP: '+str(code),flush=True)
     if code!=200 or not isinstance(data,dict) or not isinstance(data.get('result'),dict):raise ValueError('Source metadata unavailable')
     grain=expression(data['result']);reports=[]
+    folder=ROOT/(first+'_'+end);folder.mkdir(mode=0o700,parents=True,exist_ok=True)
+    source_sql=str(data['result'].get('sql') or '')
+    diagnostic={'from':first,'to_exclusive':end,'source_time_templates':sorted(set(re.findall(r'get_time_filter|get_filters|filter_values|from_dttm|to_dttm',source_sql))),'queries':[]}
     for shop in SHOPS:
         code,data=chart_data(opener,token,query(shop,first,end,grain))
         print('Daily aggregate HTTP: DS '+str(shop)+'; status='+str(code),flush=True)
@@ -74,7 +81,14 @@ def collect(opener,token,first,end):
         if code!=200 or not isinstance(blocks,list) or len(blocks)!=1:raise ValueError('Daily aggregate query not confirmed')
         block=blocks[0]
         if block.get('error') or block.get('status') not in ('success',None) or not isinstance(block.get('data'),list):raise ValueError('Daily source incomplete')
-        reports.append({'shop':shop,'rows':normalize(block['data'],shop,first,end)})
+        returned=sorted({r.get('report_day') for r in block['data'] if isinstance(r.get('report_day'),str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}',r['report_day'])})
+        print('Daily returned dates: DS '+str(shop)+'; '+json.dumps(returned),flush=True)
+        diagnostic['queries'].append({'shop':shop,'http_status':code,'returned_dates':returned,'sql_dates':sorted(set(re.findall(r'20[0-9]{2}-[0-9]{2}-[0-9]{2}',str(block.get('query') or ''))))})
+        private_write(folder/'source-diagnostic.json',json.dumps(diagnostic,indent=2))
+        try:verified=normalize(block['data'],shop,first,end)
+        except ValueError as error:
+            print('Daily data blocked: DS '+str(shop)+'; '+str(error),flush=True);raise
+        reports.append({'shop':shop,'rows':verified})
         print('Daily aggregate verified: DS '+str(shop)+'; rows='+str(len(block['data'])),flush=True)
         if shop!=SHOPS[-1]:time.sleep(2)
     payload={'from':first,'to_exclusive':end,'source_dataset':3035,'delivery_types':['Курьеры','Такси'],
