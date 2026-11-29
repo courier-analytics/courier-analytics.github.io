@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-29": {
-      "generated_at": "2026-11-29T15:22:44.323756+00:00",
+      "generated_at": "2026-11-29T15:47:25.170750+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 73.58,
-            "numerator": 39,
+            "value": 75.47,
+            "numerator": 40,
             "denominator": 53,
             "reason": null,
             "basis": "limited_slot_places"
@@ -1009,10 +1009,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T18:30:00+03:00",
                       "planned_end": "2026-11-30T09:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T18:20:58+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1066,9 +1066,33 @@
               "planned_start": "2026-11-29T20:00:00+03:00",
               "planned_end": "2026-11-30T09:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1699900182",
+                  "name": "Идирисов Исмаил Бадурудинович",
+                  "slots": [
+                    {
+                      "slot_id": "62568",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T20:00:00+03:00",
+                      "planned_end": "2026-11-30T09:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "62569",
@@ -1129,8 +1153,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 72.73,
-            "numerator": 24,
+            "value": 75.76,
+            "numerator": 25,
             "denominator": 33,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -1138,7 +1162,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 24,
+              "count": 25,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1246,6 +1270,29 @@
                       "actual_end": "2026-11-29T17:51:34+03:00",
                       "status": "Опоздал на 1 час 49 мин",
                       "late_seconds": 6565,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799970585",
+                  "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "92988",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T18:30:00+03:00",
+                      "planned_end": "2026-11-30T09:00:00+03:00",
+                      "actual_start": "2026-11-29T18:20:58+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1795,31 +1842,8 @@
             },
             {
               "title": "Ожидаются",
-              "count": 3,
+              "count": 2,
               "couriers": [
-                {
-                  "courier_id": "1799970585",
-                  "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
-                  "slots": [
-                    {
-                      "slot_id": "92988",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T18:30:00+03:00",
-                      "planned_end": "2026-11-30T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800130881",
                   "name": "Норкобилов Фазлиддин Михлибой",
@@ -1971,9 +1995,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 50.0,
+            "value": 48.0,
             "numerator": 12,
-            "denominator": 24,
+            "denominator": 25,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
@@ -2262,7 +2286,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 12,
+              "count": 13,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -2300,6 +2324,29 @@
                       "actual_start": "2026-11-29T17:28:58+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 31 минута",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799970585",
+                  "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "92988",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T18:30:00+03:00",
+                      "planned_end": "2026-11-30T09:00:00+03:00",
+                      "actual_start": "2026-11-29T18:20:58+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -2554,9 +2601,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 20.0,
+            "value": 19.35,
             "numerator": 6,
-            "denominator": 30,
+            "denominator": 31,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -2707,7 +2754,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 24,
+              "count": 25,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2815,6 +2862,29 @@
                       "actual_end": "2026-11-29T17:51:34+03:00",
                       "status": "Опоздал на 1 час 49 мин",
                       "late_seconds": 6565,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799970585",
+                  "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "92988",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T18:30:00+03:00",
+                      "planned_end": "2026-11-30T09:00:00+03:00",
+                      "actual_start": "2026-11-29T18:20:58+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
