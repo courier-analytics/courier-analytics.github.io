@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-11-29": {
-      "generated_at": "2026-11-29T16:38:03.886016+00:00",
+      "generated_at": "2026-11-29T17:23:36.102389+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -305,7 +305,7 @@
                       "planned_end": "2026-11-30T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -373,7 +373,7 @@
                       "planned_start": "2026-11-29T08:00:00+03:00",
                       "planned_end": "2026-11-29T16:00:00+03:00",
                       "actual_start": "2026-11-29T07:45:52+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-29T18:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -397,7 +397,7 @@
                       "planned_end": "2026-11-30T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -442,7 +442,7 @@
                       "planned_start": "2026-11-29T07:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
                       "actual_start": "2026-11-29T09:03:25+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-29T19:35:25+03:00",
                       "status": "Опоздал на 2 часа 3 мин",
                       "late_seconds": 7405,
                       "removed_at": null,
@@ -859,7 +859,7 @@
                       "planned_start": "2026-11-29T07:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
                       "actual_start": "2026-11-29T09:03:25+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-29T19:35:25+03:00",
                       "status": "Опоздал на 2 часа 3 мин",
                       "late_seconds": 7405,
                       "removed_at": null,
@@ -986,7 +986,7 @@
                       "planned_start": "2026-11-29T08:00:00+03:00",
                       "planned_end": "2026-11-29T16:00:00+03:00",
                       "actual_start": "2026-11-29T07:45:52+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-29T18:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1541,7 +1541,7 @@
                       "planned_end": "2026-11-30T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -1564,7 +1564,7 @@
                       "planned_end": "2026-11-30T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -1963,7 +1963,7 @@
                       "planned_start": "2026-11-29T08:00:00+03:00",
                       "planned_end": "2026-11-29T16:00:00+03:00",
                       "actual_start": "2026-11-29T07:45:52+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-29T18:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2163,11 +2163,6 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 0,
-              "couriers": []
-            },
-            {
-              "title": "Ожидаются",
               "count": 2,
               "couriers": [
                 {
@@ -2182,7 +2177,7 @@
                       "planned_end": "2026-11-30T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -2205,7 +2200,7 @@
                       "planned_end": "2026-11-30T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -2217,6 +2212,11 @@
                   ]
                 }
               ]
+            },
+            {
+              "title": "Ожидаются",
+              "count": 0,
+              "couriers": []
             },
             {
               "title": "Нет подтверждённых данных",
@@ -2655,7 +2655,7 @@
                       "planned_start": "2026-11-29T08:00:00+03:00",
                       "planned_end": "2026-11-29T16:00:00+03:00",
                       "actual_start": "2026-11-29T07:45:52+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-29T18:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2886,7 +2886,7 @@
                       "planned_start": "2026-11-29T07:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
                       "actual_start": "2026-11-29T09:03:25+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-29T19:35:25+03:00",
                       "status": "Опоздал на 2 часа 3 мин",
                       "late_seconds": 7405,
                       "removed_at": null,
@@ -3214,7 +3214,7 @@
                       "planned_start": "2026-11-29T08:00:00+03:00",
                       "planned_end": "2026-11-29T16:00:00+03:00",
                       "actual_start": "2026-11-29T07:45:52+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-29T18:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -3427,12 +3427,36 @@
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800085741",
+                  "name": "Прокофьев Алексей Денисович",
+                  "slots": [
+                    {
+                      "slot_id": "67025",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-29T08:00:00+03:00",
+                      "planned_end": "2026-11-29T16:00:00+03:00",
+                      "actual_start": "2026-11-29T07:45:52+03:00",
+                      "actual_end": "2026-11-29T18:00:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 3,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1799997420",
@@ -3448,6 +3472,29 @@
                       "actual_end": "2026-11-29T14:19:39+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800132979",
+                  "name": "Сайфуллоев Мухаммаджон Исомидинович",
+                  "slots": [
+                    {
+                      "slot_id": "67024",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:03:25+03:00",
+                      "actual_end": "2026-11-29T19:35:25+03:00",
+                      "status": "Опоздал на 2 часа 3 мин",
+                      "late_seconds": 7405,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -3507,7 +3554,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 23,
+              "count": 21,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -3832,29 +3879,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800085741",
-                  "name": "Прокофьев Алексей Денисович",
-                  "slots": [
-                    {
-                      "slot_id": "67025",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-29T08:00:00+03:00",
-                      "planned_end": "2026-11-29T16:00:00+03:00",
-                      "actual_start": "2026-11-29T07:45:52+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800100693",
                   "name": "Рустамжонов Юсуфжон Маруфжон Угли",
                   "slots": [
@@ -3868,29 +3892,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 31 минута",
                       "late_seconds": 1902,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800132979",
-                  "name": "Сайфуллоев Мухаммаджон Исомидинович",
-                  "slots": [
-                    {
-                      "slot_id": "67024",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-29T07:00:00+03:00",
-                      "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": "2026-11-29T09:03:25+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 2 часа 3 мин",
-                      "late_seconds": 7405,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
