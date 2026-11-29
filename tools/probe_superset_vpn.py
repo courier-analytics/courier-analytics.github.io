@@ -53,6 +53,7 @@ def wait_for_idle_vpn(seconds=0):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--wait-vpn',type=int,default=0,help='Wait up to 600 seconds for an existing VPN job, without stopping it')
+    parser.add_argument('--services-daily',nargs=2,metavar=('FROM','TO_EXCLUSIVE'),help='Daily native service metrics for DS5818/7745/5848; aggregates only')
     parser.add_argument('--ziz-services',nargs=2,metavar=('FROM','TO'),help='Distinct DS9107 ZIZ/service pairs for one or two calendar days')
     parser.add_argument('--pay-couriers',type=int,nargs='+',help='Private payroll type export for specified courier IDs')
     parser.add_argument('--staffing-shop',type=int,choices=(7745,8889,9107),help='Export one staffing shop instead of the default pair')
@@ -83,7 +84,7 @@ def main():
     from shared_vpn_resource import VPNBusy
     if not 0<=args.wait_vpn<=600:raise ValueError('VPN wait must be between 0 and 600 seconds')
     try:
-        with session(config,addresses,seconds=600 if args.collect_staffing else 120,wait=max(120,args.wait_vpn)):
+        with session(config,addresses,seconds=600 if args.collect_staffing else 450 if args.services_daily else 120,wait=max(120,args.wait_vpn)):
             probes = [health_probe(address) for address in addresses]
             for result in probes:
                 print(json.dumps(result), flush=True)
@@ -91,7 +92,7 @@ def main():
             print('Superset health: ' + ('PASSED' if success else 'not confirmed'))
             if success and args.check_login:
                 from superset_access import check_login
-                success = check_login(args.provider, args.inspect_datasets, args.inspect_matryoshka, args.matryoshka_history, args.collect_matryoshka, args.reconcile_matryoshka, args.collect_staffing, args.staffing_shop, args.pay_couriers, args.ziz_services, args.compare_order_ids, args.delivery_speed)
+                success = check_login(args.provider, args.inspect_datasets, args.inspect_matryoshka, args.matryoshka_history, args.collect_matryoshka, args.reconcile_matryoshka, args.collect_staffing, args.staffing_shop, args.pay_couriers, args.ziz_services, args.compare_order_ids, args.delivery_speed, args.services_daily)
                 print('Superset authentication: ' + ('PASSED' if success else 'not confirmed'))
             return 0 if success else 1
     except VPNBusy:

@@ -1,0 +1,53 @@
+import sys,tempfile,json,unittest
+from pathlib import Path
+from unittest.mock import patch
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
+from services_daily import query,normalize,expression,SHOPS,METRICS,collect
+from services_daily_render import render
+FIRST='2026-11-08';END='2026-11-29'
+def row(shop,day=FIRST):return {'shopno':shop,'report_day':day,'qty_orders_delivered':100,'qty_couriers':5,'share_collection_delay_all':.15,'share_all_0_sla_offline':.25,'avg_order_time':78.15}
+class DailyServices(unittest.TestCase):
+ def test_scope_is_daily_aggregates_and_native_metrics_not_order_export(self):
+  for shop in SHOPS:
+   payload=query(shop,FIRST,END,"toDate(date_supply, 'Europe/Moscow')")
+   self.assertFalse(payload['force']);item=payload['queries'][0]
+   self.assertEqual(item['metrics'],list(METRICS));self.assertEqual(item['row_limit'],32)
+   self.assertEqual(item['filters'][0]['val'],[shop]);self.assertEqual(item['filters'][1]['val'],['Курьеры','Такси'])
+   self.assertIn("< toDate('2026-11-29')",item['extras']['where'])
+   self.assertEqual(item['columns'][1]['label'],'report_day')
+ def test_missing_day_remains_unknown_and_bad_scope_is_rejected(self):
+  result=normalize([row(5818)],5818,FIRST,END)
+  self.assertEqual(len(result),21);self.assertIsNone(result[1]['qty_orders_delivered'])
+  self.assertTrue(result[1]['source_missing'])
+  for records in ([row(7745)],[row(5818),row(5818)],[{**row(5818),'avg_order_time':-1}],[{**row(5818),'share_all_0_sla_offline':25}]):
+   with self.assertRaises(ValueError):normalize(records,5818,FIRST,END)
+ def test_renderer_keeps_each_shop_separate_and_removes_hour_and_risk(self):
+  payload={'source_dataset':3035,'from':FIRST,'to_exclusive':END,'reports':[{'shop':s,'rows':normalize([row(s)],s,FIRST,END)} for s in SHOPS]}
+  for shop in SHOPS:
+   output=render(payload,shop)
+   self.assertIn('ДС '+str(shop),output);self.assertIn('78.15 мин',output);self.assertIn('15.0%',output)
+   self.assertEqual(output.count('<tr>'),22)
+   self.assertNotIn('За час',output);self.assertNotIn('риск',output.lower())
+   for other in set(SHOPS)-{shop}:self.assertNotIn('ДС '+str(other),output)
+ def test_metadata_type_and_native_metric_presence_are_verified(self):
+  schema={'columns':[{'column_name':c,'type':'DateTime' if c=='date_supply' else 'String'} for c in ('shopno','date_supply','delivery_type_group')], 'metrics':[{'metric_name':m} for m in METRICS]}
+  self.assertEqual(expression(schema),"toDate(date_supply, 'Europe/Moscow')")
+  schema['metrics']=[]
+  with self.assertRaises(ValueError):expression(schema)
+ def test_collection_uses_three_queries_and_writes_only_after_all_verified(self):
+  schema={'columns':[{'column_name':c,'type':'Date'} for c in ('shopno','date_supply','delivery_type_group')],'metrics':[{'metric_name':m} for m in METRICS]}
+  with tempfile.TemporaryDirectory() as folder,patch('services_daily.ROOT',Path(folder)),patch('services_daily.api',return_value=(200,{'result':schema})),patch('services_daily.time.sleep'),patch('services_daily.chart_data',side_effect=[(200,{'result':[{'data':[row(s)],'status':'success'}]}) for s in SHOPS]) as calls:
+   collect(None,'fixture',FIRST,END)
+   self.assertEqual(calls.call_count,3)
+   data=json.loads((Path(folder)/(FIRST+'_'+END)/'source.json').read_text())
+   self.assertEqual([r['shop'] for r in data['reports']],list(SHOPS))
+ def test_unknown_delivery_is_not_automatically_sent_twice(self):
+  import run_services_daily as run
+  with tempfile.TemporaryDirectory() as folder:
+   root=Path(folder);batch=root/'batch';batch.mkdir()
+   (batch/'source.json').write_text(json.dumps({'from':FIRST,'to_exclusive':END}))
+   for shop in SHOPS:(batch/('ds-'+str(shop)+'.png')).write_bytes(b'fixture')
+   with patch.object(run,'ROOT',root),patch('late_bot_group.load_token',return_value='fixture'),patch('late_bot_group.api',return_value={'id':-100123,'type':'supergroup'}),patch('send_services_photo.send',side_effect=[{'message_id':10},RuntimeError('unknown')]) as send:
+    with self.assertRaises(RuntimeError):run.deliver(batch,'https://t.me/c/123/4')
+    with self.assertRaises(RuntimeError):run.deliver(batch,'https://t.me/c/123/4')
+    self.assertEqual(send.call_count,2)
