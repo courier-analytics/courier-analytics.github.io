@@ -53103,7 +53103,7 @@
       }
     },
     "2026-11-22": {
-      "generated_at": "2026-11-29T02:10:28.126098+00:00",
+      "generated_at": "2026-11-29T07:04:27.765744+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -80556,7 +80556,7 @@
       }
     },
     "2026-11-28": {
-      "generated_at": "2026-11-29T06:56:49.163313+00:00",
+      "generated_at": "2026-11-29T07:21:03.878949+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -84615,7 +84615,7 @@
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-11-29T07:01:24.645214+00:00",
+      "generated_at": "2026-11-29T07:25:44.624816+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -84631,9 +84631,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 71.43,
-            "numerator": 35,
-            "denominator": 49,
+            "value": 72.0,
+            "numerator": 36,
+            "denominator": 50,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -84692,10 +84692,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T07:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T10:06:04+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 3 часа 6 мин",
+                      "late_seconds": 11164,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -85286,10 +85286,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T10:00:00+03:00",
                       "planned_end": "2026-11-29T23:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T09:06:33+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел раньше на 53 минуты",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -85311,7 +85311,7 @@
                       "planned_end": "2026-11-29T23:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -85332,10 +85332,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T10:00:00+03:00",
                       "planned_end": "2026-11-29T23:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T10:05:22+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Опоздал на 5 минут",
+                      "late_seconds": 322,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -85353,13 +85353,36 @@
               "slot_type": "limited",
               "planned_start": "2026-11-29T11:00:00+03:00",
               "planned_end": "2026-11-29T20:00:00+03:00",
-              "capacity": 1,
-              "occupied": 1,
+              "capacity": 2,
+              "occupied": 2,
               "free": 0,
               "couriers": [
                 {
                   "courier_id": "1800108759",
                   "name": "Белкин Дмитрий Алексеевич",
+                  "slots": [
+                    {
+                      "slot_id": "114568",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T11:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
                   "slots": [
                     {
                       "slot_id": "114568",
@@ -85638,8 +85661,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 45.45,
-            "numerator": 15,
+            "value": 54.55,
+            "numerator": 18,
             "denominator": 33,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -85647,7 +85670,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 15,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -85788,6 +85811,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800095811",
+                  "name": "Миронов Илья Сергеевич",
+                  "slots": [
+                    {
+                      "slot_id": "62566",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T09:06:33+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 53 минуты",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800095411",
+                  "name": "Некрасов Алексей Владимирович",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T10:06:04+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 6 мин",
+                      "late_seconds": 11164,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800098576",
                   "name": "Погор Степан Александрович",
                   "slots": [
@@ -85806,6 +85875,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-11-28. Исходное начало: 2026-11-29T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-11-28",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "62566",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T10:05:22+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 5 минут",
+                      "late_seconds": 322,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -86139,15 +86231,15 @@
                   ]
                 },
                 {
-                  "courier_id": "1800095411",
-                  "name": "Некрасов Алексей Владимирович",
+                  "courier_id": "1800099889",
+                  "name": "Олимов Абдуджамил Абдужалолович",
                   "slots": [
                     {
-                      "slot_id": "62562",
+                      "slot_id": "62566",
                       "slot_type": "limited",
                       "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T07:00:00+03:00",
-                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -86165,7 +86257,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 8,
+              "count": 5,
               "couriers": [
                 {
                   "courier_id": "1800120138",
@@ -86200,29 +86292,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T18:30:00+03:00",
                       "planned_end": "2026-11-30T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800095811",
-                  "name": "Миронов Илья Сергеевич",
-                  "slots": [
-                    {
-                      "slot_id": "62566",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T10:00:00+03:00",
-                      "planned_end": "2026-11-29T23:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -86286,52 +86355,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T21:00:00+03:00",
                       "planned_end": "2026-11-30T10:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800099889",
-                  "name": "Олимов Абдуджамил Абдужалолович",
-                  "slots": [
-                    {
-                      "slot_id": "62566",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T10:00:00+03:00",
-                      "planned_end": "2026-11-29T23:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800030975",
-                  "name": "Рузалиев Хайрулло Фатхуллоевич",
-                  "slots": [
-                    {
-                      "slot_id": "62566",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T10:00:00+03:00",
-                      "planned_end": "2026-11-29T23:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -86457,15 +86480,15 @@
         "planned_late": {
           "aggregate": {
             "value": 33.33,
-            "numerator": 5,
-            "denominator": 15,
+            "numerator": 6,
+            "denominator": 18,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -86504,6 +86527,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 58 минут",
                       "late_seconds": 3529,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800095411",
+                  "name": "Некрасов Алексей Владимирович",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T10:06:04+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 6 мин",
+                      "late_seconds": 11164,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -86586,7 +86632,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 10,
+              "count": 12,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -86681,6 +86727,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800095811",
+                  "name": "Миронов Илья Сергеевич",
+                  "slots": [
+                    {
+                      "slot_id": "62566",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T09:06:33+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 53 минуты",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800098576",
                   "name": "Погор Степан Александрович",
                   "slots": [
@@ -86699,6 +86768,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-11-28. Исходное начало: 2026-11-29T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-11-28",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "62566",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T10:05:22+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 5 минут",
+                      "late_seconds": 322,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -86831,9 +86923,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 6.25,
+            "value": 5.26,
             "numerator": 1,
-            "denominator": 16,
+            "denominator": 19,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -86869,7 +86961,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 15,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -87010,6 +87102,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800095811",
+                  "name": "Миронов Илья Сергеевич",
+                  "slots": [
+                    {
+                      "slot_id": "62566",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T09:06:33+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 53 минуты",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800095411",
+                  "name": "Некрасов Алексей Владимирович",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T10:06:04+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 6 мин",
+                      "late_seconds": 11164,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800098576",
                   "name": "Погор Степан Александрович",
                   "slots": [
@@ -87028,6 +87166,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-11-28. Исходное начало: 2026-11-29T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-11-28",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "62566",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T10:05:22+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 5 минут",
+                      "late_seconds": 322,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -87243,7 +87404,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 16,
+              "count": 19,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -87407,6 +87568,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800095811",
+                  "name": "Миронов Илья Сергеевич",
+                  "slots": [
+                    {
+                      "slot_id": "62566",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T09:06:33+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 53 минуты",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800095411",
+                  "name": "Некрасов Алексей Владимирович",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T10:06:04+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 6 мин",
+                      "late_seconds": 11164,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800098576",
                   "name": "Погор Степан Александрович",
                   "slots": [
@@ -87425,6 +87632,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-11-28. Исходное начало: 2026-11-29T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-11-28",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "62566",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T10:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T10:05:22+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 5 минут",
+                      "late_seconds": 322,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
