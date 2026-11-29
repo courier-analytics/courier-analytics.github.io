@@ -114827,7 +114827,7 @@
       }
     },
     "2026-11-22": {
-      "generated_at": "2026-11-29T09:18:59.509067+00:00",
+      "generated_at": "2026-11-29T10:24:27.984062+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -119134,7 +119134,7 @@
       }
     },
     "2026-11-23": {
-      "generated_at": "2026-11-29T09:14:02.977706+00:00",
+      "generated_at": "2026-11-29T10:19:09.551638+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -123908,7 +123908,7 @@
       }
     },
     "2026-11-24": {
-      "generated_at": "2026-11-29T09:09:32.536491+00:00",
+      "generated_at": "2026-11-29T10:13:47.173173+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -128824,7 +128824,7 @@
       }
     },
     "2026-11-25": {
-      "generated_at": "2026-11-29T09:04:28.480483+00:00",
+      "generated_at": "2026-11-29T10:08:27.482638+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -141889,7 +141889,7 @@
       }
     },
     "2026-11-28": {
-      "generated_at": "2026-11-29T09:50:15.581509+00:00",
+      "generated_at": "2026-11-29T10:33:54.006547+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -146233,20 +146233,20 @@
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-11-29T09:35:40.352167+00:00",
+      "generated_at": "2026-11-29T10:41:23.205297+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
-            "value": 64.1,
-            "numerator": 25,
-            "denominator": 39,
+            "value": 65.0,
+            "numerator": 26,
+            "denominator": 40,
             "reason": null,
             "basis": "onec_accessible_nonmobile_unique_couriers"
           },
           "groups": [
             {
               "title": "Записались",
-              "count": 25,
+              "count": 26,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -146469,6 +146469,29 @@
                       "actual_end": null,
                       "status": "Вышел раньше на 33 минуты",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "113812",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-29T11:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T13:06:09+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 6 мин",
+                      "late_seconds": 7569,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -146845,11 +146868,6 @@
                   "slots": []
                 },
                 {
-                  "courier_id": "1800121052",
-                  "name": "Маковский Иван Дмитриевич",
-                  "slots": []
-                },
-                {
                   "courier_id": "1800132243",
                   "name": "Насонов Владимир Константинович",
                   "slots": []
@@ -146887,6 +146905,11 @@
                 {
                   "courier_id": "1800044072",
                   "name": "Тарамов Хасан Вадудович",
+                  "slots": []
+                },
+                {
+                  "courier_id": "1800017902",
+                  "name": "Хамидов Хасанбек Оруфович",
                   "slots": []
                 },
                 {
@@ -146959,8 +146982,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 68.42,
-            "numerator": 26,
+            "value": 71.05,
+            "numerator": 27,
             "denominator": 38,
             "reason": null,
             "basis": "limited_slot_places"
@@ -147608,9 +147631,33 @@
               "planned_start": "2026-11-29T11:00:00+03:00",
               "planned_end": "2026-11-29T23:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "113812",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-29T11:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T13:06:09+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 6 мин",
+                      "late_seconds": 7569,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "1845747",
@@ -148910,16 +148957,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 16.0,
-            "numerator": 4,
-            "denominator": 25,
+            "value": 19.23,
+            "numerator": 5,
+            "denominator": 26,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 4,
+              "count": 5,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -148935,6 +148982,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "113812",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-29T11:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T13:06:09+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 6 мин",
+                      "late_seconds": 7569,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -149513,7 +149583,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -149529,7 +149599,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 24,
+              "count": 25,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -149752,6 +149822,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 126,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "113812",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-29T11:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": "2026-11-29T13:06:09+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 6 мин",
+                      "late_seconds": 7569,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -150091,9 +150184,9 @@
         },
         "training": {
           "aggregate": {
-            "value": 30.77,
+            "value": 30.0,
             "numerator": 12,
-            "denominator": 39,
+            "denominator": 40,
             "reason": null,
             "basis": "onec_training_named_intersection"
           },
@@ -150190,7 +150283,7 @@
             },
             {
               "title": "В базе 1С — обучение не подтверждено",
-              "count": 27,
+              "count": 28,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -150335,6 +150428,13 @@
                 {
                   "courier_id": "1800125641",
                   "name": "Тургунов Нурилло Иномжон Угли",
+                  "slots": [],
+                  "training_date": null,
+                  "match_status": "Нет подтверждённой записи об обучении"
+                },
+                {
+                  "courier_id": "1800017902",
+                  "name": "Хамидов Хасанбек Оруфович",
                   "slots": [],
                   "training_date": null,
                   "match_status": "Нет подтверждённой записи об обучении"
