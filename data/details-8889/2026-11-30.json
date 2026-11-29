@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-30": {
-      "generated_at": "2026-11-29T21:14:18.802211+00:00",
+      "generated_at": "2026-11-29T21:38:44.504764+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 82.14,
-            "numerator": 23,
+            "value": 85.71,
+            "numerator": 24,
             "denominator": 28,
             "reason": null,
             "basis": "limited_slot_places"
@@ -32,9 +32,33 @@
               "planned_start": "2026-11-30T06:00:00+03:00",
               "planned_end": "2026-11-30T16:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800093276",
+                  "name": "Мирзаагаев Ахмед Демирович",
+                  "slots": [
+                    {
+                      "slot_id": "62570",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-30T06:00:00+03:00",
+                      "planned_end": "2026-11-30T16:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "62571",
@@ -172,41 +196,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-30T07:00:00+03:00",
                       "planned_end": "2026-11-30T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "slot_id": "1968789",
-              "scope": "8889ДС_ЛиповыйПарк1",
-              "slot_type": "manual",
-              "planned_start": "2026-11-30T07:00:00+03:00",
-              "planned_end": "2026-11-30T22:00:00+03:00",
-              "capacity": null,
-              "occupied": 1,
-              "free": null,
-              "couriers": [
-                {
-                  "courier_id": "1800131972",
-                  "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
-                  "slots": [
-                    {
-                      "slot_id": "1968789",
-                      "slot_type": "manual",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-30T07:00:00+03:00",
-                      "planned_end": "2026-11-30T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -623,6 +612,41 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-30T10:00:00+03:00",
                       "planned_end": "2026-11-30T21:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slot_id": "1968789",
+              "scope": "8889ДС_ЛиповыйПарк1",
+              "slot_type": "manual",
+              "planned_start": "2026-11-30T10:30:00+03:00",
+              "planned_end": "2026-11-30T22:00:00+03:00",
+              "capacity": null,
+              "occupied": 1,
+              "free": null,
+              "couriers": [
+                {
+                  "courier_id": "1800131972",
+                  "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
+                  "slots": [
+                    {
+                      "slot_id": "1968789",
+                      "slot_type": "manual",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-30T10:30:00+03:00",
+                      "planned_end": "2026-11-30T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -1238,7 +1262,7 @@
                     {
                       "slot_id": "1968789",
                       "slot_type": "manual",
-                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "scope": "",
                       "planned_start": "2026-11-30T07:00:00+03:00",
                       "planned_end": "2026-11-30T22:00:00+03:00",
                       "actual_start": null,
@@ -1247,7 +1271,7 @@
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
+                      "note": "Время слота изменено после фиксации. Расчёт выполнен от исходного плана.",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
