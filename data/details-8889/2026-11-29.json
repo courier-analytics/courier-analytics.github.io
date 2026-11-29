@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-29": {
-      "generated_at": "2026-11-29T06:12:53.270632+00:00",
+      "generated_at": "2026-11-29T06:37:00.871149+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 69.39,
-            "numerator": 34,
+            "value": 71.43,
+            "numerator": 35,
             "denominator": 49,
             "reason": null,
             "basis": "limited_slot_places"
@@ -148,10 +148,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T07:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T09:17:32+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 2 часа 17 мин",
+                      "late_seconds": 8252,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -638,10 +638,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T09:00:00+03:00",
                       "planned_end": "2026-11-29T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T09:13:58+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 13 минут",
+                      "late_seconds": 838,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -834,12 +834,35 @@
               "planned_start": "2026-11-29T18:00:00+03:00",
               "planned_end": "2026-11-29T23:00:00+03:00",
               "capacity": 6,
-              "occupied": 1,
-              "free": 5,
+              "occupied": 2,
+              "free": 4,
               "couriers": [
                 {
                   "courier_id": "1800120138",
                   "name": "Ахмедов Рустам Эльшанович",
+                  "slots": [
+                    {
+                      "slot_id": "89419",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T18:00:00+03:00",
+                      "planned_end": "2026-11-29T23:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800095608",
+                  "name": "Осмиев Тимерлан Магомедович",
                   "slots": [
                     {
                       "slot_id": "89419",
@@ -1002,8 +1025,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 36.36,
-            "numerator": 12,
+            "value": 42.42,
+            "numerator": 14,
             "denominator": 33,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -1011,7 +1034,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 12,
+              "count": 14,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -1244,6 +1267,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800012132",
+                  "name": "Шеров Абдумалик Сайвалиевич",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:17:32+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 17 мин",
+                      "late_seconds": 8252,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133468",
+                  "name": "ШИХОВ ПАВЕЛ АНТОНОВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "62565",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T09:00:00+03:00",
+                      "planned_end": "2026-11-29T22:00:00+03:00",
+                      "actual_start": "2026-11-29T09:13:58+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 13 минут",
+                      "late_seconds": 838,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800119813",
                   "name": "Шокаримов Жахонгир Шохсалимович",
                   "slots": [
@@ -1293,7 +1362,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 10,
+              "count": 8,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1466,52 +1535,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T07:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800012132",
-                  "name": "Шеров Абдумалик Сайвалиевич",
-                  "slots": [
-                    {
-                      "slot_id": "62562",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T07:00:00+03:00",
-                      "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800133468",
-                  "name": "ШИХОВ ПАВЕЛ АНТОНОВИЧ",
-                  "slots": [
-                    {
-                      "slot_id": "62565",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T09:00:00+03:00",
-                      "planned_end": "2026-11-29T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -1820,16 +1843,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 25.0,
-            "numerator": 3,
-            "denominator": 12,
+            "value": 28.57,
+            "numerator": 4,
+            "denominator": 14,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 3,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1800133631",
@@ -1899,12 +1922,35 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800012132",
+                  "name": "Шеров Абдумалик Сайвалиевич",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:17:32+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 17 мин",
+                      "late_seconds": 8252,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 9,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -2058,6 +2104,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 5 минут",
                       "late_seconds": 359,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133468",
+                  "name": "ШИХОВ ПАВЕЛ АНТОНОВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "62565",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T09:00:00+03:00",
+                      "planned_end": "2026-11-29T22:00:00+03:00",
+                      "actual_start": "2026-11-29T09:13:58+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 13 минут",
+                      "late_seconds": 838,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2126,9 +2195,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 7.69,
+            "value": 6.67,
             "numerator": 1,
-            "denominator": 13,
+            "denominator": 15,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -2164,7 +2233,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 12,
+              "count": 14,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -2387,6 +2456,52 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 2 мин",
                       "late_seconds": 3743,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800012132",
+                  "name": "Шеров Абдумалик Сайвалиевич",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:17:32+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 17 мин",
+                      "late_seconds": 8252,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133468",
+                  "name": "ШИХОВ ПАВЕЛ АНТОНОВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "62565",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T09:00:00+03:00",
+                      "planned_end": "2026-11-29T22:00:00+03:00",
+                      "actual_start": "2026-11-29T09:13:58+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 13 минут",
+                      "late_seconds": 838,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2469,7 +2584,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 13,
+              "count": 15,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -2715,6 +2830,52 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 2 мин",
                       "late_seconds": 3743,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800012132",
+                  "name": "Шеров Абдумалик Сайвалиевич",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T09:17:32+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 17 мин",
+                      "late_seconds": 8252,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133468",
+                  "name": "ШИХОВ ПАВЕЛ АНТОНОВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "62565",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T09:00:00+03:00",
+                      "planned_end": "2026-11-29T22:00:00+03:00",
+                      "actual_start": "2026-11-29T09:13:58+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 13 минут",
+                      "late_seconds": 838,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
