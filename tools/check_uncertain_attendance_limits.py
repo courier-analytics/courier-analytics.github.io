@@ -1,6 +1,6 @@
 """Re-read uncertain case limits; never edit 1C or resolve/retry an attendance write."""
 import argparse
-from datetime import datetime
+from datetime import date,datetime
 import fcntl
 import json
 import re
@@ -36,13 +36,16 @@ def wait_for_account(lock,seconds):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--date',help='Case date YYYY-MM-DD; reads show current 1C values, not historical values')
     parser.add_argument('--wait',type=int,default=0,help='Wait 0..600 seconds for secondary account without interrupting its owner')
     parser.add_argument('--state',choices=('uncertain','held'),default='uncertain')
     parser.add_argument('--limit',type=int,default=6,choices=range(1,11))
     args=parser.parse_args()
     if not 0<=args.wait<=600:raise SystemExit('Wait must be between 0 and 600 seconds')
     if pool_account()[0]!='secondary':raise SystemExit('Verified secondary account required; no reads started')
-    day=datetime.now(TZ).date().isoformat()
+    selected=date.fromisoformat(args.date) if args.date else datetime.now(TZ).date()
+    if not date(2026,11,22)<=selected<=datetime.now(TZ).date():raise ValueError('Case date outside attendance window')
+    day=selected.isoformat()
     with sqlite3.connect('file:'+str(ROOT/'attendance-bot/cases.sqlite3')+'?mode=ro',uri=True) as db:
         db.row_factory=sqlite3.Row
         rows=[dict(row) for row in db.execute("SELECT id,payload,current_limit,target_limit FROM cases WHERE state=? AND (?='uncertain' OR last_read_error='courier_id_not_found') ORDER BY rowid",(args.state,args.state)) if json.loads(row['payload']).get('date')==day][:args.limit]
@@ -53,9 +56,9 @@ def main():
         if not wait_for_account(lock,args.wait):raise SystemExit('Secondary account still busy; no checks started; no running task interrupted')
         for case in rows:
             p=json.loads(case['payload']);identity=p['courier_id']
-            if not isinstance(identity,str) or not identity.isdigit() or p['shop_id'] not in (7745,8889,9107):raise ValueError('Invalid case identity')
+            if not isinstance(identity,str) or not identity.isdigit() or p['shop_id'] not in (7745,8889,9107,8353):raise ValueError('Invalid case identity')
             start=time.time()
-            output={'courier_id':identity,'shop':p['shop_id'],'previous_limit':case['current_limit'],'target_limit':case['target_limit'],'verified_read':False}
+            output={'case_date':p['date'],'courier_id':identity,'shop':p['shop_id'],'previous_limit':case['current_limit'],'target_limit':case['target_limit'],'verified_read':False}
             command=['/opt/courier-analytics/onec-venv/bin/python','/opt/courier-analytics/dashboard-code/tools/probe_powerbi_vpn.py','--address','10.210.254.19','--onec-account','secondary','--onec-login','--onec-courier-shop',str(p['shop_id']),'--onec-courier-name',p['name'],'--onec-pool-id',identity]
             try:
                 result=subprocess.run(command,capture_output=True,text=True,timeout=300)

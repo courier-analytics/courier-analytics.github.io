@@ -69,6 +69,18 @@ def reviewer_label(user):
     name=' '.join(''.join(c for c in name if c.isprintable()).split())
     return name[:150] or 'Участник группы'
 
+
+def poll_updates(token,offset):
+    try:return api(token,'getUpdates',{'offset':offset,'timeout':10,'limit':100})
+    except RuntimeError as error:
+        value=str(error)
+        if value.startswith('Telegram request outcome unknown') or re.fullmatch(r'Telegram HTTP (429|5[0-9]{2})',value):
+            # getUpdates is read-only. Keep the active 1C worker alive; do not
+            # retry sends, saves, callbacks or change the committed offset here.
+            print('Telegram polling temporarily unavailable; active worker retained',flush=True)
+            return None
+        raise
+
 def handle_callback(db,update,config,token):
     from attendance_cases import callback_decision
     q=update.get('callback_query');
@@ -246,7 +258,9 @@ def main():
             notify(db,config,token)
             if not job and time.monotonic()>=next_job:job=start_job(db,config)
             offset=db.execute("SELECT value FROM meta WHERE key='telegram_offset'").fetchone()
-            updates=api(token,'getUpdates',{'offset':int(offset[0]) if offset else 0,'timeout':10,'limit':100})
+            updates=poll_updates(token,int(offset[0]) if offset else 0)
+            if updates is None:
+                time.sleep(2);continue
             for update in updates:
                 # Persist unrelated updates rather than silently discarding them.
                 if update.get('callback_query',{}).get('data','').startswith('att:'):

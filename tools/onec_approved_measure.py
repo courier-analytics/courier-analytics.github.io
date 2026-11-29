@@ -7,6 +7,25 @@ from onec_limit_test import card,save_button
 from onec_courier_card import matching_row,matching_id_row,wait_for_courier_result,wait_for_card_identity,_grid,_save
 from attendance_review import TZ,review_rows
 
+
+def reopen_for_readback(page,identity,name,attempts=3):
+    """Retry only read-only opening after Save; never repeat an edit or Save."""
+    grid=page.locator('[id="grid_form0_Список"]')
+    for attempt in range(attempts):
+        try:
+            if grid.is_visible():
+                data,row=wait_for_courier_result(page,name,identity)
+                if row['courier_id']!=identity:raise ValueError('Readback courier ID mismatch')
+                grid.locator('.gridBody > .gridLine').nth(row['row_index']).locator('.gridBox').nth(data['headings'].index('Name')).dblclick(timeout=5000)
+            # If a previous click opened the form slowly, wait on that form;
+            # do not click the underlying list again.
+            wait_for_card_identity(page,name,identity)
+            return
+        except Exception as error:
+            if type(error).__name__!='TimeoutError' or attempt+1>=attempts:raise
+            page.wait_for_timeout(500)
+    raise ValueError('Readback card not verified')
+
 def wait_for_persisted_limit(page,identity,name,target,taking,attempts=40):
     # A card name/ID may render before its numeric fields. Require two stable
     # reads of the exact target and unchanged taking-time field; never save again.
@@ -105,12 +124,9 @@ def execute(page,private,identity,mode,study):
             set_stage('readback_list')
             grid=page.locator('[id="grid_form0_Список"]');grid.wait_for(state='visible',timeout=10000);page.wait_for_timeout(1000)
             set_stage('readback_search')
-            data,row=wait_for_courier_result(page,p['name'],p['courier_id'])
-            if row['courier_id']!=p['courier_id']:raise ValueError('Readback courier ID mismatch')
             set_stage('readback_open_card')
-            grid.locator('.gridBody > .gridLine').nth(row['row_index']).locator('.gridBox').nth(data['headings'].index('Name')).dblclick(timeout=5000)
+            reopen_for_readback(page,p['courier_id'],p['name'])
             set_stage('readback_identity')
-            wait_for_card_identity(page,p['name'],p['courier_id'])
             set_stage('readback_fields')
             observed=wait_for_persisted_limit(page,p['courier_id'],p['name'],target,taking)
             set_stage('verified')
