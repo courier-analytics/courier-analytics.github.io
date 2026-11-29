@@ -51,3 +51,9 @@ class DailyServices(unittest.TestCase):
     with self.assertRaises(RuntimeError):run.deliver(batch,'https://t.me/c/123/4')
     with self.assertRaises(RuntimeError):run.deliver(batch,'https://t.me/c/123/4')
     self.assertEqual(send.call_count,2)
+
+ def test_rows_with_null_counts_are_not_accepted_as_finished_report(self):
+  records=[{**row(5818),**{key:None for key in METRICS}}]
+  with self.assertRaises(ValueError):normalize(records,5818,FIRST,END)
+  records=[{**row(5818),'qty_orders_delivered':None}]
+  with self.assertRaises(ValueError):normalize(records,5818,FIRST,END)

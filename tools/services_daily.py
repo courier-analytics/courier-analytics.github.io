@@ -55,6 +55,8 @@ def normalize(rows,shop,first,end):
                     if int(value)!=value:raise ValueError('Invalid count')
                     value=int(value)
             item[key]=value
+        if item['qty_orders_delivered'] is None or item['qty_couriers'] is None:
+            raise ValueError('Source day has no confirmed delivery/courier counts')
         result[day]=item
     return [result.get(day,{'date':day,**{key:None for key in METRICS},'source_missing':True}) for day in calendar]
 
