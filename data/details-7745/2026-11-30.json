@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-11-30": {
-      "generated_at": "2026-11-29T21:38:44.504764+00:00",
+      "generated_at": "2026-11-29T22:22:34.698215+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 44.74,
-            "numerator": 17,
+            "value": 42.11,
+            "numerator": 16,
             "denominator": 38,
             "reason": null,
             "basis": "limited_slot_places"
@@ -413,8 +413,8 @@
               "planned_start": "2026-11-30T10:00:00+03:00",
               "planned_end": "2026-11-30T23:00:00+03:00",
               "capacity": 4,
-              "occupied": 3,
-              "free": 1,
+              "occupied": 2,
+              "free": 2,
               "couriers": [
                 {
                   "courier_id": "1699912869",
@@ -442,29 +442,6 @@
                 {
                   "courier_id": "1800135441",
                   "name": "Хатуев Муслим Сайпиевич",
-                  "slots": [
-                    {
-                      "slot_id": "67041",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-30T10:00:00+03:00",
-                      "planned_end": "2026-11-30T23:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1799984087",
-                  "name": "Худоёров Уткир Усмонкул Угли",
                   "slots": [
                     {
                       "slot_id": "67041",
@@ -651,7 +628,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 18,
+              "count": 17,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -1043,29 +1020,6 @@
                       "shift_end_source_date": null
                     }
                   ]
-                },
-                {
-                  "courier_id": "1799984087",
-                  "name": "Худоёров Уткир Усмонкул Угли",
-                  "slots": [
-                    {
-                      "slot_id": "67041",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-30T10:00:00+03:00",
-                      "planned_end": "2026-11-30T23:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
                 }
               ]
             },
@@ -1076,12 +1030,36 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1799984087",
+                  "name": "Худоёров Уткир Усмонкул Угли",
+                  "slots": [
+                    {
+                      "slot_id": "67041",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-30T10:00:00+03:00",
+                      "planned_end": "2026-11-30T23:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-11-30T00:55:59+03:00",
+                      "removed_by": "Худоёров Уткир Усмонкул Угли",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "reconciled": true,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
@@ -1109,7 +1087,7 @@
             }
           ],
           "reconciled": false,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
           "aggregate": {
