@@ -29,6 +29,12 @@ def load_token(root=ROOT):
     return token
 
 
+class TelegramAPIError(RuntimeError):
+    def __init__(self,code,reason=None):
+        super().__init__('Telegram HTTP '+str(code))
+        self.reason=reason
+
+
 def api(token,method,payload=None):
     if method not in ('deleteMessage','getMe','getChat','getChatMember','getChatAdministrators','getWebhookInfo','sendMessage','getUpdates','answerCallbackQuery','editMessageReplyMarkup','editMessageText'):
         raise ValueError('Unsupported setup method')
@@ -36,7 +42,15 @@ def api(token,method,payload=None):
         data=json.dumps(payload or {}).encode(),headers={'Content-Type':'application/json'},method='POST')
     try:
         with urllib.request.build_opener(NoRedirect()).open(request,timeout=25) as response:result=json.load(response)
-    except urllib.error.HTTPError as error:raise RuntimeError('Telegram HTTP '+str(error.code)) from None
+    except urllib.error.HTTPError as error:
+        reason=None
+        if method in ('editMessageReplyMarkup','editMessageText'):
+            try:
+                description=str(json.loads(error.read(8192)).get('description','')).casefold()
+                for marker,label in (('message is not modified','not_modified'),('message to edit not found','message_not_found'),("message can't be edited",'message_not_editable'),('not enough rights','insufficient_rights'),('chat not found','chat_not_found')):
+                    if marker in description:reason=label;break
+            except (ValueError,TypeError,AttributeError,OSError):pass
+        raise TelegramAPIError(error.code,reason) from None
     except Exception:raise RuntimeError('Telegram request outcome unknown; inspect group before retrying sends') from None
     if result.get('ok') is not True:raise RuntimeError('Telegram did not confirm setup request')
     return result['result']

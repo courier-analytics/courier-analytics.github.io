@@ -7,7 +7,7 @@ from attendance_cases import get,case_target,DB
 from attendance_bot import buttons
 from attendance_routes import case_config
 from attendance_shop_policy import enabled
-from late_bot_group import api,load_token
+from late_bot_group import api,load_token,TelegramAPIError
 CHAT=-1004365044892
 
 
@@ -33,7 +33,9 @@ def repair(db,config,token,day,request=api):
                 status='state_changed_buttons_removed'
             else:
                 status='buttons_confirmed' if isinstance(result,dict) and result.get('reply_markup')==markup else 'edit_not_confirmed'
-        except (RuntimeError,ValueError,KeyError,TypeError):status='unchanged_or_edit_unconfirmed'
+        except TelegramAPIError as error:
+            status='buttons_already_present' if error.reason=='not_modified' else (error.reason or 'telegram_edit_rejected')
+        except (RuntimeError,ValueError,KeyError,TypeError):status='edit_unconfirmed'
         results.append({'message_link':'https://t.me/c/4365044892/'+str(case['message_id']),'status':status})
     return results
 
