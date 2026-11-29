@@ -80556,7 +80556,7 @@
       }
     },
     "2026-11-28": {
-      "generated_at": "2026-11-29T04:11:17.727863+00:00",
+      "generated_at": "2026-11-29T04:35:19.887140+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -84615,7 +84615,7 @@
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-11-29T04:15:37.413374+00:00",
+      "generated_at": "2026-11-29T04:39:39.720413+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -84631,8 +84631,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 70.83,
-            "numerator": 34,
+            "value": 68.75,
+            "numerator": 33,
             "denominator": 48,
             "reason": null,
             "basis": "limited_slot_places"
@@ -84715,10 +84715,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T07:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T07:28:06+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1686,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -84783,35 +84783,12 @@
               "planned_start": "2026-11-29T08:00:00+03:00",
               "planned_end": "2026-11-29T20:00:00+03:00",
               "capacity": 7,
-              "occupied": 5,
-              "free": 2,
+              "occupied": 4,
+              "free": 3,
               "couriers": [
                 {
                   "courier_id": "1800134558",
                   "name": "Абдугаффоров Саламшох Абдусаторович",
-                  "slots": [
-                    {
-                      "slot_id": "62563",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T08:00:00+03:00",
-                      "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800100778",
-                  "name": "Бычков Никита Алексеевич",
                   "slots": [
                     {
                       "slot_id": "62563",
@@ -85603,8 +85580,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 3.03,
-            "numerator": 1,
+            "value": 6.06,
+            "numerator": 2,
             "denominator": 33,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -85612,7 +85589,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 1,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -85636,16 +85613,10 @@
                       "shift_end_source_date": null
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "title": "Не вышли по статусу источника",
-              "count": 4,
-              "couriers": [
+                },
                 {
-                  "courier_id": "1800095411",
-                  "name": "Некрасов Алексей Владимирович",
+                  "courier_id": "1800131972",
+                  "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
                   "slots": [
                     {
                       "slot_id": "62562",
@@ -85653,10 +85624,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T07:00:00+03:00",
                       "planned_end": "2026-11-29T20:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-29T07:28:06+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1686,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -85665,10 +85636,16 @@
                       "shift_end_source_date": null
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "title": "Не вышли по статусу источника",
+              "count": 3,
+              "couriers": [
                 {
-                  "courier_id": "1800131972",
-                  "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
+                  "courier_id": "1800095411",
+                  "name": "Некрасов Алексей Владимирович",
                   "slots": [
                     {
                       "slot_id": "62562",
@@ -85739,7 +85716,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 28,
+              "count": 27,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -85820,29 +85797,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-29T18:00:00+03:00",
                       "planned_end": "2026-11-29T23:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800100778",
-                  "name": "Бычков Никита Алексеевич",
-                  "slots": [
-                    {
-                      "slot_id": "62563",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-29T08:00:00+03:00",
-                      "planned_end": "2026-11-29T20:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -86411,26 +86365,74 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800100778",
+                  "name": "Бычков Никита Алексеевич",
+                  "slots": [
+                    {
+                      "slot_id": "62563",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-29T08:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-11-29T07:33:19+03:00",
+                      "removed_by": "Федорова Анастасия Александровна",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "reconciled": true,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
-            "value": 0.0,
-            "numerator": 0,
-            "denominator": 1,
+            "value": 50.0,
+            "numerator": 1,
+            "denominator": 2,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800131972",
+                  "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T07:28:06+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1686,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Без опоздания от 15 минут",
@@ -86468,13 +86470,13 @@
             }
           ],
           "reconciled": true,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
           "aggregate": {
             "value": 0.0,
             "numerator": 0,
-            "denominator": 1,
+            "denominator": 2,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -86486,7 +86488,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 1,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -86502,6 +86504,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800131972",
+                  "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T07:28:06+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1686,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -86538,7 +86563,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 1,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800116805",
@@ -86554,6 +86579,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800131972",
+                  "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
+                  "slots": [
+                    {
+                      "slot_id": "62562",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-29T07:00:00+03:00",
+                      "planned_end": "2026-11-29T20:00:00+03:00",
+                      "actual_start": "2026-11-29T07:28:06+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1686,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
