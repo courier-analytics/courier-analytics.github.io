@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-11-30": {
-      "generated_at": "2026-11-30T06:34:03.151718+00:00",
+      "generated_at": "2026-11-30T07:01:18.554031+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -375,10 +375,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-11-30T09:00:00+03:00",
                       "planned_end": "2026-11-30T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-30T09:54:29+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 54 минуты",
+                      "late_seconds": 3269,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -783,8 +783,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 55.56,
-            "numerator": 10,
+            "value": 61.11,
+            "numerator": 11,
             "denominator": 18,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -792,8 +792,31 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 10,
+              "count": 11,
               "couriers": [
+                {
+                  "courier_id": "1800009953",
+                  "name": "Ганиев Журабек Равшанович",
+                  "slots": [
+                    {
+                      "slot_id": "67040",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T09:00:00+03:00",
+                      "planned_end": "2026-11-30T22:00:00+03:00",
+                      "actual_start": "2026-11-30T09:54:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 54 минуты",
+                      "late_seconds": 3269,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1799951105",
                   "name": "Гулов Бахтиер Мирзоалиевич",
@@ -1028,31 +1051,8 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 2,
+              "count": 1,
               "couriers": [
-                {
-                  "courier_id": "1800009953",
-                  "name": "Ганиев Журабек Равшанович",
-                  "slots": [
-                    {
-                      "slot_id": "67040",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-30T09:00:00+03:00",
-                      "planned_end": "2026-11-30T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800017902",
                   "name": "Хамидов Хасанбек Оруфович",
@@ -1239,17 +1239,40 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 20.0,
-            "numerator": 2,
-            "denominator": 10,
+            "value": 27.27,
+            "numerator": 3,
+            "denominator": 11,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 2,
+              "count": 3,
               "couriers": [
+                {
+                  "courier_id": "1800009953",
+                  "name": "Ганиев Журабек Равшанович",
+                  "slots": [
+                    {
+                      "slot_id": "67040",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T09:00:00+03:00",
+                      "planned_end": "2026-11-30T22:00:00+03:00",
+                      "actual_start": "2026-11-30T09:54:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 54 минуты",
+                      "late_seconds": 3269,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1699934392",
                   "name": "Сапиев Ислам Идрисович",
@@ -1499,9 +1522,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 28.57,
+            "value": 26.67,
             "numerator": 4,
-            "denominator": 14,
+            "denominator": 15,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -1623,8 +1646,31 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 10,
+              "count": 11,
               "couriers": [
+                {
+                  "courier_id": "1800009953",
+                  "name": "Ганиев Журабек Равшанович",
+                  "slots": [
+                    {
+                      "slot_id": "67040",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T09:00:00+03:00",
+                      "planned_end": "2026-11-30T22:00:00+03:00",
+                      "actual_start": "2026-11-30T09:54:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 54 минуты",
+                      "late_seconds": 3269,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1799951105",
                   "name": "Гулов Бахтиер Мирзоалиевич",
@@ -1882,8 +1928,31 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 13,
+              "count": 14,
               "couriers": [
+                {
+                  "courier_id": "1800009953",
+                  "name": "Ганиев Журабек Равшанович",
+                  "slots": [
+                    {
+                      "slot_id": "67040",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T09:00:00+03:00",
+                      "planned_end": "2026-11-30T22:00:00+03:00",
+                      "actual_start": "2026-11-30T09:54:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 54 минуты",
+                      "late_seconds": 3269,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1799951105",
                   "name": "Гулов Бахтиер Мирзоалиевич",
