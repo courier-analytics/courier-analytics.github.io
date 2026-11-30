@@ -84615,7 +84615,7 @@
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-11-30T13:11:17.128355+00:00",
+      "generated_at": "2026-11-30T13:36:27.607303+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -88810,7 +88810,7 @@
       }
     },
     "2026-11-30": {
-      "generated_at": "2026-11-30T13:16:15.787388+00:00",
+      "generated_at": "2026-11-30T13:41:20.187599+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -89513,10 +89513,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-30T16:00:00+03:00",
                       "planned_end": "2026-12-01T00:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-30T16:31:58+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 1918,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -89608,41 +89608,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "slot_id": "1971477",
-              "scope": "8889ДС_ЛиповыйПарк1",
-              "slot_type": "manual",
-              "planned_start": "2026-11-30T20:00:00+03:00",
-              "planned_end": "2026-11-30T22:00:00+03:00",
-              "capacity": null,
-              "occupied": 1,
-              "free": null,
-              "couriers": [
-                {
-                  "courier_id": "1800095608",
-                  "name": "Осмиев Тимерлан Магомедович",
-                  "slots": [
-                    {
-                      "slot_id": "1971477",
-                      "slot_type": "manual",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-11-30T20:00:00+03:00",
-                      "planned_end": "2026-11-30T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                }
-              ]
             }
           ],
           "groups": [],
@@ -89651,16 +89616,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 65.38,
-            "numerator": 17,
-            "denominator": 26,
-            "reason": null,
-            "basis": "frozen_plan_unique_couriers"
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "planned_booking_missing_from_current_data",
+            "basis": null
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 17,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -89705,6 +89670,30 @@
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800033763",
+                  "name": "Алиев Ибрагим Эльдарович",
+                  "slots": [
+                    {
+                      "slot_id": "62575",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-30T09:00:00+03:00",
+                      "planned_end": "2026-11-30T22:00:00+03:00",
+                      "actual_start": "2026-11-30T16:31:58+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 27118,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Фактический выход найден в перенесённой записи этого курьера. Опоздание считается от исходного времени зафиксированного плана.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null,
+                      "fact_source_slot_id": "62577"
                     }
                   ]
                 },
@@ -90057,32 +90046,8 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 7,
+              "count": 6,
               "couriers": [
-                {
-                  "courier_id": "1800033763",
-                  "name": "Алиев Ибрагим Эльдарович",
-                  "slots": [
-                    {
-                      "slot_id": "62575",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-11-30T09:00:00+03:00",
-                      "planned_end": "2026-11-30T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "Запись из плана снята; в текущих записях этого курьера источник подтверждает «Не вышел». Исходный план сохранён.",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null,
-                      "fact_source_slot_id": "62577"
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800120138",
                   "name": "Ахмедов Рустам Эльшанович",
@@ -90225,7 +90190,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 2,
+              "count": 1,
               "couriers": [
                 {
                   "courier_id": "1800099889",
@@ -90249,20 +90214,26 @@
                       "shift_end_source_date": null
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "title": "Нет подтверждённых данных",
+              "count": 1,
+              "couriers": [
                 {
                   "courier_id": "1800095608",
-                  "name": "Осмиев Тимерлан Магомедович",
+                  "name": "ФИО не передано источником",
                   "slots": [
                     {
                       "slot_id": "1971477",
                       "slot_type": "manual",
-                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "scope": "",
                       "planned_start": "2026-11-30T20:00:00+03:00",
                       "planned_end": "2026-11-30T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Запись из плана отсутствует в текущих данных",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -90274,11 +90245,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "title": "Нет подтверждённых данных",
-              "count": 0,
-              "couriers": []
             },
             {
               "title": "Снятые смены — история",
@@ -90310,21 +90276,21 @@
               ]
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
-            "value": 70.59,
-            "numerator": 12,
-            "denominator": 17,
-            "reason": null,
-            "basis": "frozen_plan_unique_couriers"
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "planned_booking_missing_from_current_data",
+            "basis": null
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 12,
+              "count": 13,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -90369,6 +90335,30 @@
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800033763",
+                  "name": "Алиев Ибрагим Эльдарович",
+                  "slots": [
+                    {
+                      "slot_id": "62575",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-30T09:00:00+03:00",
+                      "planned_end": "2026-11-30T22:00:00+03:00",
+                      "actual_start": "2026-11-30T16:31:58+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 27118,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Фактический выход найден в перенесённой записи этого курьера. Опоздание считается от исходного времени зафиксированного плана.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null,
+                      "fact_source_slot_id": "62577"
                     }
                   ]
                 },
@@ -90731,14 +90721,14 @@
               "couriers": []
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 15.0,
+            "value": 14.29,
             "numerator": 3,
-            "denominator": 20,
+            "denominator": 21,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -90820,7 +90810,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 17,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -90859,6 +90849,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 49 минут",
                       "late_seconds": 2974,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800033763",
+                  "name": "Алиев Ибрагим Эльдарович",
+                  "slots": [
+                    {
+                      "slot_id": "62577",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-11-30T16:00:00+03:00",
+                      "planned_end": "2026-12-01T00:00:00+03:00",
+                      "actual_start": "2026-11-30T16:31:58+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 1918,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
