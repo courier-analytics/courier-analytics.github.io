@@ -146233,7 +146233,7 @@
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-11-30T08:10:47.752072+00:00",
+      "generated_at": "2026-11-30T08:35:22.763270+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -150819,7 +150819,7 @@
       }
     },
     "2026-11-30": {
-      "generated_at": "2026-11-30T08:15:31.260822+00:00",
+      "generated_at": "2026-11-30T08:40:08.739402+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -150835,9 +150835,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 58.97,
-            "numerator": 23,
-            "denominator": 39,
+            "value": 60.0,
+            "numerator": 24,
+            "denominator": 40,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -151497,6 +151497,41 @@
                       "actual_end": null,
                       "status": "Не вышел",
                       "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slot_id": "116346",
+              "scope": "7745ДС_Мосфильмовская74",
+              "slot_type": "limited",
+              "planned_start": "2026-11-30T11:30:00+03:00",
+              "planned_end": "2026-11-30T23:00:00+03:00",
+              "capacity": 1,
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1799982117",
+                  "name": "Булгакова Анна Дмитриевна",
+                  "slots": [
+                    {
+                      "slot_id": "116346",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T11:30:00+03:00",
+                      "planned_end": "2026-11-30T23:00:00+03:00",
+                      "actual_start": "2026-11-30T11:15:41+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -152385,17 +152420,40 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 29.41,
-            "numerator": 5,
-            "denominator": 17,
+            "value": 33.33,
+            "numerator": 6,
+            "denominator": 18,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 5,
+              "count": 6,
               "couriers": [
+                {
+                  "courier_id": "1799982117",
+                  "name": "Булгакова Анна Дмитриевна",
+                  "slots": [
+                    {
+                      "slot_id": "116346",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T11:30:00+03:00",
+                      "planned_end": "2026-11-30T23:00:00+03:00",
+                      "actual_start": "2026-11-30T11:15:41+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1699932352",
                   "name": "Гусейнов Рауль Илгарович",
@@ -152837,8 +152895,31 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 16,
+              "count": 17,
               "couriers": [
+                {
+                  "courier_id": "1799982117",
+                  "name": "Булгакова Анна Дмитриевна",
+                  "slots": [
+                    {
+                      "slot_id": "116346",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T11:30:00+03:00",
+                      "planned_end": "2026-11-30T23:00:00+03:00",
+                      "actual_start": "2026-11-30T11:15:41+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800009953",
                   "name": "Ганиев Журабек Равшанович",
