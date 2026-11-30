@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-11-30": {
-      "generated_at": "2026-11-30T21:11:16.394377+00:00",
+      "generated_at": "2026-11-30T21:36:54.362424+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -572,7 +572,7 @@
                       "planned_start": "2026-11-30T10:00:00+03:00",
                       "planned_end": "2026-11-30T23:00:00+03:00",
                       "actual_start": "2026-11-30T11:09:14+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T22:15:00+03:00",
                       "status": "Опоздал на 1 час 9 мин",
                       "late_seconds": 4154,
                       "removed_at": null,
@@ -746,7 +746,7 @@
                       "planned_start": "2026-11-30T11:30:00+03:00",
                       "planned_end": "2026-11-30T23:00:00+03:00",
                       "actual_start": "2026-11-30T11:15:41+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T22:15:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1278,7 +1278,7 @@
                       "planned_start": "2026-11-30T10:00:00+03:00",
                       "planned_end": "2026-11-30T23:00:00+03:00",
                       "actual_start": "2026-11-30T11:09:14+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T22:15:00+03:00",
                       "status": "Опоздал на 1 час 9 мин",
                       "late_seconds": 4154,
                       "removed_at": null,
@@ -1618,7 +1618,7 @@
                       "planned_start": "2026-11-30T10:00:00+03:00",
                       "planned_end": "2026-11-30T23:00:00+03:00",
                       "actual_start": "2026-11-30T11:09:14+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T22:15:00+03:00",
                       "status": "Опоздал на 1 час 9 мин",
                       "late_seconds": 4154,
                       "removed_at": null,
@@ -1901,7 +1901,7 @@
                       "planned_start": "2026-11-30T11:30:00+03:00",
                       "planned_end": "2026-11-30T23:00:00+03:00",
                       "actual_start": "2026-11-30T11:15:41+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T22:15:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2332,7 +2332,7 @@
                       "planned_start": "2026-11-30T10:00:00+03:00",
                       "planned_end": "2026-11-30T23:00:00+03:00",
                       "actual_start": "2026-11-30T11:09:14+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T22:15:00+03:00",
                       "status": "Опоздал на 1 час 9 мин",
                       "late_seconds": 4154,
                       "removed_at": null,
@@ -2700,8 +2700,31 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 4,
+              "count": 6,
               "couriers": [
+                {
+                  "courier_id": "1799982117",
+                  "name": "Булгакова Анна Дмитриевна",
+                  "slots": [
+                    {
+                      "slot_id": "116346",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T11:30:00+03:00",
+                      "planned_end": "2026-11-30T23:00:00+03:00",
+                      "actual_start": "2026-11-30T11:15:41+03:00",
+                      "actual_end": "2026-11-30T22:15:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800132813",
                   "name": "Киргизов Илёсбек Нуриддин Угли",
@@ -2739,6 +2762,29 @@
                       "actual_end": "2026-11-30T19:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1699912869",
+                  "name": "Постников Алексей Сергеевич",
+                  "slots": [
+                    {
+                      "slot_id": "67041",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T10:00:00+03:00",
+                      "planned_end": "2026-11-30T23:00:00+03:00",
+                      "actual_start": "2026-11-30T11:09:14+03:00",
+                      "actual_end": "2026-11-30T22:15:00+03:00",
+                      "status": "Опоздал на 1 час 9 мин",
+                      "late_seconds": 4154,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2815,31 +2861,8 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 6,
+              "count": 4,
               "couriers": [
-                {
-                  "courier_id": "1799982117",
-                  "name": "Булгакова Анна Дмитриевна",
-                  "slots": [
-                    {
-                      "slot_id": "116346",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-30T11:30:00+03:00",
-                      "planned_end": "2026-11-30T23:00:00+03:00",
-                      "actual_start": "2026-11-30T11:15:41+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800009953",
                   "name": "Ганиев Журабек Равшанович",
@@ -2900,29 +2923,6 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1699912869",
-                  "name": "Постников Алексей Сергеевич",
-                  "slots": [
-                    {
-                      "slot_id": "67041",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-30T10:00:00+03:00",
-                      "planned_end": "2026-11-30T23:00:00+03:00",
-                      "actual_start": "2026-11-30T11:09:14+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 1 час 9 мин",
-                      "late_seconds": 4154,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
