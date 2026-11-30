@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-11-30": {
-      "generated_at": "2026-11-30T14:58:26.093894+00:00",
+      "generated_at": "2026-11-30T15:25:04.159807+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -848,10 +848,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-11-30T16:00:00+03:00",
                       "planned_end": "2026-12-01T00:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-11-30T17:53:42+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 1 час 53 мин",
+                      "late_seconds": 6822,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -945,8 +945,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 66.67,
-            "numerator": 12,
+            "value": 72.22,
+            "numerator": 13,
             "denominator": 18,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -954,8 +954,31 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 12,
+              "count": 13,
               "couriers": [
+                {
+                  "courier_id": "1800104389",
+                  "name": "Анисимов Арсений Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "67045",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T16:00:00+03:00",
+                      "planned_end": "2026-12-01T00:00:00+03:00",
+                      "actual_start": "2026-11-30T17:53:42+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 53 мин",
+                      "late_seconds": 6822,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800009953",
                   "name": "Ганиев Журабек Равшанович",
@@ -1236,31 +1259,8 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 5,
+              "count": 4,
               "couriers": [
-                {
-                  "courier_id": "1800104389",
-                  "name": "Анисимов Арсений Антонович",
-                  "slots": [
-                    {
-                      "slot_id": "67045",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-30T16:00:00+03:00",
-                      "planned_end": "2026-12-01T00:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1699895572",
                   "name": "Багавудинов Исмаил Абдулаевич",
@@ -1400,17 +1400,40 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 33.33,
-            "numerator": 4,
-            "denominator": 12,
+            "value": 38.46,
+            "numerator": 5,
+            "denominator": 13,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 4,
+              "count": 5,
               "couriers": [
+                {
+                  "courier_id": "1800104389",
+                  "name": "Анисимов Арсений Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "67045",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T16:00:00+03:00",
+                      "planned_end": "2026-12-01T00:00:00+03:00",
+                      "actual_start": "2026-11-30T17:53:42+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 53 мин",
+                      "late_seconds": 6822,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800009953",
                   "name": "Ганиев Журабек Равшанович",
@@ -1706,9 +1729,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 33.33,
+            "value": 31.58,
             "numerator": 6,
-            "denominator": 18,
+            "denominator": 19,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -1893,8 +1916,31 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 12,
+              "count": 13,
               "couriers": [
+                {
+                  "courier_id": "1800104389",
+                  "name": "Анисимов Арсений Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "67045",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T16:00:00+03:00",
+                      "planned_end": "2026-12-01T00:00:00+03:00",
+                      "actual_start": "2026-11-30T17:53:42+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 53 мин",
+                      "late_seconds": 6822,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800009953",
                   "name": "Ганиев Журабек Равшанович",
