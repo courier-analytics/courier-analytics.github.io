@@ -146233,7 +146233,7 @@
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-11-30T16:48:48.367683+00:00",
+      "generated_at": "2026-11-30T17:03:24.141432+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -150819,7 +150819,7 @@
       }
     },
     "2026-11-30": {
-      "generated_at": "2026-11-30T16:41:35.431348+00:00",
+      "generated_at": "2026-11-30T17:08:39.773329+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -150835,8 +150835,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 65.0,
-            "numerator": 26,
+            "value": 67.5,
+            "numerator": 27,
             "denominator": 40,
             "reason": null,
             "basis": "limited_slot_places"
@@ -151031,7 +151031,7 @@
                       "planned_start": "2026-11-30T08:00:00+03:00",
                       "planned_end": "2026-11-30T16:00:00+03:00",
                       "actual_start": "2026-11-30T07:44:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T17:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -151727,9 +151727,33 @@
               "planned_start": "2026-11-30T20:00:00+03:00",
               "planned_end": "2026-12-01T12:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800080844",
+                  "name": "Рахимов Хафиз Абдурасулович",
+                  "slots": [
+                    {
+                      "slot_id": "119246",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T20:00:00+03:00",
+                      "planned_end": "2026-12-01T12:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "118191",
@@ -151979,7 +152003,7 @@
                       "planned_start": "2026-11-30T08:00:00+03:00",
                       "planned_end": "2026-11-30T16:00:00+03:00",
                       "actual_start": "2026-11-30T07:44:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T17:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -152486,7 +152510,7 @@
                       "planned_start": "2026-11-30T08:00:00+03:00",
                       "planned_end": "2026-11-30T16:00:00+03:00",
                       "actual_start": "2026-11-30T07:44:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T17:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -152941,7 +152965,7 @@
                       "planned_start": "2026-11-30T08:00:00+03:00",
                       "planned_end": "2026-11-30T16:00:00+03:00",
                       "actual_start": "2026-11-30T07:44:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-11-30T17:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -153062,8 +153086,31 @@
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 1,
+              "count": 2,
               "couriers": [
+                {
+                  "courier_id": "1800085741",
+                  "name": "Прокофьев Алексей Денисович",
+                  "slots": [
+                    {
+                      "slot_id": "67038",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T08:00:00+03:00",
+                      "planned_end": "2026-11-30T16:00:00+03:00",
+                      "actual_start": "2026-11-30T07:44:23+03:00",
+                      "actual_end": "2026-11-30T17:45:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800080844",
                   "name": "Рахимов Хафиз Абдурасулович",
@@ -153120,7 +153167,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 16,
+              "count": 15,
               "couriers": [
                 {
                   "courier_id": "1799982117",
@@ -153320,29 +153367,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 9 мин",
                       "late_seconds": 4154,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800085741",
-                  "name": "Прокофьев Алексей Денисович",
-                  "slots": [
-                    {
-                      "slot_id": "67038",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-11-30T08:00:00+03:00",
-                      "planned_end": "2026-11-30T16:00:00+03:00",
-                      "actual_start": "2026-11-30T07:44:23+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
