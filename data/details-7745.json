@@ -146233,7 +146233,7 @@
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-11-30T18:40:24.029512+00:00",
+      "generated_at": "2026-11-30T19:08:00.475362+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -150819,7 +150819,7 @@
       }
     },
     "2026-11-30": {
-      "generated_at": "2026-11-30T18:46:05.763662+00:00",
+      "generated_at": "2026-11-30T19:13:57.053605+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -150835,8 +150835,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 67.44,
-            "numerator": 29,
+            "value": 69.77,
+            "numerator": 30,
             "denominator": 43,
             "reason": null,
             "basis": "limited_slot_places"
@@ -151854,9 +151854,32 @@
               "planned_start": "2026-11-30T21:30:00+03:00",
               "planned_end": "2026-12-01T09:00:00+03:00",
               "capacity": 2,
-              "occupied": 1,
-              "free": 1,
+              "occupied": 2,
+              "free": 0,
               "couriers": [
+                {
+                  "courier_id": "1800091474",
+                  "name": "Зокиров Иззатуллох",
+                  "slots": [
+                    {
+                      "slot_id": "119538",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T21:30:00+03:00",
+                      "planned_end": "2026-12-01T09:00:00+03:00",
+                      "actual_start": "2026-11-30T21:57:07+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 27 минут",
+                      "late_seconds": 1627,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800040185",
                   "name": "Эргашев Мухаммадкарим Шермухаммад Угли",
@@ -152673,16 +152696,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 38.1,
-            "numerator": 8,
-            "denominator": 21,
+            "value": 40.91,
+            "numerator": 9,
+            "denominator": 22,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 8,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1799982117",
@@ -152721,6 +152744,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 29 мин",
                       "late_seconds": 5353,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800091474",
+                  "name": "Зокиров Иззатуллох",
+                  "slots": [
+                    {
+                      "slot_id": "119538",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T21:30:00+03:00",
+                      "planned_end": "2026-12-01T09:00:00+03:00",
+                      "actual_start": "2026-11-30T21:57:07+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 27 минут",
+                      "late_seconds": 1627,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
