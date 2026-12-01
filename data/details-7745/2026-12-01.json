@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T02:10:29.886266+00:00",
+      "generated_at": "2026-12-01T02:34:32.564265+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 44.44,
-            "numerator": 20,
+            "value": 46.67,
+            "numerator": 21,
             "denominator": 45,
             "reason": null,
             "basis": "limited_slot_places"
@@ -32,9 +32,50 @@
               "planned_start": "2026-12-01T05:00:00+03:00",
               "planned_end": "2026-12-01T07:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1799950967",
+                  "name": "Тагоев Лочин Хакимович",
+                  "slots": [
+                    {
+                      "slot_id": "119468",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T05:00:00+03:00",
+                      "planned_end": "2026-12-01T07:00:00+03:00",
+                      "actual_start": "2026-12-01T05:10:01+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 10 минут",
+                      "late_seconds": 601,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    },
+                    {
+                      "slot_id": "80073",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T07:00:00+03:00",
+                      "planned_end": "2026-12-01T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "80068",
@@ -151,6 +192,23 @@
                   "courier_id": "1799950967",
                   "name": "Тагоев Лочин Хакимович",
                   "slots": [
+                    {
+                      "slot_id": "119468",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T05:00:00+03:00",
+                      "planned_end": "2026-12-01T07:00:00+03:00",
+                      "actual_start": "2026-12-01T05:10:01+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 10 минут",
+                      "late_seconds": 601,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    },
                     {
                       "slot_id": "80073",
                       "slot_type": "limited",
@@ -1258,10 +1316,10 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": null,
+            "value": 0.0,
             "numerator": 0,
-            "denominator": 0,
-            "reason": "zero_denominator",
+            "denominator": 1,
+            "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
@@ -1272,19 +1330,60 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1799950967",
+                  "name": "Тагоев Лочин Хакимович",
+                  "slots": [
+                    {
+                      "slot_id": "119468",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T05:00:00+03:00",
+                      "planned_end": "2026-12-01T07:00:00+03:00",
+                      "actual_start": "2026-12-01T05:10:01+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 10 минут",
+                      "late_seconds": 601,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    },
+                    {
+                      "slot_id": "80073",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T07:00:00+03:00",
+                      "planned_end": "2026-12-01T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             }
           ],
-          "reconciled": false,
+          "reconciled": true,
           "note": ""
         },
         "planned_completion": {
           "aggregate": {
             "value": null,
-            "numerator": 0,
-            "denominator": 0,
-            "reason": "zero_denominator",
+            "numerator": null,
+            "denominator": null,
+            "reason": "shift_end_or_final_status_missing",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -1300,8 +1399,32 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1799950967",
+                  "name": "Тагоев Лочин Хакимович",
+                  "slots": [
+                    {
+                      "slot_id": "119468",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T05:00:00+03:00",
+                      "planned_end": "2026-12-01T07:00:00+03:00",
+                      "actual_start": "2026-12-01T05:10:01+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 10 минут",
+                      "late_seconds": 601,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "reconciled": false,
