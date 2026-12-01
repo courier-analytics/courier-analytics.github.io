@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T18:43:22.585343+00:00",
+      "generated_at": "2026-12-01T19:11:59.988570+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -919,10 +919,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-01T21:30:00+03:00",
                       "planned_end": "2026-12-02T09:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-01T21:39:49+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 9 минут",
+                      "late_seconds": 589,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -956,7 +956,7 @@
                       "planned_end": "2026-12-02T11:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -1852,16 +1852,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 30.43,
-            "numerator": 7,
-            "denominator": 23,
+            "value": 33.33,
+            "numerator": 8,
+            "denominator": 24,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 7,
+              "count": 8,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -2015,6 +2015,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 40 минут",
                       "late_seconds": 2407,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800040185",
+                  "name": "Эргашев Мухаммадкарим Шермухаммад Угли",
+                  "slots": [
+                    {
+                      "slot_id": "119539",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T21:30:00+03:00",
+                      "planned_end": "2026-12-02T09:00:00+03:00",
+                      "actual_start": "2026-12-01T21:39:49+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 9 минут",
+                      "late_seconds": 589,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
