@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T12:48:45.343659+00:00",
+      "generated_at": "2026-12-01T13:15:41.197375+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 57.78,
-            "numerator": 26,
+            "value": 60.0,
+            "numerator": 27,
             "denominator": 45,
             "reason": null,
             "basis": "limited_slot_places"
@@ -757,9 +757,33 @@
               "planned_start": "2026-12-01T16:00:00+03:00",
               "planned_end": "2026-12-02T00:00:00+03:00",
               "capacity": 3,
-              "occupied": 0,
-              "free": 3,
-              "couriers": []
+              "occupied": 1,
+              "free": 2,
+              "couriers": [
+                {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "80078",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T16:00:00+03:00",
+                      "planned_end": "2026-12-02T00:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "80079",
