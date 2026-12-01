@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T13:15:41.197375+00:00",
+      "generated_at": "2026-12-01T13:41:20.048142+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -716,10 +716,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-01T16:30:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-01T16:09:00+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -866,8 +866,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 74.07,
-            "numerator": 20,
+            "value": 77.78,
+            "numerator": 21,
             "denominator": 27,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -875,7 +875,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 20,
+              "count": 21,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1197,6 +1197,30 @@
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800099889",
+                  "name": "Олимов Абдуджамил Абдужалолович",
+                  "slots": [
+                    {
+                      "slot_id": "118194",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-01T18:00:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T16:09:00+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Фактический выход найден в перенесённой записи этого курьера. Опоздание считается от исходного времени зафиксированного плана.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null,
+                      "fact_source_slot_id": "124227"
                     }
                   ]
                 },
@@ -1553,9 +1577,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 65.0,
+            "value": 61.9,
             "numerator": 13,
-            "denominator": 20,
+            "denominator": 21,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
@@ -1867,7 +1891,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 7,
+              "count": 8,
               "couriers": [
                 {
                   "courier_id": "1800033763",
@@ -2009,6 +2033,30 @@
                   ]
                 },
                 {
+                  "courier_id": "1800099889",
+                  "name": "Олимов Абдуджамил Абдужалолович",
+                  "slots": [
+                    {
+                      "slot_id": "118194",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-01T18:00:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T16:09:00+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Фактический выход найден в перенесённой записи этого курьера. Опоздание считается от исходного времени зафиксированного плана.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null,
+                      "fact_source_slot_id": "124227"
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800134474",
                   "name": "Саидзода Алишер Нурали",
                   "slots": [
@@ -2044,9 +2092,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 16.67,
+            "value": 16.0,
             "numerator": 4,
-            "denominator": 24,
+            "denominator": 25,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -2151,7 +2199,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 20,
+              "count": 21,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2466,6 +2514,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 49 мин",
                       "late_seconds": 6582,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800099889",
+                  "name": "Олимов Абдуджамил Абдужалолович",
+                  "slots": [
+                    {
+                      "slot_id": "124227",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T16:30:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T16:09:00+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2640,7 +2711,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 24,
+              "count": 25,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -3047,6 +3118,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 49 мин",
                       "late_seconds": 6582,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800099889",
+                  "name": "Олимов Абдуджамил Абдужалолович",
+                  "slots": [
+                    {
+                      "slot_id": "124227",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T16:30:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T16:09:00+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
