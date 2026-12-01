@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T11:39:31.429842+00:00",
+      "generated_at": "2026-12-01T12:23:36.913477+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -698,10 +698,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-01T14:40:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-01T14:41:12+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 72,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2018,16 +2018,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 13.04,
-            "numerator": 3,
-            "denominator": 23,
+            "value": 16.67,
+            "numerator": 4,
+            "denominator": 24,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 3,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1800017327",
@@ -2089,6 +2089,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800134731",
+                  "name": "Норзикулов Озоджон Хасан Угли",
+                  "slots": [
+                    {
+                      "slot_id": "122494",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T14:40:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T14:41:12+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 72,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2608,7 +2631,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 23,
+              "count": 24,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2969,6 +2992,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 6 минут",
                       "late_seconds": 380,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800134731",
+                  "name": "Норзикулов Озоджон Хасан Угли",
+                  "slots": [
+                    {
+                      "slot_id": "122494",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T14:40:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T14:41:12+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 72,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
