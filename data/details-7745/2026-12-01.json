@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T09:31:53.706514+00:00",
+      "generated_at": "2026-12-01T09:58:18.577229+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 53.33,
-            "numerator": 24,
+            "value": 55.56,
+            "numerator": 25,
             "denominator": 45,
             "reason": null,
             "basis": "limited_slot_places"
@@ -802,9 +802,33 @@
               "planned_start": "2026-12-01T20:00:00+03:00",
               "planned_end": "2026-12-02T12:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800080844",
+                  "name": "Рахимов Хафиз Абдурасулович",
+                  "slots": [
+                    {
+                      "slot_id": "119530",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T20:00:00+03:00",
+                      "planned_end": "2026-12-02T12:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "80081",
@@ -2223,8 +2247,32 @@
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1699917748",
+                  "name": "Смирнов Станислав Николаевич",
+                  "slots": [
+                    {
+                      "slot_id": "119246",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-11-30T20:00:00+03:00",
+                      "planned_end": "2026-12-01T12:00:00+03:00",
+                      "actual_start": "2026-12-01T00:00:00+03:00",
+                      "actual_end": "2026-12-01T12:41:15+03:00",
+                      "status": "Опоздал на 4 часа",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Не завершили или ушли раньше",

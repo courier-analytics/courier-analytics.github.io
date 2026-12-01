@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T09:31:53.706514+00:00",
+      "generated_at": "2026-12-01T09:58:18.577229+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -640,10 +640,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-01T12:30:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-01T12:16:48+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -663,10 +663,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-01T12:30:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-01T12:18:15+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1960,16 +1960,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 5.0,
-            "numerator": 1,
-            "denominator": 20,
+            "value": 13.64,
+            "numerator": 3,
+            "denominator": 22,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 1,
+              "count": 3,
               "couriers": [
                 {
                   "courier_id": "1800017327",
@@ -1982,6 +1982,52 @@
                       "planned_start": "2026-12-01T11:00:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
                       "actual_start": "2026-12-01T10:34:35+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800109682",
+                  "name": "Замай Сергей Константинович",
+                  "slots": [
+                    {
+                      "slot_id": "122203",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T12:30:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T12:16:48+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799892159",
+                  "name": "Исмайлов Илхам Айдын Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "122203",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T12:30:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T12:18:15+03:00",
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
@@ -2481,7 +2527,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 20,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2668,6 +2714,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800109682",
+                  "name": "Замай Сергей Константинович",
+                  "slots": [
+                    {
+                      "slot_id": "122203",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T12:30:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T12:16:48+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800135300",
                   "name": "ЗИМИН ДАНИИЛ ДЕНИСОВИЧ",
                   "slots": [
@@ -2678,6 +2747,29 @@
                       "planned_start": "2026-12-01T08:00:00+03:00",
                       "planned_end": "2026-12-01T21:00:00+03:00",
                       "actual_start": "2026-12-01T07:56:02+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799892159",
+                  "name": "Исмайлов Илхам Айдын Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "122203",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T12:30:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T12:18:15+03:00",
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
