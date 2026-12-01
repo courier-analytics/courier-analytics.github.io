@@ -150819,7 +150819,7 @@
       }
     },
     "2026-11-30": {
-      "generated_at": "2026-12-01T03:21:27.076396+00:00",
+      "generated_at": "2026-12-01T03:45:29.714728+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -153792,7 +153792,7 @@
       }
     },
     "2026-12-01": {
-      "generated_at": "2026-12-01T03:25:53.981123+00:00",
+      "generated_at": "2026-12-01T03:50:03.412215+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -153808,8 +153808,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 46.67,
-            "numerator": 21,
+            "value": 44.44,
+            "numerator": 20,
             "denominator": 45,
             "reason": null,
             "basis": "limited_slot_places"
@@ -154305,8 +154305,8 @@
               "planned_start": "2026-12-01T10:00:00+03:00",
               "planned_end": "2026-12-01T23:00:00+03:00",
               "capacity": 4,
-              "occupied": 4,
-              "free": 0,
+              "occupied": 3,
+              "free": 1,
               "couriers": [
                 {
                   "courier_id": "1800009953",
@@ -154357,29 +154357,6 @@
                 {
                   "courier_id": "1699912869",
                   "name": "Постников Алексей Сергеевич",
-                  "slots": [
-                    {
-                      "slot_id": "80076",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-01T10:00:00+03:00",
-                      "planned_end": "2026-12-01T23:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800125641",
-                  "name": "Тургунов Нурилло Иномжон Угли",
                   "slots": [
                     {
                       "slot_id": "80076",
@@ -154621,7 +154598,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 19,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1799982117",
@@ -154992,29 +154969,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800125641",
-                  "name": "Тургунов Нурилло Иномжон Угли",
-                  "slots": [
-                    {
-                      "slot_id": "80076",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-01T10:00:00+03:00",
-                      "planned_end": "2026-12-01T23:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800109182",
                   "name": "Ходжаев Жасурбек",
                   "slots": [
@@ -155069,12 +155023,36 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800125641",
+                  "name": "Тургунов Нурилло Иномжон Угли",
+                  "slots": [
+                    {
+                      "slot_id": "80076",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-01T10:00:00+03:00",
+                      "planned_end": "2026-12-01T23:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-12-01T06:33:53+03:00",
+                      "removed_by": "Тургунов Нурилло Иномжон Угли",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "reconciled": true,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
@@ -155102,7 +155080,7 @@
             }
           ],
           "reconciled": false,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
           "aggregate": {
