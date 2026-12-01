@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T22:17:07.211776+00:00",
+      "generated_at": "2026-12-01T22:41:28.802876+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -46,7 +46,7 @@
                       "planned_start": "2026-12-01T07:00:00+03:00",
                       "planned_end": "2026-12-01T20:00:00+03:00",
                       "actual_start": "2026-12-01T07:45:31+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-01T23:15:00+03:00",
                       "status": "Опоздал на 45 минут",
                       "late_seconds": 2731,
                       "removed_at": null,
@@ -438,7 +438,7 @@
                       "planned_start": "2026-12-01T09:00:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
                       "actual_start": "2026-12-01T10:46:28+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-01T23:15:00+03:00",
                       "status": "Опоздал на 1 час 46 минут",
                       "late_seconds": 6388,
                       "removed_at": null,
@@ -1061,7 +1061,7 @@
                       "planned_start": "2026-12-01T07:00:00+03:00",
                       "planned_end": "2026-12-01T20:00:00+03:00",
                       "actual_start": "2026-12-01T07:45:31+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-01T23:15:00+03:00",
                       "status": "Опоздал на 45 минут",
                       "late_seconds": 2731,
                       "removed_at": null,
@@ -1292,7 +1292,7 @@
                       "planned_start": "2026-12-01T09:00:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
                       "actual_start": "2026-12-01T10:46:28+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-01T23:15:00+03:00",
                       "status": "Опоздал на 1 час 46 минут",
                       "late_seconds": 6388,
                       "removed_at": null,
@@ -1771,7 +1771,7 @@
                       "planned_start": "2026-12-01T07:00:00+03:00",
                       "planned_end": "2026-12-01T20:00:00+03:00",
                       "actual_start": "2026-12-01T07:45:31+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-01T23:15:00+03:00",
                       "status": "Опоздал на 45 минут",
                       "late_seconds": 2731,
                       "removed_at": null,
@@ -1886,7 +1886,7 @@
                       "planned_start": "2026-12-01T09:00:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
                       "actual_start": "2026-12-01T10:46:28+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-01T23:15:00+03:00",
                       "status": "Опоздал на 1 час 46 минут",
                       "late_seconds": 6388,
                       "removed_at": null,
@@ -2591,7 +2591,7 @@
                       "planned_start": "2026-12-01T07:00:00+03:00",
                       "planned_end": "2026-12-01T20:00:00+03:00",
                       "actual_start": "2026-12-01T07:45:31+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-01T23:15:00+03:00",
                       "status": "Опоздал на 45 минут",
                       "late_seconds": 2731,
                       "removed_at": null,
@@ -2821,7 +2821,7 @@
                       "planned_start": "2026-12-01T09:00:00+03:00",
                       "planned_end": "2026-12-01T22:00:00+03:00",
                       "actual_start": "2026-12-01T10:46:28+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-01T23:15:00+03:00",
                       "status": "Опоздал на 1 час 46 минут",
                       "late_seconds": 6388,
                       "removed_at": null,
@@ -3103,8 +3103,31 @@
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 12,
+              "count": 14,
               "couriers": [
+                {
+                  "courier_id": "1800116805",
+                  "name": "Алиджонзода Хусейн",
+                  "slots": [
+                    {
+                      "slot_id": "82460",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T07:00:00+03:00",
+                      "planned_end": "2026-12-01T20:00:00+03:00",
+                      "actual_start": "2026-12-01T07:45:31+03:00",
+                      "actual_end": "2026-12-01T23:15:00+03:00",
+                      "status": "Опоздал на 45 минут",
+                      "late_seconds": 2731,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800033763",
                   "name": "Алиев Ибрагим Эльдарович",
@@ -3234,6 +3257,29 @@
                       "actual_end": "2026-12-02T00:02:46+03:00",
                       "status": "Опоздал на 1 час 4 минуты",
                       "late_seconds": 3843,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800093276",
+                  "name": "Мирзаагаев Ахмед Демирович",
+                  "slots": [
+                    {
+                      "slot_id": "82462",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-01T09:00:00+03:00",
+                      "planned_end": "2026-12-01T22:00:00+03:00",
+                      "actual_start": "2026-12-01T10:46:28+03:00",
+                      "actual_end": "2026-12-01T23:15:00+03:00",
+                      "status": "Опоздал на 1 час 46 минут",
+                      "late_seconds": 6388,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -3575,7 +3621,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 8,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -3601,29 +3647,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800116805",
-                  "name": "Алиджонзода Хусейн",
-                  "slots": [
-                    {
-                      "slot_id": "82460",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-01T07:00:00+03:00",
-                      "planned_end": "2026-12-01T20:00:00+03:00",
-                      "actual_start": "2026-12-01T07:45:31+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 45 минут",
-                      "late_seconds": 2731,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800094612",
                   "name": "Маматкулов Асадбек Низомиддин Угли",
                   "slots": [
@@ -3637,29 +3660,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 8 часов 42 минуты",
                       "late_seconds": 31325,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800093276",
-                  "name": "Мирзаагаев Ахмед Демирович",
-                  "slots": [
-                    {
-                      "slot_id": "82462",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-01T09:00:00+03:00",
-                      "planned_end": "2026-12-01T22:00:00+03:00",
-                      "actual_start": "2026-12-01T10:46:28+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 1 час 46 минут",
-                      "late_seconds": 6388,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
