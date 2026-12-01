@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-01T07:26:43.205565+00:00",
+      "generated_at": "2026-12-01T07:51:06.196475+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 51.11,
-            "numerator": 23,
+            "value": 53.33,
+            "numerator": 24,
             "denominator": 45,
             "reason": null,
             "basis": "limited_slot_places"
@@ -584,8 +584,8 @@
               "planned_start": "2026-12-01T10:00:00+03:00",
               "planned_end": "2026-12-01T23:00:00+03:00",
               "capacity": 4,
-              "occupied": 3,
-              "free": 1,
+              "occupied": 4,
+              "free": 0,
               "couriers": [
                 {
                   "courier_id": "1800009953",
@@ -647,6 +647,29 @@
                       "actual_end": null,
                       "status": "Не вышел",
                       "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799984087",
+                  "name": "Худоёров Уткир Усмонкул Угли",
+                  "slots": [
+                    {
+                      "slot_id": "80076",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T10:00:00+03:00",
+                      "planned_end": "2026-12-01T23:00:00+03:00",
+                      "actual_start": "2026-12-01T10:40:07+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 40 минут",
+                      "late_seconds": 2407,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1643,16 +1666,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 20.0,
-            "numerator": 3,
-            "denominator": 15,
+            "value": 25.0,
+            "numerator": 4,
+            "denominator": 16,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 3,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -1714,6 +1737,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 26 мин",
                       "late_seconds": 5187,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799984087",
+                  "name": "Худоёров Уткир Усмонкул Угли",
+                  "slots": [
+                    {
+                      "slot_id": "80076",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T10:00:00+03:00",
+                      "planned_end": "2026-12-01T23:00:00+03:00",
+                      "actual_start": "2026-12-01T10:40:07+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 40 минут",
+                      "late_seconds": 2407,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2049,7 +2095,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 15,
+              "count": 16,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -2381,6 +2427,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 20 минут",
                       "late_seconds": 1256,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799984087",
+                  "name": "Худоёров Уткир Усмонкул Угли",
+                  "slots": [
+                    {
+                      "slot_id": "80076",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T10:00:00+03:00",
+                      "planned_end": "2026-12-01T23:00:00+03:00",
+                      "actual_start": "2026-12-01T10:40:07+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 40 минут",
+                      "late_seconds": 2407,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
