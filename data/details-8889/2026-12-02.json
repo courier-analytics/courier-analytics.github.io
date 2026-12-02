@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-02": {
-      "generated_at": "2026-12-02T18:05:55.943215+00:00",
+      "generated_at": "2026-12-02T18:49:51.805982+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 79.55,
-            "numerator": 35,
+            "value": 81.82,
+            "numerator": 36,
             "denominator": 44,
             "reason": null,
             "basis": "limited_slot_places"
@@ -588,7 +588,7 @@
                       "planned_start": "2026-12-02T10:00:00+03:00",
                       "planned_end": "2026-12-02T23:00:00+03:00",
                       "actual_start": "2026-12-02T10:22:32+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T21:03:50+03:00",
                       "status": "Опоздал на 22 минуты",
                       "late_seconds": 1352,
                       "removed_at": null,
@@ -646,7 +646,7 @@
                       "planned_start": "2026-12-02T10:00:00+03:00",
                       "planned_end": "2026-12-02T17:00:00+03:00",
                       "actual_start": "2026-12-02T09:19:50+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:30:00+03:00",
                       "status": "Вышел раньше на 40 минут",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -725,9 +725,32 @@
               "planned_start": "2026-12-02T18:00:00+03:00",
               "planned_end": "2026-12-02T22:00:00+03:00",
               "capacity": 5,
-              "occupied": 2,
-              "free": 3,
+              "occupied": 3,
+              "free": 2,
               "couriers": [
+                {
+                  "courier_id": "1799899246",
+                  "name": "Ибрагимов Фахриддин Салимович",
+                  "slots": [
+                    {
+                      "slot_id": "118196",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-02T18:00:00+03:00",
+                      "planned_end": "2026-12-02T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800130881",
                   "name": "Норкобилов Фазлиддин Михлибой",
@@ -2349,7 +2372,7 @@
                       "planned_start": "2026-12-02T10:00:00+03:00",
                       "planned_end": "2026-12-02T17:00:00+03:00",
                       "actual_start": "2026-12-02T09:19:50+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:30:00+03:00",
                       "status": "Вышел раньше на 40 минут",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2395,7 +2418,7 @@
                       "planned_start": "2026-12-02T10:00:00+03:00",
                       "planned_end": "2026-12-02T23:00:00+03:00",
                       "actual_start": "2026-12-02T10:22:32+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T21:03:50+03:00",
                       "status": "Опоздал на 22 минуты",
                       "late_seconds": 1352,
                       "removed_at": null,
@@ -3074,8 +3097,31 @@
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 1,
+              "count": 2,
               "couriers": [
+                {
+                  "courier_id": "1800122838",
+                  "name": "Воропаев Александр Сергеевич",
+                  "slots": [
+                    {
+                      "slot_id": "122520",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-02T10:00:00+03:00",
+                      "planned_end": "2026-12-02T17:00:00+03:00",
+                      "actual_start": "2026-12-02T09:19:50+03:00",
+                      "actual_end": "2026-12-02T19:30:00+03:00",
+                      "status": "Вышел раньше на 40 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1699908049",
                   "name": "Магомедов Ибрагим Рагидинович",
@@ -3103,7 +3149,7 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 3,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -3152,6 +3198,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1799892159",
+                  "name": "Исмайлов Илхам Айдын Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "82473",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-02T10:00:00+03:00",
+                      "planned_end": "2026-12-02T23:00:00+03:00",
+                      "actual_start": "2026-12-02T10:22:32+03:00",
+                      "actual_end": "2026-12-02T21:03:50+03:00",
+                      "status": "Опоздал на 22 минуты",
+                      "late_seconds": 1352,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800094612",
                   "name": "Маматкулов Асадбек Низомиддин Угли",
                   "slots": [
@@ -3178,7 +3247,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 24,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -3240,29 +3309,6 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 139,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800122838",
-                  "name": "Воропаев Александр Сергеевич",
-                  "slots": [
-                    {
-                      "slot_id": "122520",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-02T10:00:00+03:00",
-                      "planned_end": "2026-12-02T17:00:00+03:00",
-                      "actual_start": "2026-12-02T09:19:50+03:00",
-                      "actual_end": null,
-                      "status": "Вышел раньше на 40 минут",
-                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -3378,29 +3424,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 7 минут",
                       "late_seconds": 451,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1799892159",
-                  "name": "Исмайлов Илхам Айдын Оглы",
-                  "slots": [
-                    {
-                      "slot_id": "82473",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-02T10:00:00+03:00",
-                      "planned_end": "2026-12-02T23:00:00+03:00",
-                      "actual_start": "2026-12-02T10:22:32+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 22 минуты",
-                      "late_seconds": 1352,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",

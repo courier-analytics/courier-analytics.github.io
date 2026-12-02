@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-02": {
-      "generated_at": "2026-12-02T18:05:55.943215+00:00",
+      "generated_at": "2026-12-02T18:49:51.805982+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -390,7 +390,7 @@
                       "planned_start": "2026-12-02T09:00:00+03:00",
                       "planned_end": "2026-12-02T22:00:00+03:00",
                       "actual_start": "2026-12-02T09:16:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:30:00+03:00",
                       "status": "Опоздал на 16 минут",
                       "late_seconds": 983,
                       "removed_at": null,
@@ -870,10 +870,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-02T20:00:00+03:00",
                       "planned_end": "2026-12-03T09:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-02T21:05:30+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 1 час 5 минут",
+                      "late_seconds": 3930,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1104,7 +1104,7 @@
                       "planned_start": "2026-12-02T09:00:00+03:00",
                       "planned_end": "2026-12-02T22:00:00+03:00",
                       "actual_start": "2026-12-02T09:16:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:30:00+03:00",
                       "status": "Опоздал на 16 минут",
                       "late_seconds": 983,
                       "removed_at": null,
@@ -1629,7 +1629,7 @@
                       "planned_start": "2026-12-02T09:00:00+03:00",
                       "planned_end": "2026-12-02T22:00:00+03:00",
                       "actual_start": "2026-12-02T09:16:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:30:00+03:00",
                       "status": "Опоздал на 16 минут",
                       "late_seconds": 983,
                       "removed_at": null,
@@ -1959,16 +1959,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 32.0,
-            "numerator": 8,
-            "denominator": 25,
+            "value": 34.62,
+            "numerator": 9,
+            "denominator": 26,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 8,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1799882751",
@@ -2170,6 +2170,29 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800040185",
+                  "name": "Эргашев Мухаммадкарим Шермухаммад Угли",
+                  "slots": [
+                    {
+                      "slot_id": "80094",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T20:00:00+03:00",
+                      "planned_end": "2026-12-03T09:00:00+03:00",
+                      "actual_start": "2026-12-02T21:05:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 5 минут",
+                      "late_seconds": 3930,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
@@ -2280,7 +2303,7 @@
                       "planned_start": "2026-12-02T09:00:00+03:00",
                       "planned_end": "2026-12-02T22:00:00+03:00",
                       "actual_start": "2026-12-02T09:16:23+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:30:00+03:00",
                       "status": "Опоздал на 16 минут",
                       "late_seconds": 983,
                       "removed_at": null,
@@ -2579,7 +2602,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -2614,7 +2637,7 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 3,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1799935750",
@@ -2630,6 +2653,29 @@
                       "actual_end": "2026-12-02T18:30:00+03:00",
                       "status": "Опоздал на 17 минут",
                       "late_seconds": 1070,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800009953",
+                  "name": "Ганиев Журабек Равшанович",
+                  "slots": [
+                    {
+                      "slot_id": "80089",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T09:00:00+03:00",
+                      "planned_end": "2026-12-02T22:00:00+03:00",
+                      "actual_start": "2026-12-02T09:16:23+03:00",
+                      "actual_end": "2026-12-02T19:30:00+03:00",
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 983,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2689,7 +2735,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 17,
+              "count": 16,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -2751,29 +2797,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 27 минут",
                       "late_seconds": 1662,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800009953",
-                  "name": "Ганиев Журабек Равшанович",
-                  "slots": [
-                    {
-                      "slot_id": "80089",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T09:00:00+03:00",
-                      "planned_end": "2026-12-02T22:00:00+03:00",
-                      "actual_start": "2026-12-02T09:16:23+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 16 минут",
-                      "late_seconds": 983,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
