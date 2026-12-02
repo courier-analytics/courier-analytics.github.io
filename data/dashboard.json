@@ -10564,7 +10564,7 @@
       "capacity": 0,
       "fill_percent": null,
       "source": "slots_export",
-      "reported_at": "2026-12-02T18:42:24.909958+00:00",
+      "reported_at": "2026-12-02T19:29:30.348498+00:00",
       "metrics": {
         "slot_fill": {
           "value": null,
@@ -10578,7 +10578,9 @@
           "numerator": 40,
           "denominator": 79,
           "reason": null,
-          "basis": "direct_shop_scheduled_unique_5d_including_day"
+          "basis": "direct_shop_scheduled_unique_5d_including_day",
+          "stale_reason": "active_base_incomplete",
+          "last_success_at": "2026-12-02T18:42:24.909958+00:00"
         },
         "unplanned_work": {
           "value": 16.67,
@@ -10617,7 +10619,7 @@
       "capacity": 93,
       "fill_percent": 46.24,
       "source": "slots_export",
-      "reported_at": "2026-12-02T18:42:24.909958+00:00",
+      "reported_at": "2026-12-02T19:29:30.348498+00:00",
       "metrics": {
         "slot_fill": {
           "value": 46.24,
@@ -10676,7 +10678,7 @@
       "capacity": 45,
       "fill_percent": 64.44,
       "source": "slots_export",
-      "reported_at": "2026-12-02T18:42:24.909958+00:00",
+      "reported_at": "2026-12-02T19:29:30.348498+00:00",
       "metrics": {
         "slot_fill": {
           "value": 64.44,
@@ -10736,7 +10738,7 @@
       "capacity": 0,
       "fill_percent": null,
       "source": "slots_export",
-      "reported_at": "2026-12-02T18:42:24.909958+00:00",
+      "reported_at": "2026-12-02T19:29:30.348498+00:00",
       "metrics": {
         "slot_fill": {
           "value": null,
@@ -10789,7 +10791,7 @@
       "capacity": 38,
       "fill_percent": 89.47,
       "source": "slots_export",
-      "reported_at": "2026-12-02T18:42:24.909958+00:00",
+      "reported_at": "2026-12-02T19:29:30.348498+00:00",
       "metrics": {
         "slot_fill": {
           "value": 89.47,
@@ -10831,9 +10833,7 @@
           "numerator": 20,
           "denominator": 28,
           "reason": null,
-          "basis": "slot_completion_arrived_by_actual_night_end_date",
-          "stale_reason": "completion_history_incomplete",
-          "last_success_at": "2026-12-02T16:15:27.985771+00:00"
+          "basis": "slot_completion_arrived_by_actual_night_end_date"
         }
       }
     },
@@ -10844,7 +10844,7 @@
       "capacity": 33,
       "fill_percent": 81.82,
       "source": "slots_export",
-      "reported_at": "2026-12-02T18:42:24.909958+00:00",
+      "reported_at": "2026-12-02T19:29:30.348498+00:00",
       "metrics": {
         "slot_fill": {
           "value": 81.82,
@@ -10872,14 +10872,18 @@
           "numerator": 13,
           "denominator": 16,
           "reason": null,
-          "basis": "frozen_plan_unique_couriers"
+          "basis": "frozen_plan_unique_couriers",
+          "stale_reason": "planned_booking_missing_from_current_data",
+          "last_success_at": "2026-12-02T18:42:24.909958+00:00"
         },
         "planned_late": {
           "value": 38.46,
           "numerator": 5,
           "denominator": 13,
           "reason": null,
-          "basis": "frozen_plan_unique_couriers"
+          "basis": "frozen_plan_unique_couriers",
+          "stale_reason": "planned_booking_missing_from_current_data",
+          "last_success_at": "2026-12-02T18:42:24.909958+00:00"
         },
         "planned_completion": {
           "value": 70.0,
@@ -10899,7 +10903,7 @@
       "capacity": 0,
       "fill_percent": null,
       "source": "slots_export",
-      "reported_at": "2026-12-02T19:08:39.342485+00:00",
+      "reported_at": "2026-12-02T19:34:21.920661+00:00",
       "metrics": {
         "slot_fill": {
           "value": null,
@@ -10952,30 +10956,30 @@
     {
       "date": "2026-12-02",
       "shop_id": 5818,
-      "booked_places": 50,
+      "booked_places": 51,
       "capacity": 104,
-      "fill_percent": 48.08,
+      "fill_percent": 49.04,
       "source": "slots_export",
-      "reported_at": "2026-12-02T19:08:39.342485+00:00",
+      "reported_at": "2026-12-02T19:34:21.920661+00:00",
       "metrics": {
         "slot_fill": {
-          "value": 48.08,
-          "numerator": 50,
+          "value": 49.04,
+          "numerator": 51,
           "denominator": 104,
           "reason": null,
           "basis": "limited_slot_places"
         },
         "shift_marked": {
-          "value": 68.32,
-          "numerator": 69,
-          "denominator": 101,
+          "value": 68.63,
+          "numerator": 70,
+          "denominator": 102,
           "reason": null,
           "basis": "direct_shop_scheduled_unique_5d_including_day"
         },
         "unplanned_work": {
-          "value": 35.0,
-          "numerator": 21,
-          "denominator": 60,
+          "value": 36.07,
+          "numerator": 22,
+          "denominator": 61,
           "reason": null,
           "basis": "worked_without_frozen_plan_unique_couriers"
         },
@@ -11009,7 +11013,7 @@
       "capacity": 41,
       "fill_percent": 75.61,
       "source": "slots_export",
-      "reported_at": "2026-12-02T19:08:39.342485+00:00",
+      "reported_at": "2026-12-02T19:34:21.920661+00:00",
       "metrics": {
         "slot_fill": {
           "value": 75.61,
@@ -11026,23 +11030,23 @@
           "basis": null
         },
         "unplanned_work": {
-          "value": 34.62,
+          "value": 33.33,
           "numerator": 9,
-          "denominator": 26,
+          "denominator": 27,
           "reason": null,
           "basis": "worked_without_frozen_plan_unique_couriers"
         },
         "planned_attendance": {
-          "value": 80.95,
-          "numerator": 17,
+          "value": 85.71,
+          "numerator": 18,
           "denominator": 21,
           "reason": null,
           "basis": "frozen_plan_unique_couriers"
         },
         "planned_late": {
-          "value": 29.41,
-          "numerator": 5,
-          "denominator": 17,
+          "value": 33.33,
+          "numerator": 6,
+          "denominator": 18,
           "reason": null,
           "basis": "frozen_plan_unique_couriers"
         },
@@ -11069,7 +11073,7 @@
       "capacity": 71,
       "fill_percent": 77.46,
       "source": "slots_export",
-      "reported_at": "2026-12-02T19:08:39.342485+00:00",
+      "reported_at": "2026-12-02T19:34:21.920661+00:00",
       "metrics": {
         "slot_fill": {
           "value": 77.46,
@@ -11122,7 +11126,7 @@
       "capacity": 44,
       "fill_percent": 81.82,
       "source": "slots_export",
-      "reported_at": "2026-12-02T19:08:39.342485+00:00",
+      "reported_at": "2026-12-02T19:34:21.920661+00:00",
       "metrics": {
         "slot_fill": {
           "value": 81.82,
@@ -11175,7 +11179,7 @@
       "capacity": 39,
       "fill_percent": 61.54,
       "source": "slots_export",
-      "reported_at": "2026-12-02T19:08:39.342485+00:00",
+      "reported_at": "2026-12-02T19:34:21.920661+00:00",
       "metrics": {
         "slot_fill": {
           "value": 61.54,

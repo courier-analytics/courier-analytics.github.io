@@ -153792,7 +153792,7 @@
       }
     },
     "2026-12-01": {
-      "generated_at": "2026-12-02T18:42:24.909958+00:00",
+      "generated_at": "2026-12-02T19:29:30.348498+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -156849,7 +156849,7 @@
       }
     },
     "2026-12-02": {
-      "generated_at": "2026-12-02T19:08:39.342485+00:00",
+      "generated_at": "2026-12-02T19:34:21.920661+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -157087,7 +157087,7 @@
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
                       "actual_start": "2026-12-02T08:27:42+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T20:15:00+03:00",
                       "status": "Опоздал на 27 минут",
                       "late_seconds": 1662,
                       "removed_at": null,
@@ -157775,10 +157775,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-02T21:00:00+03:00",
                       "planned_end": "2026-12-03T10:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-02T22:07:24+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 1 час 7 минут",
+                      "late_seconds": 4044,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -157837,8 +157837,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 80.95,
-            "numerator": 17,
+            "value": 85.71,
+            "numerator": 18,
             "denominator": 21,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -157846,7 +157846,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 17,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -157928,7 +157928,7 @@
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
                       "actual_start": "2026-12-02T08:27:42+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T20:15:00+03:00",
                       "status": "Опоздал на 27 минут",
                       "late_seconds": 1662,
                       "removed_at": null,
@@ -158102,6 +158102,30 @@
                   ]
                 },
                 {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович ",
+                  "slots": [
+                    {
+                      "slot_id": "80094",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-02T20:00:00+03:00",
+                      "planned_end": "2026-12-03T09:00:00+03:00",
+                      "actual_start": "2026-12-02T22:07:24+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 7 минут",
+                      "late_seconds": 7644,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Фактический выход найден в перенесённой записи этого курьера. Опоздание считается от исходного времени зафиксированного плана.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null,
+                      "fact_source_slot_id": "80095"
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800132511",
                   "name": "Нематжонов Искандар Умаржон Угли",
                   "slots": [
@@ -158243,7 +158267,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 3,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800121052",
@@ -158265,30 +158289,6 @@
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800056742",
-                  "name": "Маматкулов Хумоюдин Фарходович ",
-                  "slots": [
-                    {
-                      "slot_id": "80094",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-12-02T20:00:00+03:00",
-                      "planned_end": "2026-12-03T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "Запись из плана снята; в текущих записях этого курьера источник подтверждает «Не вышел». Исходный план сохранён.",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null,
-                      "fact_source_slot_id": "80095"
                     }
                   ]
                 },
@@ -158385,16 +158385,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 29.41,
-            "numerator": 5,
-            "denominator": 17,
+            "value": 33.33,
+            "numerator": 6,
+            "denominator": 18,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -158453,7 +158453,7 @@
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
                       "actual_start": "2026-12-02T08:27:42+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T20:15:00+03:00",
                       "status": "Опоздал на 27 минут",
                       "late_seconds": 1662,
                       "removed_at": null,
@@ -158508,6 +158508,30 @@
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович ",
+                  "slots": [
+                    {
+                      "slot_id": "80094",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-02T20:00:00+03:00",
+                      "planned_end": "2026-12-03T09:00:00+03:00",
+                      "actual_start": "2026-12-02T22:07:24+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 7 минут",
+                      "late_seconds": 7644,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Фактический выход найден в перенесённой записи этого курьера. Опоздание считается от исходного времени зафиксированного плана.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null,
+                      "fact_source_slot_id": "80095"
                     }
                   ]
                 }
@@ -158806,9 +158830,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 34.62,
+            "value": 33.33,
             "numerator": 9,
-            "denominator": 26,
+            "denominator": 27,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -159045,7 +159069,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 17,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -159127,7 +159151,7 @@
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
                       "actual_start": "2026-12-02T08:27:42+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T20:15:00+03:00",
                       "status": "Опоздал на 27 минут",
                       "late_seconds": 1662,
                       "removed_at": null,
@@ -159291,6 +159315,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 5 минут",
                       "late_seconds": 332,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович ",
+                  "slots": [
+                    {
+                      "slot_id": "80095",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T21:00:00+03:00",
+                      "planned_end": "2026-12-03T10:00:00+03:00",
+                      "actual_start": "2026-12-02T22:07:24+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 7 минут",
+                      "late_seconds": 4044,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -159484,7 +159531,7 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 6,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1799935750",
@@ -159500,6 +159547,29 @@
                       "actual_end": "2026-12-02T18:30:00+03:00",
                       "status": "Опоздал на 17 минут",
                       "late_seconds": 1070,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1120965906",
+                  "name": "Васильев Александр Михайлович",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:27:42+03:00",
+                      "actual_end": "2026-12-02T20:15:00+03:00",
+                      "status": "Опоздал на 27 минут",
+                      "late_seconds": 1662,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -159628,7 +159698,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 14,
+              "count": 13,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -159667,29 +159737,6 @@
                       "actual_end": null,
                       "status": "Вышел раньше на 39 минут",
                       "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1120965906",
-                  "name": "Васильев Александр Михайлович",
-                  "slots": [
-                    {
-                      "slot_id": "80088",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T08:00:00+03:00",
-                      "planned_end": "2026-12-02T21:00:00+03:00",
-                      "actual_start": "2026-12-02T08:27:42+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 27 минут",
-                      "late_seconds": 1662,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
