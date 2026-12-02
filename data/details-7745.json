@@ -153792,7 +153792,7 @@
       }
     },
     "2026-12-01": {
-      "generated_at": "2026-12-02T05:09:55.202846+00:00",
+      "generated_at": "2026-12-02T05:34:09.262941+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -156826,7 +156826,7 @@
       }
     },
     "2026-12-02": {
-      "generated_at": "2026-12-02T05:14:29.288782+00:00",
+      "generated_at": "2026-12-02T05:38:37.087274+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -156842,8 +156842,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 56.1,
-            "numerator": 23,
+            "value": 58.54,
+            "numerator": 24,
             "denominator": 41,
             "reason": null,
             "basis": "limited_slot_places"
@@ -157040,10 +157040,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-02T08:17:50+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1070,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -157063,10 +157063,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-02T08:27:42+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 27 минут",
+                      "late_seconds": 1662,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -157327,8 +157327,8 @@
               "planned_start": "2026-12-02T10:00:00+03:00",
               "planned_end": "2026-12-02T23:00:00+03:00",
               "capacity": 5,
-              "occupied": 3,
-              "free": 2,
+              "occupied": 4,
+              "free": 1,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -157356,6 +157356,29 @@
                 {
                   "courier_id": "1800132511",
                   "name": "Нематжонов Искандар Умаржон Угли",
+                  "slots": [
+                    {
+                      "slot_id": "80090",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T10:00:00+03:00",
+                      "planned_end": "2026-12-02T23:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799972130",
+                  "name": "Одинаев Саидмаъруфджон Гулмуродович",
                   "slots": [
                     {
                       "slot_id": "80090",
@@ -157592,8 +157615,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 33.33,
-            "numerator": 7,
+            "value": 42.86,
+            "numerator": 9,
             "denominator": 21,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -157601,7 +157624,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 7,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -157622,6 +157645,52 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-01. Исходное начало: 2026-12-02T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-01",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799935750",
+                  "name": "Аскеров Эмиль Салех Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:17:50+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1070,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1120965906",
+                  "name": "Васильев Александр Михайлович",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:27:42+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 27 минут",
+                      "late_seconds": 1662,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -157768,55 +157837,8 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 2,
-              "couriers": [
-                {
-                  "courier_id": "1799935750",
-                  "name": "Аскеров Эмиль Салех Оглы",
-                  "slots": [
-                    {
-                      "slot_id": "80088",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T08:00:00+03:00",
-                      "planned_end": "2026-12-02T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1120965906",
-                  "name": "Васильев Александр Михайлович",
-                  "slots": [
-                    {
-                      "slot_id": "80088",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T08:00:00+03:00",
-                      "planned_end": "2026-12-02T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                }
-              ]
+              "count": 0,
+              "couriers": []
             },
             {
               "title": "Ожидаются",
@@ -158116,17 +158138,64 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 0.0,
-            "numerator": 0,
-            "denominator": 7,
+            "value": 22.22,
+            "numerator": 2,
+            "denominator": 9,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 0,
-              "couriers": []
+              "count": 2,
+              "couriers": [
+                {
+                  "courier_id": "1799935750",
+                  "name": "Аскеров Эмиль Салех Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:17:50+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1070,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1120965906",
+                  "name": "Васильев Александр Михайлович",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:27:42+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 27 минут",
+                      "late_seconds": 1662,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Без опоздания от 15 минут",
@@ -158306,9 +158375,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 22.22,
+            "value": 18.18,
             "numerator": 2,
-            "denominator": 9,
+            "denominator": 11,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -158367,7 +158436,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 7,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -158388,6 +158457,52 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-01. Исходное начало: 2026-12-02T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-01",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799935750",
+                  "name": "Аскеров Эмиль Салех Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:17:50+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1070,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1120965906",
+                  "name": "Васильев Александр Михайлович",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:27:42+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 27 минут",
+                      "late_seconds": 1662,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -158557,7 +158672,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 9,
+              "count": 11,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -158578,6 +158693,52 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-01. Исходное начало: 2026-12-02T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-01",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799935750",
+                  "name": "Аскеров Эмиль Салех Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:17:50+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1070,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1120965906",
+                  "name": "Васильев Александр Михайлович",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T08:27:42+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 27 минут",
+                      "late_seconds": 1662,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
