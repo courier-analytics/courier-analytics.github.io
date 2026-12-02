@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-02": {
-      "generated_at": "2026-12-02T15:25:27.924602+00:00",
+      "generated_at": "2026-12-02T16:54:29.437403+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -773,7 +773,7 @@
                       "planned_end": "2026-12-02T23:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -1269,8 +1269,31 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 1,
+              "count": 2,
               "couriers": [
+                {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "124658",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T19:00:00+03:00",
+                      "planned_end": "2026-12-02T23:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800100693",
                   "name": "Рустамжонов Юсуфжон Маруфжон Угли",
@@ -1298,7 +1321,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 2,
+              "count": 1,
               "couriers": [
                 {
                   "courier_id": "1800091474",
@@ -1310,29 +1333,6 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-02T21:00:00+03:00",
                       "planned_end": "2026-12-03T10:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800121052",
-                  "name": "Маковский Иван Дмитриевич",
-                  "slots": [
-                    {
-                      "slot_id": "124658",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T19:00:00+03:00",
-                      "planned_end": "2026-12-02T23:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -2366,7 +2366,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "completion_history_incomplete",
+            "reason": "shift_end_or_final_status_missing",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
