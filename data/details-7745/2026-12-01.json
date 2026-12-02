@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-02T05:34:09.262941+00:00",
+      "generated_at": "2026-12-02T10:10:34.885578+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -978,10 +978,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-01T22:00:00+03:00",
                       "planned_end": "2026-12-02T11:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-02T10:39:37+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 12 часов 39 минут",
+                      "late_seconds": 45577,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1876,16 +1876,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 36.0,
-            "numerator": 9,
-            "denominator": 25,
+            "value": 38.46,
+            "numerator": 10,
+            "denominator": 26,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 9,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -1928,6 +1928,29 @@
                       "removed_by": null,
                       "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
                       "worked_through": "2026-12-01T23:59:59+03:00",
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1699895572",
+                  "name": "Багавудинов Исмаил Абдулаевич",
+                  "slots": [
+                    {
+                      "slot_id": "80082",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-01T22:00:00+03:00",
+                      "planned_end": "2026-12-02T11:00:00+03:00",
+                      "actual_start": "2026-12-02T10:39:37+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 12 часов 39 минут",
+                      "late_seconds": 45577,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -2493,10 +2516,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": 57.14,
-            "numerator": 12,
-            "denominator": 21,
-            "reason": null,
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -3018,7 +3041,7 @@
               "couriers": []
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         },
         "training": {

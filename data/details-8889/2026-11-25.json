@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-25": {
-      "generated_at": "2026-12-02T05:04:44.655677+00:00",
+      "generated_at": "2026-12-02T05:56:46.514513+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -300,15 +300,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-25T07:00:00+03:00",
                       "planned_end": "2026-11-25T22:00:00+03:00",
-                      "actual_start": "2026-11-24T07:18:59+03:00",
+                      "actual_start": "2026-11-25T00:00:00+03:00",
                       "actual_end": "2026-11-25T10:00:00+03:00",
                       "status": "Вышел раньше на 7 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-11-24. Исходное начало: 2026-11-25T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-11-24",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -1435,11 +1435,11 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 71.43,
-            "numerator": 25,
-            "denominator": 35,
-            "reason": null,
-            "basis": "frozen_plan_unique_couriers"
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "planned_booking_missing_from_current_data",
+            "basis": null
           },
           "groups": [
             {
@@ -1848,15 +1848,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-25T07:00:00+03:00",
                       "planned_end": "2026-11-25T22:00:00+03:00",
-                      "actual_start": "2026-11-24T07:18:59+03:00",
+                      "actual_start": "2026-11-25T00:00:00+03:00",
                       "actual_end": "2026-11-25T10:00:00+03:00",
                       "status": "Вышел раньше на 7 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-11-24. Исходное начало: 2026-11-25T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-11-24",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -2199,12 +2199,36 @@
             },
             {
               "title": "Нет подтверждённых данных",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800122842",
+                  "name": "ФИО не передано источником",
+                  "slots": [
+                    {
+                      "slot_id": "62516",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-25T14:00:00+03:00",
+                      "planned_end": "2026-11-25T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Запись из плана отсутствует в текущих данных",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Снятые смены — история",
-              "count": 5,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1800033763",
@@ -2222,29 +2246,6 @@
                       "late_seconds": null,
                       "removed_at": "2026-11-25T00:34:09+03:00",
                       "removed_by": "Алиев Ибрагим Эльдарович",
-                      "note": "Снятие подтверждено историей бронирования.",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800122842",
-                  "name": "Магомедов Абдула Шамилевич",
-                  "slots": [
-                    {
-                      "slot_id": "62516",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-11-25T14:00:00+03:00",
-                      "planned_end": "2026-11-25T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Снятая смена",
-                      "late_seconds": null,
-                      "removed_at": "2026-11-25T16:01:00+03:00",
-                      "removed_by": "Джамалдаев А",
                       "note": "Снятие подтверждено историей бронирования.",
                       "worked_through": null,
                       "shift_start_source_date": null,
@@ -2324,16 +2325,16 @@
               ]
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
-            "value": 52.0,
-            "numerator": 13,
-            "denominator": 25,
-            "reason": null,
-            "basis": "frozen_plan_unique_couriers"
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "planned_booking_missing_from_current_data",
+            "basis": null
           },
           "groups": [
             {
@@ -2817,15 +2818,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-25T07:00:00+03:00",
                       "planned_end": "2026-11-25T22:00:00+03:00",
-                      "actual_start": "2026-11-24T07:18:59+03:00",
+                      "actual_start": "2026-11-25T00:00:00+03:00",
                       "actual_end": "2026-11-25T10:00:00+03:00",
                       "status": "Вышел раньше на 7 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-11-24. Исходное начало: 2026-11-25T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-11-24",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -2930,7 +2931,7 @@
               "couriers": []
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
@@ -3623,15 +3624,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-25T07:00:00+03:00",
                       "planned_end": "2026-11-25T22:00:00+03:00",
-                      "actual_start": "2026-11-24T07:18:59+03:00",
+                      "actual_start": "2026-11-25T00:00:00+03:00",
                       "actual_end": "2026-11-25T10:00:00+03:00",
                       "status": "Вышел раньше на 7 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-11-24. Исходное начало: 2026-11-25T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-11-24",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -3805,10 +3806,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": 75.86,
-            "numerator": 22,
-            "denominator": 29,
-            "reason": null,
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -4447,15 +4448,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-11-25T07:00:00+03:00",
                       "planned_end": "2026-11-25T22:00:00+03:00",
-                      "actual_start": "2026-11-24T07:18:59+03:00",
+                      "actual_start": "2026-11-25T00:00:00+03:00",
                       "actual_end": "2026-11-25T10:00:00+03:00",
                       "status": "Вышел раньше на 7 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-11-24. Исходное начало: 2026-11-25T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-11-24",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -4514,7 +4515,7 @@
               "couriers": []
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         }
       }
