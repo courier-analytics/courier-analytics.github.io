@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-02": {
-      "generated_at": "2026-12-02T18:49:51.805982+00:00",
+      "generated_at": "2026-12-02T19:08:39.342485+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -355,7 +355,7 @@
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
                       "actual_start": "2026-12-02T07:55:14+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -436,7 +436,7 @@
                       "planned_start": "2026-12-02T09:00:00+03:00",
                       "planned_end": "2026-12-02T22:00:00+03:00",
                       "actual_start": "2026-12-02T08:55:22+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1173,7 +1173,7 @@
                       "planned_start": "2026-12-02T09:00:00+03:00",
                       "planned_end": "2026-12-02T22:00:00+03:00",
                       "actual_start": "2026-12-02T08:55:22+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1727,7 +1727,7 @@
                       "planned_start": "2026-12-02T09:00:00+03:00",
                       "planned_end": "2026-12-02T22:00:00+03:00",
                       "actual_start": "2026-12-02T08:55:22+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2136,7 +2136,7 @@
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
                       "actual_start": "2026-12-02T07:55:14+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2372,7 +2372,7 @@
                       "planned_start": "2026-12-02T09:00:00+03:00",
                       "planned_end": "2026-12-02T22:00:00+03:00",
                       "actual_start": "2026-12-02T08:55:22+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2602,7 +2602,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "completion_history_incomplete",
+            "reason": "shift_end_or_final_status_missing",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -2637,7 +2637,7 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 4,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1799935750",
@@ -2709,6 +2709,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1799937997",
+                  "name": "Джабраилов Имам Дуквахович",
+                  "slots": [
+                    {
+                      "slot_id": "80089",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T09:00:00+03:00",
+                      "planned_end": "2026-12-02T22:00:00+03:00",
+                      "actual_start": "2026-12-02T08:55:22+03:00",
+                      "actual_end": "2026-12-02T19:45:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800017902",
                   "name": "Хамидов Хасанбек Оруфович",
                   "slots": [
@@ -2730,12 +2753,35 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800109182",
+                  "name": "Ходжаев Жасурбек",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T07:55:14+03:00",
+                      "actual_end": "2026-12-02T19:45:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Нет окончательных данных",
-              "count": 16,
+              "count": 14,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -2820,29 +2866,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 26 минут",
                       "late_seconds": 1561,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1799937997",
-                  "name": "Джабраилов Имам Дуквахович",
-                  "slots": [
-                    {
-                      "slot_id": "80089",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T09:00:00+03:00",
-                      "planned_end": "2026-12-02T22:00:00+03:00",
-                      "actual_start": "2026-12-02T08:55:22+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -3047,29 +3070,6 @@
                       "planned_start": "2026-12-02T10:00:00+03:00",
                       "planned_end": "2026-12-02T23:00:00+03:00",
                       "actual_start": "2026-12-02T09:56:59+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800109182",
-                  "name": "Ходжаев Жасурбек",
-                  "slots": [
-                    {
-                      "slot_id": "80088",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T08:00:00+03:00",
-                      "planned_end": "2026-12-02T21:00:00+03:00",
-                      "actual_start": "2026-12-02T07:55:14+03:00",
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
