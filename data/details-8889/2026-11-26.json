@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-26": {
-      "generated_at": "2026-12-02T05:01:28.267304+00:00",
+      "generated_at": "2026-12-02T11:49:07.049201+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -557,15 +557,15 @@
                       "planned_start": "2026-11-26T18:30:00+03:00",
                       "planned_end": "2026-11-26T22:00:00+03:00",
                       "actual_start": "2026-11-26T18:03:34+03:00",
-                      "actual_end": "2026-11-27T23:45:00+03:00",
+                      "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Окончание сшито с выгрузкой за 2026-11-27.",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-11-26T23:59:59+03:00",
                       "shift_start_source_date": null,
-                      "shift_end_source_date": "2026-11-27"
+                      "shift_end_source_date": null
                     }
                   ]
                 },
@@ -1874,15 +1874,15 @@
                       "planned_start": "2026-11-26T18:30:00+03:00",
                       "planned_end": "2026-11-26T22:00:00+03:00",
                       "actual_start": "2026-11-26T18:03:34+03:00",
-                      "actual_end": "2026-11-27T23:45:00+03:00",
+                      "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Окончание сшито с выгрузкой за 2026-11-27.",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-11-26T23:59:59+03:00",
                       "shift_start_source_date": null,
-                      "shift_end_source_date": "2026-11-27"
+                      "shift_end_source_date": null
                     }
                   ]
                 }
@@ -3663,15 +3663,15 @@
                       "planned_start": "2026-11-26T18:30:00+03:00",
                       "planned_end": "2026-11-26T22:00:00+03:00",
                       "actual_start": "2026-11-26T18:03:34+03:00",
-                      "actual_end": "2026-11-27T23:45:00+03:00",
+                      "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Окончание сшито с выгрузкой за 2026-11-27.",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-11-26T23:59:59+03:00",
                       "shift_start_source_date": null,
-                      "shift_end_source_date": "2026-11-27"
+                      "shift_end_source_date": null
                     }
                   ]
                 }
@@ -4287,10 +4287,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": 61.54,
-            "numerator": 16,
-            "denominator": 26,
-            "reason": null,
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -4585,15 +4585,15 @@
                       "planned_start": "2026-11-26T18:30:00+03:00",
                       "planned_end": "2026-11-26T22:00:00+03:00",
                       "actual_start": "2026-11-26T18:03:34+03:00",
-                      "actual_end": "2026-11-27T23:45:00+03:00",
+                      "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Окончание сшито с выгрузкой за 2026-11-27.",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-11-26T23:59:59+03:00",
                       "shift_start_source_date": null,
-                      "shift_end_source_date": "2026-11-27"
+                      "shift_end_source_date": null
                     }
                   ]
                 },
@@ -4910,7 +4910,7 @@
               "couriers": []
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         }
       }

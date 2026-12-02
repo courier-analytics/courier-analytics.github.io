@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-02": {
-      "generated_at": "2026-12-02T10:29:32.190068+00:00",
+      "generated_at": "2026-12-02T12:11:32.201392+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 63.41,
-            "numerator": 26,
+            "value": 65.85,
+            "numerator": 27,
             "denominator": 41,
             "reason": null,
             "basis": "limited_slot_places"
@@ -677,9 +677,33 @@
               "planned_start": "2026-12-02T15:00:00+03:00",
               "planned_end": "2026-12-03T00:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1799882751",
+                  "name": "Маматкулов Зияитдин Кимсанбаевич",
+                  "slots": [
+                    {
+                      "slot_id": "80091",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T15:00:00+03:00",
+                      "planned_end": "2026-12-03T00:00:00+03:00",
+                      "actual_start": "2026-12-02T14:03:14+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 56 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "80092",
@@ -1761,17 +1785,40 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 23.81,
-            "numerator": 5,
-            "denominator": 21,
+            "value": 27.27,
+            "numerator": 6,
+            "denominator": 22,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 5,
+              "count": 6,
               "couriers": [
+                {
+                  "courier_id": "1799882751",
+                  "name": "Маматкулов Зияитдин Кимсанбаевич",
+                  "slots": [
+                    {
+                      "slot_id": "80091",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T15:00:00+03:00",
+                      "planned_end": "2026-12-03T00:00:00+03:00",
+                      "actual_start": "2026-12-02T14:03:14+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 56 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1699918514",
                   "name": "Махмудов Элвар Сардар Оглы",
