@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-02T19:29:30.348498+00:00",
+      "generated_at": "2026-12-02T20:26:41.159927+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -979,7 +979,7 @@
                       "planned_start": "2026-12-01T22:00:00+03:00",
                       "planned_end": "2026-12-02T11:00:00+03:00",
                       "actual_start": "2026-12-02T10:39:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T21:15:00+03:00",
                       "status": "Опоздал на 12 часов 39 минут",
                       "late_seconds": 45577,
                       "removed_at": null,
@@ -1944,7 +1944,7 @@
                       "planned_start": "2026-12-01T22:00:00+03:00",
                       "planned_end": "2026-12-02T11:00:00+03:00",
                       "actual_start": "2026-12-02T10:39:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T21:15:00+03:00",
                       "status": "Опоздал на 12 часов 39 минут",
                       "late_seconds": 45577,
                       "removed_at": null,
@@ -2516,10 +2516,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": 57.14,
-            "numerator": 12,
-            "denominator": 21,
-            "reason": null,
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -3041,7 +3041,7 @@
               "couriers": []
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         },
         "training": {

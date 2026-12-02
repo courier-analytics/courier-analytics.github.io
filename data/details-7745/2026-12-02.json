@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-02": {
-      "generated_at": "2026-12-02T19:34:21.920661+00:00",
+      "generated_at": "2026-12-02T20:30:50.290815+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -286,7 +286,7 @@
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
                       "actual_start": "2026-12-02T07:57:36+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T21:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2028,7 +2028,7 @@
                       "planned_start": "2026-12-02T08:00:00+03:00",
                       "planned_end": "2026-12-02T21:00:00+03:00",
                       "actual_start": "2026-12-02T07:57:36+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-02T21:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2649,14 +2649,37 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 1,
+              "count": 2,
               "couriers": [
+                {
+                  "courier_id": "1699918514",
+                  "name": "Махмудов Элвар Сардар Оглы",
+                  "slots": [
+                    {
+                      "slot_id": "80088",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T08:00:00+03:00",
+                      "planned_end": "2026-12-02T21:00:00+03:00",
+                      "actual_start": "2026-12-02T07:57:36+03:00",
+                      "actual_end": "2026-12-02T21:00:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800132979",
                   "name": "Сайфуллоев Мухаммаджон Исомидинович",
@@ -2851,7 +2874,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 13,
+              "count": 12,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -2959,29 +2982,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 5 минут",
                       "late_seconds": 332,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1699918514",
-                  "name": "Махмудов Элвар Сардар Оглы",
-                  "slots": [
-                    {
-                      "slot_id": "80088",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T08:00:00+03:00",
-                      "planned_end": "2026-12-02T21:00:00+03:00",
-                      "actual_start": "2026-12-02T07:57:36+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
