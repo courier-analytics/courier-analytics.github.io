@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-02": {
-      "generated_at": "2026-12-02T12:11:32.201392+00:00",
+      "generated_at": "2026-12-02T13:19:05.581670+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -769,32 +769,9 @@
               "planned_start": "2026-12-02T20:00:00+03:00",
               "planned_end": "2026-12-03T09:00:00+03:00",
               "capacity": 2,
-              "occupied": 2,
-              "free": 0,
+              "occupied": 1,
+              "free": 1,
               "couriers": [
-                {
-                  "courier_id": "1800056742",
-                  "name": "Маматкулов Хумоюдин Фарходович",
-                  "slots": [
-                    {
-                      "slot_id": "80094",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T20:00:00+03:00",
-                      "planned_end": "2026-12-03T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800080844",
                   "name": "Рахимов Хафиз Абдурасулович",
@@ -827,12 +804,35 @@
               "planned_start": "2026-12-02T21:00:00+03:00",
               "planned_end": "2026-12-03T10:00:00+03:00",
               "capacity": 3,
-              "occupied": 1,
-              "free": 2,
+              "occupied": 2,
+              "free": 1,
               "couriers": [
                 {
                   "courier_id": "1800091474",
                   "name": "Зокиров Иззатуллох",
+                  "slots": [
+                    {
+                      "slot_id": "80095",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-02T21:00:00+03:00",
+                      "planned_end": "2026-12-03T10:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович ",
                   "slots": [
                     {
                       "slot_id": "80095",
@@ -1274,7 +1274,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 3,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800091474",
@@ -1321,29 +1321,6 @@
                       "shift_end_source_date": null
                     }
                   ]
-                },
-                {
-                  "courier_id": "1800056742",
-                  "name": "Маматкулов Хумоюдин Фарходович",
-                  "slots": [
-                    {
-                      "slot_id": "80094",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-02T20:00:00+03:00",
-                      "planned_end": "2026-12-03T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
                 }
               ]
             },
@@ -1354,7 +1331,7 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 1,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -1372,6 +1349,29 @@
                       "late_seconds": null,
                       "removed_at": "2026-12-02T09:43:08+03:00",
                       "removed_by": "Дегтярева София Артемовна",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович ",
+                  "slots": [
+                    {
+                      "slot_id": "80094",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-02T20:00:00+03:00",
+                      "planned_end": "2026-12-03T09:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-12-02T15:25:06+03:00",
+                      "removed_by": "Маматкулов Хумоюдин Фарходович ",
                       "note": "Снятие подтверждено историей бронирования.",
                       "worked_through": null,
                       "shift_start_source_date": null,

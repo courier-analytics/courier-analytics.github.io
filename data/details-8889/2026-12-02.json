@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-02": {
-      "generated_at": "2026-12-02T12:11:32.201392+00:00",
+      "generated_at": "2026-12-02T13:19:05.581670+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -378,8 +378,8 @@
               "planned_start": "2026-12-02T09:00:00+03:00",
               "planned_end": "2026-12-02T22:00:00+03:00",
               "capacity": 7,
-              "occupied": 6,
-              "free": 1,
+              "occupied": 7,
+              "free": 0,
               "couriers": [
                 {
                   "courier_id": "1799990068",
@@ -464,6 +464,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 16 минут",
                       "late_seconds": 4594,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "82472",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-02T09:00:00+03:00",
+                      "planned_end": "2026-12-02T22:00:00+03:00",
+                      "actual_start": "2026-12-02T15:37:18+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов 37 минут",
+                      "late_seconds": 23838,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -702,32 +725,9 @@
               "planned_start": "2026-12-02T18:00:00+03:00",
               "planned_end": "2026-12-02T22:00:00+03:00",
               "capacity": 5,
-              "occupied": 3,
-              "free": 2,
+              "occupied": 2,
+              "free": 3,
               "couriers": [
-                {
-                  "courier_id": "1800120138",
-                  "name": "Ахмедов Рустам Эльшанович",
-                  "slots": [
-                    {
-                      "slot_id": "118196",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-02T18:00:00+03:00",
-                      "planned_end": "2026-12-02T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800099889",
                   "name": "Олимов Абдуджамил Абдужалолович",
@@ -1459,31 +1459,8 @@
             },
             {
               "title": "Ожидаются",
-              "count": 6,
+              "count": 5,
               "couriers": [
-                {
-                  "courier_id": "1800120138",
-                  "name": "Ахмедов Рустам Эльшанович",
-                  "slots": [
-                    {
-                      "slot_id": "118196",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-02T18:00:00+03:00",
-                      "planned_end": "2026-12-02T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1799970585",
                   "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
@@ -1608,7 +1585,7 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 2,
+              "count": 3,
               "couriers": [
                 {
                   "courier_id": "1800033763",
@@ -1626,6 +1603,29 @@
                       "late_seconds": null,
                       "removed_at": "2026-12-02T08:37:34+03:00",
                       "removed_by": "Федорова Анастасия Александровна",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800120138",
+                  "name": "Ахмедов Рустам Эльшанович ",
+                  "slots": [
+                    {
+                      "slot_id": "118196",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-02T18:00:00+03:00",
+                      "planned_end": "2026-12-02T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-12-02T15:56:37+03:00",
+                      "removed_by": "Ахмедов Рустам Эльшанович ",
                       "note": "Снятие подтверждено историей бронирования.",
                       "worked_through": null,
                       "shift_start_source_date": null,
@@ -2177,16 +2177,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 8.7,
-            "numerator": 2,
-            "denominator": 23,
+            "value": 12.5,
+            "numerator": 3,
+            "denominator": 24,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 2,
+              "count": 3,
               "couriers": [
                 {
                   "courier_id": "1800122838",
@@ -2225,6 +2225,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 22 минуты",
                       "late_seconds": 1352,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "82472",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-02T09:00:00+03:00",
+                      "planned_end": "2026-12-02T22:00:00+03:00",
+                      "actual_start": "2026-12-02T15:37:18+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов 37 минут",
+                      "late_seconds": 23838,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2797,7 +2820,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 21,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -3112,6 +3135,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 16 минут",
                       "late_seconds": 4594,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "82472",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-02T09:00:00+03:00",
+                      "planned_end": "2026-12-02T22:00:00+03:00",
+                      "actual_start": "2026-12-02T15:37:18+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов 37 минут",
+                      "late_seconds": 23838,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
