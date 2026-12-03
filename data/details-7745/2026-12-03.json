@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-03": {
-      "generated_at": "2026-12-03T22:46:33.813275+00:00",
+      "generated_at": "2026-12-03T23:11:14.349393+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -772,10 +772,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-03T20:00:00+03:00",
                       "planned_end": "2026-12-04T09:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-04T02:00:48+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 6 часов",
+                      "late_seconds": 21648,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -922,8 +922,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 96.55,
-            "numerator": 28,
+            "value": 100.0,
+            "numerator": 29,
             "denominator": 29,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
@@ -931,7 +931,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 28,
+              "count": 29,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -1251,6 +1251,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-02. Исходное начало: 2026-12-03T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-02",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович",
+                  "slots": [
+                    {
+                      "slot_id": "80106",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-03T20:00:00+03:00",
+                      "planned_end": "2026-12-04T09:00:00+03:00",
+                      "actual_start": "2026-12-04T02:00:48+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов",
+                      "late_seconds": 21648,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -1581,32 +1604,8 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 1,
-              "couriers": [
-                {
-                  "courier_id": "1800056742",
-                  "name": "Маматкулов Хумоюдин Фарходович",
-                  "slots": [
-                    {
-                      "slot_id": "80106",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-03T20:00:00+03:00",
-                      "planned_end": "2026-12-04T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                }
-              ]
+              "count": 0,
+              "couriers": []
             },
             {
               "title": "Ожидаются",
@@ -1629,16 +1628,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 35.71,
-            "numerator": 10,
-            "denominator": 28,
+            "value": 37.93,
+            "numerator": 11,
+            "denominator": 29,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 10,
+              "count": 11,
               "couriers": [
                 {
                   "courier_id": "1699895572",
@@ -1746,6 +1745,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 44 минуты",
                       "late_seconds": 2661,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович",
+                  "slots": [
+                    {
+                      "slot_id": "80106",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-03T20:00:00+03:00",
+                      "planned_end": "2026-12-04T09:00:00+03:00",
+                      "actual_start": "2026-12-04T02:00:48+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов",
+                      "late_seconds": 21648,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2312,7 +2334,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 28,
+              "count": 29,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -2632,6 +2654,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-02. Исходное начало: 2026-12-03T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-02",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович",
+                  "slots": [
+                    {
+                      "slot_id": "80106",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-03T20:00:00+03:00",
+                      "planned_end": "2026-12-04T09:00:00+03:00",
+                      "actual_start": "2026-12-04T02:00:48+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов",
+                      "late_seconds": 21648,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
