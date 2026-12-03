@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-03": {
-      "generated_at": "2026-12-03T11:40:48.931974+00:00",
+      "generated_at": "2026-12-03T12:07:54.260681+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -345,10 +345,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T09:00:00+03:00",
                       "planned_end": "2026-12-03T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-03T14:41:17+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 5 часов 41 минута",
+                      "late_seconds": 20477,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -635,10 +635,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T14:35:00+03:00",
                       "planned_end": "2026-12-03T20:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-03T14:42:16+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 7 минут",
+                      "late_seconds": 436,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -841,8 +841,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 68.97,
-            "numerator": 20,
+            "value": 75.86,
+            "numerator": 22,
             "denominator": 29,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
@@ -850,7 +850,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 20,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -866,6 +866,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 29 минут",
                       "late_seconds": 1749,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800120138",
+                  "name": "Ахмедов Рустам Эльшанович",
+                  "slots": [
+                    {
+                      "slot_id": "82484",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T09:00:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:41:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 5 часов 41 минута",
+                      "late_seconds": 20477,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1073,6 +1096,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 28 минут",
                       "late_seconds": 1683,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800093276",
+                  "name": "Мирзаагаев Ахмед Демирович",
+                  "slots": [
+                    {
+                      "slot_id": "129390",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:35:00+03:00",
+                      "planned_end": "2026-12-03T20:00:00+03:00",
+                      "actual_start": "2026-12-03T14:42:16+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 7 минут",
+                      "late_seconds": 436,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1316,54 +1362,8 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 3,
+              "count": 1,
               "couriers": [
-                {
-                  "courier_id": "1800120138",
-                  "name": "Ахмедов Рустам Эльшанович",
-                  "slots": [
-                    {
-                      "slot_id": "82484",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-03T09:00:00+03:00",
-                      "planned_end": "2026-12-03T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800093276",
-                  "name": "Мирзаагаев Ахмед Демирович",
-                  "slots": [
-                    {
-                      "slot_id": "129390",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-03T14:35:00+03:00",
-                      "planned_end": "2026-12-03T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800095411",
                   "name": "Некрасов Алексей Владимирович",
@@ -1549,16 +1549,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 45.0,
-            "numerator": 9,
-            "denominator": 20,
+            "value": 45.45,
+            "numerator": 10,
+            "denominator": 22,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 9,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1574,6 +1574,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 29 минут",
                       "late_seconds": 1749,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800120138",
+                  "name": "Ахмедов Рустам Эльшанович",
+                  "slots": [
+                    {
+                      "slot_id": "82484",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T09:00:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:41:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 5 часов 41 минута",
+                      "late_seconds": 20477,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1771,7 +1794,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 11,
+              "count": 12,
               "couriers": [
                 {
                   "courier_id": "1800100778",
@@ -1856,6 +1879,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 7 минут",
                       "late_seconds": 477,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800093276",
+                  "name": "Мирзаагаев Ахмед Демирович",
+                  "slots": [
+                    {
+                      "slot_id": "129390",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:35:00+03:00",
+                      "planned_end": "2026-12-03T20:00:00+03:00",
+                      "actual_start": "2026-12-03T14:42:16+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 7 минут",
+                      "late_seconds": 436,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2048,7 +2094,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 20,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2064,6 +2110,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 29 минут",
                       "late_seconds": 1749,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800120138",
+                  "name": "Ахмедов Рустам Эльшанович",
+                  "slots": [
+                    {
+                      "slot_id": "82484",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T09:00:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:41:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 5 часов 41 минута",
+                      "late_seconds": 20477,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2271,6 +2340,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 28 минут",
                       "late_seconds": 1683,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800093276",
+                  "name": "Мирзаагаев Ахмед Демирович",
+                  "slots": [
+                    {
+                      "slot_id": "129390",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:35:00+03:00",
+                      "planned_end": "2026-12-03T20:00:00+03:00",
+                      "actual_start": "2026-12-03T14:42:16+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 7 минут",
+                      "late_seconds": 436,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2537,7 +2629,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 20,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2553,6 +2645,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 29 минут",
                       "late_seconds": 1749,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800120138",
+                  "name": "Ахмедов Рустам Эльшанович",
+                  "slots": [
+                    {
+                      "slot_id": "82484",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T09:00:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:41:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 5 часов 41 минута",
+                      "late_seconds": 20477,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2760,6 +2875,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 28 минут",
                       "late_seconds": 1683,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800093276",
+                  "name": "Мирзаагаев Ахмед Демирович",
+                  "slots": [
+                    {
+                      "slot_id": "129390",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:35:00+03:00",
+                      "planned_end": "2026-12-03T20:00:00+03:00",
+                      "actual_start": "2026-12-03T14:42:16+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 7 минут",
+                      "late_seconds": 436,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",

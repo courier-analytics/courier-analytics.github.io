@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-03": {
-      "generated_at": "2026-12-03T11:40:48.931974+00:00",
+      "generated_at": "2026-12-03T12:07:54.260681+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -703,10 +703,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-03T15:00:00+03:00",
                       "planned_end": "2026-12-04T00:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-03T14:24:37+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел раньше на 35 минут",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -886,8 +886,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 78.57,
-            "numerator": 22,
+            "value": 82.14,
+            "numerator": 23,
             "denominator": 28,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
@@ -895,8 +895,31 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 22,
+              "count": 23,
               "couriers": [
+                {
+                  "courier_id": "1800104389",
+                  "name": "Анисимов Арсений Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "80103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-03T15:00:00+03:00",
+                      "planned_end": "2026-12-04T00:00:00+03:00",
+                      "actual_start": "2026-12-03T14:24:37+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 35 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1699895572",
                   "name": "Багавудинов Исмаил Абдулаевич",
@@ -1436,31 +1459,8 @@
             },
             {
               "title": "Ожидаются",
-              "count": 5,
+              "count": 4,
               "couriers": [
-                {
-                  "courier_id": "1800104389",
-                  "name": "Анисимов Арсений Антонович",
-                  "slots": [
-                    {
-                      "slot_id": "80103",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-03T15:00:00+03:00",
-                      "planned_end": "2026-12-04T00:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800091474",
                   "name": "Зокиров Иззатуллох",
@@ -1571,9 +1571,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 36.36,
+            "value": 34.78,
             "numerator": 8,
-            "denominator": 22,
+            "denominator": 23,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -1770,8 +1770,31 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 14,
+              "count": 15,
               "couriers": [
+                {
+                  "courier_id": "1800104389",
+                  "name": "Анисимов Арсений Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "80103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-03T15:00:00+03:00",
+                      "planned_end": "2026-12-04T00:00:00+03:00",
+                      "actual_start": "2026-12-03T14:24:37+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 35 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1799982117",
                   "name": "Булгакова Анна Дмитриевна",
@@ -2116,8 +2139,31 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 22,
+              "count": 23,
               "couriers": [
+                {
+                  "courier_id": "1800104389",
+                  "name": "Анисимов Арсений Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "80103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-03T15:00:00+03:00",
+                      "planned_end": "2026-12-04T00:00:00+03:00",
+                      "actual_start": "2026-12-03T14:24:37+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 35 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1699895572",
                   "name": "Багавудинов Исмаил Абдулаевич",
