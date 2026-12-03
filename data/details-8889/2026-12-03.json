@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-03": {
-      "generated_at": "2026-12-03T11:15:47.564683+00:00",
+      "generated_at": "2026-12-03T11:40:48.931974+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,9 +18,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 68.29,
-            "numerator": 28,
-            "denominator": 41,
+            "value": 69.05,
+            "numerator": 29,
+            "denominator": 42,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -600,6 +600,41 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T14:00:00+03:00",
                       "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:28:03+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1683,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slot_id": "129390",
+              "scope": "8889ДС_ЛиповыйПарк1",
+              "slot_type": "limited",
+              "planned_start": "2026-12-03T14:35:00+03:00",
+              "planned_end": "2026-12-03T20:00:00+03:00",
+              "capacity": 1,
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800093276",
+                  "name": "Мирзаагаев Ахмед Демирович",
+                  "slots": [
+                    {
+                      "slot_id": "129390",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:35:00+03:00",
+                      "planned_end": "2026-12-03T20:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -806,16 +841,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 67.86,
-            "numerator": 19,
-            "denominator": 28,
+            "value": 68.97,
+            "numerator": 20,
+            "denominator": 29,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1015,6 +1050,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 7 минут",
                       "late_seconds": 477,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800126140",
+                  "name": "Мандрыкин Виталий Артурович",
+                  "slots": [
+                    {
+                      "slot_id": "82486",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:00:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:28:03+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1683,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1284,15 +1342,15 @@
                   ]
                 },
                 {
-                  "courier_id": "1800126140",
-                  "name": "Мандрыкин Виталий Артурович",
+                  "courier_id": "1800093276",
+                  "name": "Мирзаагаев Ахмед Демирович",
                   "slots": [
                     {
-                      "slot_id": "82486",
+                      "slot_id": "129390",
                       "slot_type": "limited",
                       "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-03T14:00:00+03:00",
-                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "planned_start": "2026-12-03T14:35:00+03:00",
+                      "planned_end": "2026-12-03T20:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -1491,16 +1549,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 42.11,
-            "numerator": 8,
-            "denominator": 19,
+            "value": 45.0,
+            "numerator": 9,
+            "denominator": 20,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 8,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1608,6 +1666,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 50 минут",
                       "late_seconds": 3017,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800126140",
+                  "name": "Мандрыкин Виталий Артурович",
+                  "slots": [
+                    {
+                      "slot_id": "82486",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:00:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:28:03+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1683,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1967,7 +2048,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2167,6 +2248,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 7 минут",
                       "late_seconds": 477,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800126140",
+                  "name": "Мандрыкин Виталий Артурович",
+                  "slots": [
+                    {
+                      "slot_id": "82486",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:00:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:28:03+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1683,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2433,7 +2537,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2633,6 +2737,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 7 минут",
                       "late_seconds": 477,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800126140",
+                  "name": "Мандрыкин Виталий Артурович",
+                  "slots": [
+                    {
+                      "slot_id": "82486",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T14:00:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T14:28:03+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 28 минут",
+                      "late_seconds": 1683,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
