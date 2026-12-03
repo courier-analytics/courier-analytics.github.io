@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-03": {
-      "generated_at": "2026-12-03T13:49:42.520132+00:00",
+      "generated_at": "2026-12-03T14:17:21.286376+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -751,7 +751,7 @@
                       "planned_end": "2026-12-04T00:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -1430,8 +1430,31 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 1,
+              "count": 2,
               "couriers": [
+                {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "119487",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-03T17:00:00+03:00",
+                      "planned_end": "2026-12-04T00:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1699934392",
                   "name": "Сапиев Ислам Идрисович",
@@ -1459,7 +1482,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 4,
+              "count": 3,
               "couriers": [
                 {
                   "courier_id": "1800091474",
@@ -1471,29 +1494,6 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-03T21:00:00+03:00",
                       "planned_end": "2026-12-04T10:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800121052",
-                  "name": "Маковский Иван Дмитриевич",
-                  "slots": [
-                    {
-                      "slot_id": "119487",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-03T17:00:00+03:00",
-                      "planned_end": "2026-12-04T00:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
