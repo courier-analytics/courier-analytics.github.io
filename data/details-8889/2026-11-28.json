@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-28": {
-      "generated_at": "2026-12-03T05:58:07.616939+00:00",
+      "generated_at": "2026-12-03T08:51:38.314402+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -1823,7 +1823,7 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -1910,6 +1910,29 @@
                       "late_seconds": null,
                       "removed_at": "2026-11-28T14:50:00+03:00",
                       "removed_by": "Дегтярева София Артемовна",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800035484",
+                  "name": "Мохамед Карим Мохамед Габер",
+                  "slots": [
+                    {
+                      "slot_id": "62559",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-28T21:00:00+03:00",
+                      "planned_end": "2026-11-29T10:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-11-28T09:00:28+03:00",
+                      "removed_by": "Мохамед Карим Мохамед Габер",
                       "note": "Снятие подтверждено историей бронирования.",
                       "worked_through": null,
                       "shift_start_source_date": null,
@@ -3363,10 +3386,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": null,
-            "numerator": null,
-            "denominator": null,
-            "reason": "completion_history_incomplete",
+            "value": 71.43,
+            "numerator": 20,
+            "denominator": 28,
+            "reason": null,
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -4032,7 +4055,7 @@
               "couriers": []
             }
           ],
-          "reconciled": false,
+          "reconciled": true,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         }
       }

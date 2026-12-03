@@ -75675,7 +75675,7 @@
       }
     },
     "2026-11-27": {
-      "generated_at": "2026-12-03T02:52:29.118410+00:00",
+      "generated_at": "2026-12-03T09:56:54.350404+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -80533,7 +80533,7 @@
       }
     },
     "2026-11-28": {
-      "generated_at": "2026-12-03T05:58:07.616939+00:00",
+      "generated_at": "2026-12-03T08:51:38.314402+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -82354,7 +82354,7 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1800108273",
@@ -82441,6 +82441,29 @@
                       "late_seconds": null,
                       "removed_at": "2026-11-28T14:50:00+03:00",
                       "removed_by": "Дегтярева София Артемовна",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800035484",
+                  "name": "Мохамед Карим Мохамед Габер",
+                  "slots": [
+                    {
+                      "slot_id": "62559",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-28T21:00:00+03:00",
+                      "planned_end": "2026-11-29T10:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-11-28T09:00:28+03:00",
+                      "removed_by": "Мохамед Карим Мохамед Габер",
                       "note": "Снятие подтверждено историей бронирования.",
                       "worked_through": null,
                       "shift_start_source_date": null,
@@ -83894,10 +83917,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": null,
-            "numerator": null,
-            "denominator": null,
-            "reason": "completion_history_incomplete",
+            "value": 71.43,
+            "numerator": 20,
+            "denominator": 28,
+            "reason": null,
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -84563,7 +84586,7 @@
               "couriers": []
             }
           ],
-          "reconciled": false,
+          "reconciled": true,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         }
       }
@@ -91851,7 +91874,7 @@
       }
     },
     "2026-12-01": {
-      "generated_at": "2026-12-03T05:47:42.008336+00:00",
+      "generated_at": "2026-12-03T08:47:22.388461+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -95618,7 +95641,7 @@
       }
     },
     "2026-12-02": {
-      "generated_at": "2026-12-03T07:15:57.412727+00:00",
+      "generated_at": "2026-12-03T09:52:32.353583+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -99379,7 +99402,7 @@
       }
     },
     "2026-12-03": {
-      "generated_at": "2026-12-03T07:19:41.923969+00:00",
+      "generated_at": "2026-12-03T10:11:31.667906+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -99395,9 +99418,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 65.0,
-            "numerator": 26,
-            "denominator": 40,
+            "value": 65.85,
+            "numerator": 27,
+            "denominator": 41,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -99849,13 +99872,48 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T10:00:00+03:00",
                       "planned_end": "2026-12-03T23:00:00+03:00",
-                      "actual_start": "2026-12-03T00:00:00+03:00",
+                      "actual_start": "2026-12-02T15:37:18+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": null,
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
+                      "note": "Начало восстановлено из выгрузки за 2026-12-02. Исходное начало: 2026-12-03T00:00:00+03:00.",
+                      "worked_through": null,
+                      "shift_start_source_date": "2026-12-02",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slot_id": "128954",
+              "scope": "8889ДС_ЛиповыйПарк1",
+              "slot_type": "limited",
+              "planned_start": "2026-12-03T10:25:00+03:00",
+              "planned_end": "2026-12-03T22:00:00+03:00",
+              "capacity": 1,
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800035484",
+                  "name": "Мохамед Карим Мохамед Габер",
+                  "slots": [
+                    {
+                      "slot_id": "128954",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T10:25:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T10:48:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 23 минуты",
+                      "late_seconds": 1409,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
@@ -99884,10 +99942,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T11:00:00+03:00",
                       "planned_end": "2026-12-03T21:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-03T10:07:58+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел раньше на 52 минуты",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -100125,16 +100183,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 61.54,
-            "numerator": 16,
-            "denominator": 26,
+            "value": 66.67,
+            "numerator": 18,
+            "denominator": 27,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 16,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -100344,6 +100402,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800035484",
+                  "name": "Мохамед Карим Мохамед Габер",
+                  "slots": [
+                    {
+                      "slot_id": "128954",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T10:25:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T10:48:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 23 минуты",
+                      "late_seconds": 1409,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
+                  "slots": [
+                    {
+                      "slot_id": "128877",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T11:00:00+03:00",
+                      "planned_end": "2026-12-03T21:00:00+03:00",
+                      "actual_start": "2026-12-03T10:07:58+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 52 минуты",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800030975",
                   "name": "Рузалиев Хайрулло Фатхуллоевич",
                   "slots": [
@@ -100353,15 +100457,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T10:00:00+03:00",
                       "planned_end": "2026-12-03T23:00:00+03:00",
-                      "actual_start": "2026-12-03T00:00:00+03:00",
+                      "actual_start": "2026-12-02T15:37:18+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": null,
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
+                      "note": "Начало восстановлено из выгрузки за 2026-12-02. Исходное начало: 2026-12-03T00:00:00+03:00.",
                       "worked_through": null,
-                      "shift_start_source_date": null,
+                      "shift_start_source_date": "2026-12-02",
                       "shift_end_source_date": null
                     }
                   ]
@@ -100560,7 +100664,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 8,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1800033763",
@@ -100641,29 +100745,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T14:00:00+03:00",
                       "planned_end": "2026-12-03T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800133871",
-                  "name": "Обиджонов Фаррух Фирдавсович",
-                  "slots": [
-                    {
-                      "slot_id": "128877",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-03T11:00:00+03:00",
-                      "planned_end": "2026-12-03T21:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -100764,16 +100845,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 37.5,
-            "numerator": 6,
-            "denominator": 16,
+            "value": 38.89,
+            "numerator": 7,
+            "denominator": 18,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 6,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -100868,6 +100949,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800035484",
+                  "name": "Мохамед Карим Мохамед Габер",
+                  "slots": [
+                    {
+                      "slot_id": "128954",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T10:25:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T10:48:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 23 минуты",
+                      "late_seconds": 1409,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800131972",
                   "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
                   "slots": [
@@ -100917,7 +101021,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 10,
+              "count": 11,
               "couriers": [
                 {
                   "courier_id": "1800100778",
@@ -101035,6 +101139,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
+                  "slots": [
+                    {
+                      "slot_id": "128877",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T11:00:00+03:00",
+                      "planned_end": "2026-12-03T21:00:00+03:00",
+                      "actual_start": "2026-12-03T10:07:58+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 52 минуты",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800030975",
                   "name": "Рузалиев Хайрулло Фатхуллоевич",
                   "slots": [
@@ -101044,15 +101171,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T10:00:00+03:00",
                       "planned_end": "2026-12-03T23:00:00+03:00",
-                      "actual_start": "2026-12-03T00:00:00+03:00",
+                      "actual_start": "2026-12-02T15:37:18+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": null,
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
+                      "note": "Начало восстановлено из выгрузки за 2026-12-02. Исходное начало: 2026-12-03T00:00:00+03:00.",
                       "worked_through": null,
-                      "shift_start_source_date": null,
+                      "shift_start_source_date": "2026-12-02",
                       "shift_end_source_date": null
                     }
                   ]
@@ -101171,7 +101298,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 16,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -101381,6 +101508,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800035484",
+                  "name": "Мохамед Карим Мохамед Габер",
+                  "slots": [
+                    {
+                      "slot_id": "128954",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T10:25:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T10:48:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 23 минуты",
+                      "late_seconds": 1409,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
+                  "slots": [
+                    {
+                      "slot_id": "128877",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T11:00:00+03:00",
+                      "planned_end": "2026-12-03T21:00:00+03:00",
+                      "actual_start": "2026-12-03T10:07:58+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 52 минуты",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800030975",
                   "name": "Рузалиев Хайрулло Фатхуллоевич",
                   "slots": [
@@ -101390,15 +101563,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T10:00:00+03:00",
                       "planned_end": "2026-12-03T23:00:00+03:00",
-                      "actual_start": "2026-12-03T00:00:00+03:00",
+                      "actual_start": "2026-12-02T15:37:18+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": null,
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
+                      "note": "Начало восстановлено из выгрузки за 2026-12-02. Исходное начало: 2026-12-03T00:00:00+03:00.",
                       "worked_through": null,
-                      "shift_start_source_date": null,
+                      "shift_start_source_date": "2026-12-02",
                       "shift_end_source_date": null
                     }
                   ]
@@ -101568,7 +101741,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 16,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -101778,6 +101951,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800035484",
+                  "name": "Мохамед Карим Мохамед Габер",
+                  "slots": [
+                    {
+                      "slot_id": "128954",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T10:25:00+03:00",
+                      "planned_end": "2026-12-03T22:00:00+03:00",
+                      "actual_start": "2026-12-03T10:48:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 23 минуты",
+                      "late_seconds": 1409,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
+                  "slots": [
+                    {
+                      "slot_id": "128877",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-03T11:00:00+03:00",
+                      "planned_end": "2026-12-03T21:00:00+03:00",
+                      "actual_start": "2026-12-03T10:07:58+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 52 минуты",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800030975",
                   "name": "Рузалиев Хайрулло Фатхуллоевич",
                   "slots": [
@@ -101787,15 +102006,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-03T10:00:00+03:00",
                       "planned_end": "2026-12-03T23:00:00+03:00",
-                      "actual_start": "2026-12-03T00:00:00+03:00",
+                      "actual_start": "2026-12-02T15:37:18+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": null,
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
+                      "note": "Начало восстановлено из выгрузки за 2026-12-02. Исходное начало: 2026-12-03T00:00:00+03:00.",
                       "worked_through": null,
-                      "shift_start_source_date": null,
+                      "shift_start_source_date": "2026-12-02",
                       "shift_end_source_date": null
                     }
                   ]
