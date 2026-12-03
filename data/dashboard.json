@@ -11234,7 +11234,7 @@
       "capacity": 0,
       "fill_percent": null,
       "source": "slots_export",
-      "reported_at": "2026-12-03T00:24:20.559841+00:00",
+      "reported_at": "2026-12-03T01:46:47.292897+00:00",
       "metrics": {
         "slot_fill": {
           "value": null,
@@ -11248,7 +11248,9 @@
           "numerator": 40,
           "denominator": 75,
           "reason": null,
-          "basis": "direct_shop_scheduled_unique_5d_including_day"
+          "basis": "direct_shop_scheduled_unique_5d_including_day",
+          "stale_reason": "active_base_incomplete",
+          "last_success_at": "2026-12-03T00:24:20.559841+00:00"
         },
         "planned_attendance": {
           "value": null,
@@ -11287,7 +11289,7 @@
       "capacity": 119,
       "fill_percent": 35.29,
       "source": "slots_export",
-      "reported_at": "2026-12-03T00:24:20.559841+00:00",
+      "reported_at": "2026-12-03T01:46:47.292897+00:00",
       "metrics": {
         "slot_fill": {
           "value": 35.29,
@@ -11301,7 +11303,9 @@
           "numerator": 54,
           "denominator": 101,
           "reason": null,
-          "basis": "direct_shop_scheduled_unique_5d_including_day"
+          "basis": "direct_shop_scheduled_unique_5d_including_day",
+          "stale_reason": "active_base_incomplete",
+          "last_success_at": "2026-12-03T00:24:20.559841+00:00"
         },
         "planned_attendance": {
           "value": 0.0,
@@ -11340,7 +11344,7 @@
       "capacity": 41,
       "fill_percent": 58.54,
       "source": "slots_export",
-      "reported_at": "2026-12-03T00:24:20.559841+00:00",
+      "reported_at": "2026-12-03T01:46:47.292897+00:00",
       "metrics": {
         "slot_fill": {
           "value": 58.54,
@@ -11379,9 +11383,9 @@
         },
         "planned_completion": {
           "value": null,
-          "numerator": null,
-          "denominator": null,
-          "reason": "completion_history_incomplete",
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
           "basis": "slot_completion_arrived_by_actual_night_end_date"
         },
         "training": {
@@ -11400,7 +11404,7 @@
       "capacity": 68,
       "fill_percent": 55.88,
       "source": "slots_export",
-      "reported_at": "2026-12-03T00:24:20.559841+00:00",
+      "reported_at": "2026-12-03T01:46:47.292897+00:00",
       "metrics": {
         "slot_fill": {
           "value": 55.88,
@@ -11449,15 +11453,15 @@
     {
       "date": "2026-12-03",
       "shop_id": 8889,
-      "booked_places": 25,
+      "booked_places": 24,
       "capacity": 39,
-      "fill_percent": 64.1,
+      "fill_percent": 61.54,
       "source": "slots_export",
-      "reported_at": "2026-12-03T00:24:20.559841+00:00",
+      "reported_at": "2026-12-03T01:46:47.292897+00:00",
       "metrics": {
         "slot_fill": {
-          "value": 64.1,
-          "numerator": 25,
+          "value": 61.54,
+          "numerator": 24,
           "denominator": 39,
           "reason": null,
           "basis": "limited_slot_places"
@@ -11472,7 +11476,7 @@
         "planned_attendance": {
           "value": 0.0,
           "numerator": 0,
-          "denominator": 25,
+          "denominator": 24,
           "reason": null,
           "basis": "current_limited_bookings_unique_couriers"
         },
@@ -11506,7 +11510,7 @@
       "capacity": 32,
       "fill_percent": 46.88,
       "source": "slots_export",
-      "reported_at": "2026-12-03T00:24:20.559841+00:00",
+      "reported_at": "2026-12-03T01:46:47.292897+00:00",
       "metrics": {
         "slot_fill": {
           "value": 46.88,
@@ -11545,9 +11549,9 @@
         },
         "planned_completion": {
           "value": null,
-          "numerator": 0,
-          "denominator": 0,
-          "reason": "zero_denominator",
+          "numerator": null,
+          "denominator": null,
+          "reason": "completion_history_incomplete",
           "basis": "slot_completion_arrived_by_actual_night_end_date"
         }
       }
