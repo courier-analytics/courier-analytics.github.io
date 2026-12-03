@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-11-26": {
-      "generated_at": "2026-12-03T06:48:40.364151+00:00",
+      "generated_at": "2026-12-03T10:59:15.408130+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -2000,11 +2000,11 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 74.29,
-            "numerator": 26,
-            "denominator": 35,
-            "reason": null,
-            "basis": "frozen_plan_unique_couriers"
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "planned_booking_missing_from_current_data",
+            "basis": null
           },
           "groups": [
             {
@@ -2696,13 +2696,54 @@
             },
             {
               "title": "Нет подтверждённых данных",
-              "count": 0,
-              "couriers": []
-            },
-            {
-              "title": "Снятые смены — история",
-              "count": 8,
+              "count": 5,
               "couriers": [
+                {
+                  "courier_id": "1800030975",
+                  "name": "ФИО не передано источником",
+                  "slots": [
+                    {
+                      "slot_id": "62526",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-26T08:00:00+03:00",
+                      "planned_end": "2026-11-26T21:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Запись из плана отсутствует в текущих данных",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800050823",
+                  "name": "ФИО не передано источником",
+                  "slots": [
+                    {
+                      "slot_id": "62527",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-26T09:00:00+03:00",
+                      "planned_end": "2026-11-26T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Запись из плана отсутствует в текущих данных",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800033763",
                   "name": "Алиев Ибрагим Эльдарович",
@@ -2715,11 +2756,11 @@
                       "planned_end": "2026-11-26T21:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Снятая смена",
+                      "status": "Запись из плана отсутствует в текущих данных",
                       "late_seconds": null,
-                      "removed_at": "2026-11-26T05:00:26+03:00",
-                      "removed_by": "Алиев Ибрагим Эльдарович",
-                      "note": "Снятие подтверждено историей бронирования.",
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
@@ -2738,17 +2779,46 @@
                       "planned_end": "2026-11-27T00:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Снятая смена",
+                      "status": "Запись из плана отсутствует в текущих данных",
                       "late_seconds": null,
-                      "removed_at": "2026-11-26T15:08:09+03:00",
-                      "removed_by": "Горбачева Дарья Дмитриевна ",
-                      "note": "Снятие подтверждено историей бронирования.",
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
                 },
+                {
+                  "courier_id": "1800119813",
+                  "name": "Шокаримов Жахонгир Шохсалимович",
+                  "slots": [
+                    {
+                      "slot_id": "62526",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-11-26T08:00:00+03:00",
+                      "planned_end": "2026-11-26T21:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Запись из плана отсутствует в текущих данных",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Снятые смены — история",
+              "count": 1,
+              "couriers": [
                 {
                   "courier_id": "1800130340",
                   "name": "Мазбутов Шахриёр Умеджонович",
@@ -2771,135 +2841,20 @@
                       "shift_end_source_date": null
                     }
                   ]
-                },
-                {
-                  "courier_id": "1800126140",
-                  "name": "Мандрыкин Виталий Артурович",
-                  "slots": [
-                    {
-                      "slot_id": "99036",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-11-26T14:20:00+03:00",
-                      "planned_end": "2026-11-26T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Снятая смена",
-                      "late_seconds": null,
-                      "removed_at": "2026-11-26T11:47:43+03:00",
-                      "removed_by": "Джамалдаев А",
-                      "note": "Снятие подтверждено историей бронирования.",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800050823",
-                  "name": "Мирзоев Зубайдулло Рахмидинович",
-                  "slots": [
-                    {
-                      "slot_id": "62527",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-11-26T09:00:00+03:00",
-                      "planned_end": "2026-11-26T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Снятая смена",
-                      "late_seconds": null,
-                      "removed_at": "2026-11-26T11:59:29+03:00",
-                      "removed_by": "Джамалдаев А",
-                      "note": "Снятие подтверждено историей бронирования.",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800030975",
-                  "name": "Рузалиев Хайрулло Фатхуллоевич",
-                  "slots": [
-                    {
-                      "slot_id": "62526",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-11-26T08:00:00+03:00",
-                      "planned_end": "2026-11-26T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Снятая смена",
-                      "late_seconds": null,
-                      "removed_at": "2026-11-26T09:24:03+03:00",
-                      "removed_by": "Джамалдаев А",
-                      "note": "Снятие подтверждено историей бронирования.",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800130000",
-                  "name": "Чориев Аскарбек Аброр Угли",
-                  "slots": [
-                    {
-                      "slot_id": "62526",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-11-26T08:00:00+03:00",
-                      "planned_end": "2026-11-26T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Снятая смена",
-                      "late_seconds": null,
-                      "removed_at": "2026-11-26T00:03:54+03:00",
-                      "removed_by": "Чориев Аскарбек Аброр Угли",
-                      "note": "Снятие подтверждено историей бронирования.",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800119813",
-                  "name": "Шокаримов Жахонгир Шохсалимович",
-                  "slots": [
-                    {
-                      "slot_id": "62526",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-11-26T08:00:00+03:00",
-                      "planned_end": "2026-11-26T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Снятая смена",
-                      "late_seconds": null,
-                      "removed_at": "2026-11-26T09:41:24+03:00",
-                      "removed_by": "Джамалдаев А",
-                      "note": "Снятие подтверждено историей бронирования.",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
                 }
               ]
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
-            "value": 61.54,
-            "numerator": 16,
-            "denominator": 26,
-            "reason": null,
-            "basis": "frozen_plan_unique_couriers"
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "planned_booking_missing_from_current_data",
+            "basis": null
           },
           "groups": [
             {
@@ -3521,7 +3476,7 @@
               "couriers": []
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
