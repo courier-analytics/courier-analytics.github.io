@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-01": {
-      "generated_at": "2026-12-02T23:47:55.286219+00:00",
+      "generated_at": "2026-12-03T05:47:42.008336+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -993,11 +993,11 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": null,
-            "numerator": null,
-            "denominator": null,
-            "reason": "planned_booking_missing_from_current_data",
-            "basis": null
+            "value": 88.89,
+            "numerator": 24,
+            "denominator": 27,
+            "reason": null,
+            "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
@@ -1596,36 +1596,12 @@
             },
             {
               "title": "Нет подтверждённых данных",
-              "count": 1,
-              "couriers": [
-                {
-                  "courier_id": "1800030975",
-                  "name": "ФИО не передано источником",
-                  "slots": [
-                    {
-                      "slot_id": "82461",
-                      "slot_type": "limited",
-                      "scope": "",
-                      "planned_start": "2026-12-01T08:00:00+03:00",
-                      "planned_end": "2026-12-01T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Запись из плана отсутствует в текущих данных",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                }
-              ]
+              "count": 0,
+              "couriers": []
             },
             {
               "title": "Снятые смены — история",
-              "count": 3,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1799899246",
@@ -1695,20 +1671,43 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "82461",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-01T08:00:00+03:00",
+                      "planned_end": "2026-12-01T21:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-12-01T01:32:10+03:00",
+                      "removed_by": "Рузалиев Хайрулло Фатхуллоевич",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             }
           ],
-          "reconciled": false,
+          "reconciled": true,
           "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
-            "value": null,
-            "numerator": null,
-            "denominator": null,
-            "reason": "planned_booking_missing_from_current_data",
-            "basis": null
+            "value": 58.33,
+            "numerator": 14,
+            "denominator": 24,
+            "reason": null,
+            "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
@@ -2283,7 +2282,7 @@
               "couriers": []
             }
           ],
-          "reconciled": false,
+          "reconciled": true,
           "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
