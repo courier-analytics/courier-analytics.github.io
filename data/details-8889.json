@@ -80556,7 +80556,7 @@
       }
     },
     "2026-11-28": {
-      "generated_at": "2026-12-04T18:58:23.572169+00:00",
+      "generated_at": "2026-12-04T22:04:41.111103+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -83940,10 +83940,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": 71.43,
-            "numerator": 20,
-            "denominator": 28,
-            "reason": null,
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -84609,13 +84609,13 @@
               "couriers": []
             }
           ],
-          "reconciled": true,
+          "reconciled": false,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         }
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-12-04T20:22:31.498445+00:00",
+      "generated_at": "2026-12-04T21:59:35.689466+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -103006,7 +103006,7 @@
       }
     },
     "2026-12-04": {
-      "generated_at": "2026-12-04T21:49:17.695201+00:00",
+      "generated_at": "2026-12-04T22:16:49.389928+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -103460,7 +103460,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:03:05+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T22:45:00+03:00",
                       "status": "Вышел раньше на 56 минут",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -104247,7 +104247,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:03:05+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T22:45:00+03:00",
                       "status": "Вышел раньше на 56 минут",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -104985,7 +104985,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:03:05+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T22:45:00+03:00",
                       "status": "Вышел раньше на 56 минут",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -105561,7 +105561,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:03:05+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T22:45:00+03:00",
                       "status": "Вышел раньше на 56 минут",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -105705,7 +105705,7 @@
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1800106928",
@@ -105830,6 +105830,29 @@
                       "actual_end": "2026-12-04T23:44:46+03:00",
                       "status": "Опоздал на 42 минуты",
                       "late_seconds": 2565,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800134474",
+                  "name": "Саидзода Алишер Нурали",
+                  "slots": [
+                    {
+                      "slot_id": "82495",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-04T09:00:00+03:00",
+                      "planned_end": "2026-12-04T22:00:00+03:00",
+                      "actual_start": "2026-12-04T08:03:05+03:00",
+                      "actual_end": "2026-12-04T22:45:00+03:00",
+                      "status": "Вышел раньше на 56 минут",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -106056,7 +106079,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 8,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1800017327",
@@ -106197,29 +106220,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800134474",
-                  "name": "Саидзода Алишер Нурали",
-                  "slots": [
-                    {
-                      "slot_id": "82495",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-04T09:00:00+03:00",
-                      "planned_end": "2026-12-04T22:00:00+03:00",
-                      "actual_start": "2026-12-04T08:03:05+03:00",
-                      "actual_end": null,
-                      "status": "Вышел раньше на 56 минут",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800121394",
                   "name": "Шокаримов Шохрух Шохсалимович",
                   "slots": [
@@ -106251,7 +106251,7 @@
       }
     },
     "2026-12-05": {
-      "generated_at": "2026-12-04T21:55:08.239055+00:00",
+      "generated_at": "2026-12-04T22:23:15.741980+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -106616,8 +106616,8 @@
               "planned_start": "2026-12-05T09:00:00+03:00",
               "planned_end": "2026-12-05T22:00:00+03:00",
               "capacity": 8,
-              "occupied": 8,
-              "free": 0,
+              "occupied": 7,
+              "free": 1,
               "couriers": [
                 {
                   "courier_id": "1800106928",
@@ -106714,29 +106714,6 @@
                 {
                   "courier_id": "1800133871",
                   "name": "Обиджонов Фаррух Фирдавсович",
-                  "slots": [
-                    {
-                      "slot_id": "82509",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-05T09:00:00+03:00",
-                      "planned_end": "2026-12-05T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800030975",
-                  "name": "Рузалиев Хайрулло Фатхуллоевич",
                   "slots": [
                     {
                       "slot_id": "82509",
@@ -106893,12 +106870,35 @@
               "planned_start": "2026-12-05T11:00:00+03:00",
               "planned_end": "2026-12-05T22:00:00+03:00",
               "capacity": 2,
-              "occupied": 1,
-              "free": 1,
+              "occupied": 2,
+              "free": 0,
               "couriers": [
                 {
                   "courier_id": "1800093276",
                   "name": "Мирзаагаев Ахмед Демирович",
+                  "slots": [
+                    {
+                      "slot_id": "133300",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T11:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
                   "slots": [
                     {
                       "slot_id": "133300",
@@ -107097,7 +107097,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 30,
+              "count": 29,
               "couriers": [
                 {
                   "courier_id": "1800033763",
@@ -107606,29 +107606,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800030975",
-                  "name": "Рузалиев Хайрулло Фатхуллоевич",
-                  "slots": [
-                    {
-                      "slot_id": "82509",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-05T09:00:00+03:00",
-                      "planned_end": "2026-12-05T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800131972",
                   "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
                   "slots": [
@@ -107798,12 +107775,36 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800030975",
+                  "name": "Рузалиев Хайрулло Фатхуллоевич",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-12-05T01:02:14+03:00",
+                      "removed_by": "Рузалиев Хайрулло Фатхуллоевич",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "reconciled": true,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
@@ -107831,7 +107832,7 @@
             }
           ],
           "reconciled": false,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
           "aggregate": {
