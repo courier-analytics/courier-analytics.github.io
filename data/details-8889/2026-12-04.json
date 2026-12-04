@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-04": {
-      "generated_at": "2026-12-04T18:28:05.073751+00:00",
+      "generated_at": "2026-12-04T18:54:23.672075+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -144,7 +144,7 @@
                       "planned_start": "2026-12-04T07:00:00+03:00",
                       "planned_end": "2026-12-04T20:00:00+03:00",
                       "actual_start": "2026-12-04T09:35:33+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:45:00+03:00",
                       "status": "Опоздал на 2 часа 35 минут",
                       "late_seconds": 9333,
                       "removed_at": null,
@@ -514,7 +514,7 @@
                       "planned_start": "2026-12-04T10:00:00+03:00",
                       "planned_end": "2026-12-04T23:00:00+03:00",
                       "actual_start": "2026-12-04T09:40:32+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -966,7 +966,7 @@
                       "planned_start": "2026-12-04T10:00:00+03:00",
                       "planned_end": "2026-12-04T23:00:00+03:00",
                       "actual_start": "2026-12-04T09:40:32+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1335,7 +1335,7 @@
                       "planned_start": "2026-12-04T07:00:00+03:00",
                       "planned_end": "2026-12-04T20:00:00+03:00",
                       "actual_start": "2026-12-04T09:35:33+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:45:00+03:00",
                       "status": "Опоздал на 2 часа 35 минут",
                       "late_seconds": 9333,
                       "removed_at": null,
@@ -1744,7 +1744,7 @@
                       "planned_start": "2026-12-04T07:00:00+03:00",
                       "planned_end": "2026-12-04T20:00:00+03:00",
                       "actual_start": "2026-12-04T09:35:33+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:45:00+03:00",
                       "status": "Опоздал на 2 часа 35 минут",
                       "late_seconds": 9333,
                       "removed_at": null,
@@ -1819,7 +1819,7 @@
                       "planned_start": "2026-12-04T10:00:00+03:00",
                       "planned_end": "2026-12-04T23:00:00+03:00",
                       "actual_start": "2026-12-04T09:40:32+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2281,7 +2281,7 @@
                       "planned_start": "2026-12-04T10:00:00+03:00",
                       "planned_end": "2026-12-04T23:00:00+03:00",
                       "actual_start": "2026-12-04T09:40:32+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:45:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2649,7 +2649,7 @@
                       "planned_start": "2026-12-04T07:00:00+03:00",
                       "planned_end": "2026-12-04T20:00:00+03:00",
                       "actual_start": "2026-12-04T09:35:33+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:45:00+03:00",
                       "status": "Опоздал на 2 часа 35 минут",
                       "late_seconds": 9333,
                       "removed_at": null,
@@ -2730,8 +2730,31 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 3,
+              "count": 5,
               "couriers": [
+                {
+                  "courier_id": "1800108759",
+                  "name": "Белкин Дмитрий Алексеевич",
+                  "slots": [
+                    {
+                      "slot_id": "82496",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-04T10:00:00+03:00",
+                      "planned_end": "2026-12-04T23:00:00+03:00",
+                      "actual_start": "2026-12-04T09:40:32+03:00",
+                      "actual_end": "2026-12-04T19:45:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800138130",
                   "name": "Бовкунов Алексей Дмитриевич",
@@ -2800,12 +2823,35 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800119813",
+                  "name": "Шокаримов Жахонгир Шохсалимович",
+                  "slots": [
+                    {
+                      "slot_id": "82492",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-04T07:00:00+03:00",
+                      "planned_end": "2026-12-04T20:00:00+03:00",
+                      "actual_start": "2026-12-04T09:35:33+03:00",
+                      "actual_end": "2026-12-04T19:45:00+03:00",
+                      "status": "Опоздал на 2 часа 35 минут",
+                      "late_seconds": 9333,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Нет окончательных данных",
-              "count": 18,
+              "count": 16,
               "couriers": [
                 {
                   "courier_id": "1800033763",
@@ -2826,29 +2872,6 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-03. Исходное начало: 2026-12-04T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-03",
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800108759",
-                  "name": "Белкин Дмитрий Алексеевич",
-                  "slots": [
-                    {
-                      "slot_id": "82496",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-04T10:00:00+03:00",
-                      "planned_end": "2026-12-04T23:00:00+03:00",
-                      "actual_start": "2026-12-04T09:40:32+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -3183,29 +3206,6 @@
                       "actual_end": null,
                       "status": "Вышел раньше на 56 минут",
                       "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800119813",
-                  "name": "Шокаримов Жахонгир Шохсалимович",
-                  "slots": [
-                    {
-                      "slot_id": "82492",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-04T07:00:00+03:00",
-                      "planned_end": "2026-12-04T20:00:00+03:00",
-                      "actual_start": "2026-12-04T09:35:33+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 2 часа 35 минут",
-                      "late_seconds": 9333,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
