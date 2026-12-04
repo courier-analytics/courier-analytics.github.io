@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-04": {
-      "generated_at": "2026-12-04T18:02:45.381125+00:00",
+      "generated_at": "2026-12-04T18:28:05.073751+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 67.39,
-            "numerator": 31,
+            "value": 69.57,
+            "numerator": 32,
             "denominator": 46,
             "reason": null,
             "basis": "limited_slot_places"
@@ -310,7 +310,7 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T21:00:00+03:00",
                       "actual_start": "2026-12-04T11:24:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T21:13:20+03:00",
                       "status": "Опоздал на 3 часа 24 минуты",
                       "late_seconds": 12277,
                       "removed_at": null,
@@ -359,6 +359,23 @@
                       "actual_end": null,
                       "status": "Опоздал на 16 минут",
                       "late_seconds": 997,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    },
+                    {
+                      "slot_id": "80124",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T23:00:00+03:00",
+                      "planned_end": "2026-12-05T12:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -483,7 +500,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:50:18+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -529,7 +546,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:46:51+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -979,10 +996,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-04T21:00:00+03:00",
                       "planned_end": "2026-12-05T10:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-04T20:18:48+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел раньше на 41 минута",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1002,10 +1019,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-04T21:00:00+03:00",
                       "planned_end": "2026-12-05T10:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-04T20:36:30+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1024,9 +1041,50 @@
               "planned_start": "2026-12-04T23:00:00+03:00",
               "planned_end": "2026-12-05T12:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1699917748",
+                  "name": "Смирнов Станислав Николаевич",
+                  "slots": [
+                    {
+                      "slot_id": "80114",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T08:00:00+03:00",
+                      "planned_end": "2026-12-04T21:00:00+03:00",
+                      "actual_start": "2026-12-04T08:16:37+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 997,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    },
+                    {
+                      "slot_id": "80124",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T23:00:00+03:00",
+                      "planned_end": "2026-12-05T12:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "groups": [],
@@ -1035,8 +1093,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 79.17,
-            "numerator": 19,
+            "value": 83.33,
+            "numerator": 20,
             "denominator": 24,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -1044,7 +1102,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -1149,8 +1207,31 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:50:18+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:00:00+03:00",
                       "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800091474",
+                  "name": "Зокиров Иззатуллох",
+                  "slots": [
+                    {
+                      "slot_id": "80123",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T21:00:00+03:00",
+                      "planned_end": "2026-12-05T10:00:00+03:00",
+                      "actual_start": "2026-12-04T20:18:48+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 41 минута",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -1287,7 +1368,7 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T21:00:00+03:00",
                       "actual_start": "2026-12-04T11:24:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T21:13:20+03:00",
                       "status": "Опоздал на 3 часа 24 минуты",
                       "late_seconds": 12277,
                       "removed_at": null,
@@ -1333,7 +1414,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:46:51+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1585,32 +1666,8 @@
             },
             {
               "title": "Ожидаются",
-              "count": 1,
-              "couriers": [
-                {
-                  "courier_id": "1800091474",
-                  "name": "Зокиров Иззатуллох",
-                  "slots": [
-                    {
-                      "slot_id": "80123",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-04T21:00:00+03:00",
-                      "planned_end": "2026-12-05T10:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                }
-              ]
+              "count": 0,
+              "couriers": []
             },
             {
               "title": "Нет подтверждённых данных",
@@ -1628,9 +1685,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 47.37,
+            "value": 45.0,
             "numerator": 9,
-            "denominator": 19,
+            "denominator": 20,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
@@ -1719,7 +1776,7 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T21:00:00+03:00",
                       "actual_start": "2026-12-04T11:24:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T21:13:20+03:00",
                       "status": "Опоздал на 3 часа 24 минуты",
                       "late_seconds": 12277,
                       "removed_at": null,
@@ -1850,7 +1907,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 10,
+              "count": 11,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -1909,8 +1966,31 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:50:18+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:00:00+03:00",
                       "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800091474",
+                  "name": "Зокиров Иззатуллох",
+                  "slots": [
+                    {
+                      "slot_id": "80123",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T21:00:00+03:00",
+                      "planned_end": "2026-12-05T10:00:00+03:00",
+                      "actual_start": "2026-12-04T20:18:48+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 41 минута",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -2047,7 +2127,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:46:51+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2095,16 +2175,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 24.0,
-            "numerator": 6,
-            "denominator": 25,
+            "value": 25.93,
+            "numerator": 7,
+            "denominator": 27,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 6,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1799880477",
@@ -2243,12 +2323,35 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800040185",
+                  "name": "Эргашев Мухаммадкарим Шермухаммад Угли",
+                  "slots": [
+                    {
+                      "slot_id": "80123",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T21:00:00+03:00",
+                      "planned_end": "2026-12-05T10:00:00+03:00",
+                      "actual_start": "2026-12-04T20:36:30+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Вышли по плану",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -2353,8 +2456,31 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:50:18+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:00:00+03:00",
                       "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800091474",
+                  "name": "Зокиров Иззатуллох",
+                  "slots": [
+                    {
+                      "slot_id": "80123",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T21:00:00+03:00",
+                      "planned_end": "2026-12-05T10:00:00+03:00",
+                      "actual_start": "2026-12-04T20:18:48+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 41 минута",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -2491,7 +2617,7 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T21:00:00+03:00",
                       "actual_start": "2026-12-04T11:24:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T21:13:20+03:00",
                       "status": "Опоздал на 3 часа 24 минуты",
                       "late_seconds": 12277,
                       "removed_at": null,
@@ -2537,7 +2663,7 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:46:51+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T19:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2609,6 +2735,23 @@
                       "actual_end": null,
                       "status": "Опоздал на 16 минут",
                       "late_seconds": 997,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    },
+                    {
+                      "slot_id": "80124",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T23:00:00+03:00",
+                      "planned_end": "2026-12-05T12:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2704,7 +2847,7 @@
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 1,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800091474",
@@ -2728,13 +2871,82 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800132243",
+                  "name": "Насонов Владимир Константинович",
+                  "slots": [
+                    {
+                      "slot_id": "80114",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T08:00:00+03:00",
+                      "planned_end": "2026-12-04T21:00:00+03:00",
+                      "actual_start": "2026-12-04T11:24:37+03:00",
+                      "actual_end": "2026-12-04T21:13:20+03:00",
+                      "status": "Опоздал на 3 часа 24 минуты",
+                      "late_seconds": 12277,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 1,
+              "count": 3,
               "couriers": [
+                {
+                  "courier_id": "1800050764",
+                  "name": "Зироян Хачатур Давидович",
+                  "slots": [
+                    {
+                      "slot_id": "80115",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T09:00:00+03:00",
+                      "planned_end": "2026-12-04T22:00:00+03:00",
+                      "actual_start": "2026-12-04T08:50:18+03:00",
+                      "actual_end": "2026-12-04T19:00:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799972130",
+                  "name": "Одинаев Саидмаъруфджон Гулмуродович",
+                  "slots": [
+                    {
+                      "slot_id": "80115",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T09:00:00+03:00",
+                      "planned_end": "2026-12-04T22:00:00+03:00",
+                      "actual_start": "2026-12-04T08:46:51+03:00",
+                      "actual_end": "2026-12-04T19:00:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800135331",
                   "name": "Шармазанов Илья Ильич",
@@ -2762,7 +2974,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 21,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800009953",
@@ -2821,29 +3033,6 @@
                       "planned_start": "2026-12-04T09:00:00+03:00",
                       "planned_end": "2026-12-04T22:00:00+03:00",
                       "actual_start": "2026-12-04T08:58:12+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800050764",
-                  "name": "Зироян Хачатур Давидович",
-                  "slots": [
-                    {
-                      "slot_id": "80115",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-04T09:00:00+03:00",
-                      "planned_end": "2026-12-04T22:00:00+03:00",
-                      "actual_start": "2026-12-04T08:50:18+03:00",
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
@@ -2972,29 +3161,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800132243",
-                  "name": "Насонов Владимир Константинович",
-                  "slots": [
-                    {
-                      "slot_id": "80114",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-04T08:00:00+03:00",
-                      "planned_end": "2026-12-04T21:00:00+03:00",
-                      "actual_start": "2026-12-04T11:24:37+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 3 часа 24 минуты",
-                      "late_seconds": 12277,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800132511",
                   "name": "Нематжонов Искандар Умаржон Угли",
                   "slots": [
@@ -3005,29 +3171,6 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T21:00:00+03:00",
                       "actual_start": "2026-12-04T07:43:53+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1799972130",
-                  "name": "Одинаев Саидмаъруфджон Гулмуродович",
-                  "slots": [
-                    {
-                      "slot_id": "80115",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-04T09:00:00+03:00",
-                      "planned_end": "2026-12-04T22:00:00+03:00",
-                      "actual_start": "2026-12-04T08:46:51+03:00",
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
