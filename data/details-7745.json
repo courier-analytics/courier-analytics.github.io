@@ -160042,7 +160042,7 @@
       }
     },
     "2026-12-03": {
-      "generated_at": "2026-12-04T05:10:06.998661+00:00",
+      "generated_at": "2026-12-04T05:34:01.853334+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -163640,7 +163640,7 @@
       }
     },
     "2026-12-04": {
-      "generated_at": "2026-12-04T05:14:38.414838+00:00",
+      "generated_at": "2026-12-04T05:38:25.099127+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -163656,9 +163656,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 53.49,
+            "value": 52.27,
             "numerator": 23,
-            "denominator": 43,
+            "denominator": 44,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -163970,10 +163970,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T21:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-04T08:16:37+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 997,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -164157,6 +164157,17 @@
                   ]
                 }
               ]
+            },
+            {
+              "slot_id": "131091",
+              "scope": "7745ДС_Мосфильмовская74",
+              "slot_type": "limited",
+              "planned_start": "2026-12-04T09:00:00+03:00",
+              "planned_end": "2026-12-04T21:00:00+03:00",
+              "capacity": 1,
+              "occupied": 0,
+              "free": 1,
+              "couriers": []
             },
             {
               "slot_id": "80116",
@@ -164463,8 +164474,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 25.0,
-            "numerator": 6,
+            "value": 29.17,
+            "numerator": 7,
             "denominator": 24,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -164472,7 +164483,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 6,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -164590,6 +164601,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1699917748",
+                  "name": "Смирнов Станислав Николаевич",
+                  "slots": [
+                    {
+                      "slot_id": "80114",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T08:00:00+03:00",
+                      "planned_end": "2026-12-04T21:00:00+03:00",
+                      "actual_start": "2026-12-04T08:16:37+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 997,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800109182",
                   "name": "Ходжаев Жасурбек",
                   "slots": [
@@ -164616,7 +164650,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 5,
+              "count": 4,
               "couriers": [
                 {
                   "courier_id": "1699932352",
@@ -164644,29 +164678,6 @@
                 {
                   "courier_id": "1800132243",
                   "name": "Насонов Владимир Константинович",
-                  "slots": [
-                    {
-                      "slot_id": "80114",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-04T08:00:00+03:00",
-                      "planned_end": "2026-12-04T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1699917748",
-                  "name": "Смирнов Станислав Николаевич",
                   "slots": [
                     {
                       "slot_id": "80114",
@@ -165056,16 +165067,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 16.67,
-            "numerator": 1,
-            "denominator": 6,
+            "value": 28.57,
+            "numerator": 2,
+            "denominator": 7,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 1,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800009953",
@@ -165081,6 +165092,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 51 минута",
                       "late_seconds": 3110,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1699917748",
+                  "name": "Смирнов Станислав Николаевич",
+                  "slots": [
+                    {
+                      "slot_id": "80114",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T08:00:00+03:00",
+                      "planned_end": "2026-12-04T21:00:00+03:00",
+                      "actual_start": "2026-12-04T08:16:37+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 997,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -165226,7 +165260,7 @@
           "aggregate": {
             "value": 0.0,
             "numerator": 0,
-            "denominator": 6,
+            "denominator": 7,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -165238,7 +165272,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 6,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -165356,6 +165390,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1699917748",
+                  "name": "Смирнов Станислав Николаевич",
+                  "slots": [
+                    {
+                      "slot_id": "80114",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T08:00:00+03:00",
+                      "planned_end": "2026-12-04T21:00:00+03:00",
+                      "actual_start": "2026-12-04T08:16:37+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 997,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800109182",
                   "name": "Ходжаев Жасурбек",
                   "slots": [
@@ -165405,7 +165462,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1800009953",
@@ -165495,6 +165552,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-03. Исходное начало: 2026-12-04T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-03",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1699917748",
+                  "name": "Смирнов Станислав Николаевич",
+                  "slots": [
+                    {
+                      "slot_id": "80114",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T08:00:00+03:00",
+                      "planned_end": "2026-12-04T21:00:00+03:00",
+                      "actual_start": "2026-12-04T08:16:37+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 997,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
