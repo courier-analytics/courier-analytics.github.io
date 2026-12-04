@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-04": {
-      "generated_at": "2026-12-04T10:37:18.007169+00:00",
+      "generated_at": "2026-12-04T11:21:01.659674+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -830,13 +830,13 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-04T14:00:00+03:00",
                       "planned_end": "2026-12-05T00:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-04T00:00:00+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Вышел раньше на 14 часов",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
@@ -988,8 +988,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 66.67,
-            "numerator": 16,
+            "value": 70.83,
+            "numerator": 17,
             "denominator": 24,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -997,7 +997,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 16,
+              "count": 17,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -1177,6 +1177,29 @@
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800015035",
+                  "name": "Муцагов Алихан Мухтануевич",
+                  "slots": [
+                    {
+                      "slot_id": "80117",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T14:00:00+03:00",
+                      "planned_end": "2026-12-05T00:00:00+03:00",
+                      "actual_start": "2026-12-04T00:00:00+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 14 часов",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
@@ -1492,7 +1515,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 3,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800091474",
@@ -1539,29 +1562,6 @@
                       "shift_end_source_date": null
                     }
                   ]
-                },
-                {
-                  "courier_id": "1800015035",
-                  "name": "Муцагов Алихан Мухтануевич",
-                  "slots": [
-                    {
-                      "slot_id": "80117",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-04T14:00:00+03:00",
-                      "planned_end": "2026-12-05T00:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
                 }
               ]
             },
@@ -1581,9 +1581,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 50.0,
+            "value": 47.06,
             "numerator": 8,
-            "denominator": 16,
+            "denominator": 17,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
@@ -1780,7 +1780,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 8,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -1898,6 +1898,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800015035",
+                  "name": "Муцагов Алихан Мухтануевич",
+                  "slots": [
+                    {
+                      "slot_id": "80117",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T14:00:00+03:00",
+                      "planned_end": "2026-12-05T00:00:00+03:00",
+                      "actual_start": "2026-12-04T00:00:00+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 14 часов",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800132511",
                   "name": "Нематжонов Искандар Умаржон Угли",
                   "slots": [
@@ -1979,9 +2002,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 23.81,
+            "value": 22.73,
             "numerator": 5,
-            "denominator": 21,
+            "denominator": 22,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -2109,7 +2132,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 16,
+              "count": 17,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -2289,6 +2312,29 @@
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800015035",
+                  "name": "Муцагов Алихан Мухтануевич",
+                  "slots": [
+                    {
+                      "slot_id": "80117",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T14:00:00+03:00",
+                      "planned_end": "2026-12-05T00:00:00+03:00",
+                      "actual_start": "2026-12-04T00:00:00+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 14 часов",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
