@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-04": {
-      "generated_at": "2026-12-04T08:41:34.578135+00:00",
+      "generated_at": "2026-12-04T09:23:58.959031+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 60.87,
-            "numerator": 28,
+            "value": 63.04,
+            "numerator": 29,
             "denominator": 46,
             "reason": null,
             "basis": "limited_slot_places"
@@ -111,8 +111,8 @@
               "planned_start": "2026-12-04T07:00:00+03:00",
               "planned_end": "2026-12-04T20:00:00+03:00",
               "capacity": 4,
-              "occupied": 3,
-              "free": 1,
+              "occupied": 4,
+              "free": 0,
               "couriers": [
                 {
                   "courier_id": "1800009953",
@@ -151,6 +151,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 13 минут",
                       "late_seconds": 828,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799880477",
+                  "name": "Корнеев Александр Евгеньевич",
+                  "slots": [
+                    {
+                      "slot_id": "80112",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T07:00:00+03:00",
+                      "planned_end": "2026-12-04T20:00:00+03:00",
+                      "actual_start": "2026-12-04T11:39:56+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 4 часа 39 минут",
+                      "late_seconds": 16796,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -206,7 +229,7 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T16:00:00+03:00",
                       "actual_start": "2026-12-03T17:59:50+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T10:00:00+03:00",
                       "status": "Вышел раньше на 8 часов",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1263,7 +1286,7 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T16:00:00+03:00",
                       "actual_start": "2026-12-03T17:59:50+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T10:00:00+03:00",
                       "status": "Вышел раньше на 8 часов",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1908,7 +1931,7 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T16:00:00+03:00",
                       "actual_start": "2026-12-03T17:59:50+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T10:00:00+03:00",
                       "status": "Вышел раньше на 8 часов",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -1956,17 +1979,40 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 20.0,
-            "numerator": 4,
-            "denominator": 20,
+            "value": 23.81,
+            "numerator": 5,
+            "denominator": 21,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 4,
+              "count": 5,
               "couriers": [
+                {
+                  "courier_id": "1799880477",
+                  "name": "Корнеев Александр Евгеньевич",
+                  "slots": [
+                    {
+                      "slot_id": "80112",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T07:00:00+03:00",
+                      "planned_end": "2026-12-04T20:00:00+03:00",
+                      "actual_start": "2026-12-04T11:39:56+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 4 часа 39 минут",
+                      "late_seconds": 16796,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1799946181",
                   "name": "Кубатбеков Максатбек",
@@ -2352,7 +2398,7 @@
                       "planned_start": "2026-12-04T08:00:00+03:00",
                       "planned_end": "2026-12-04T16:00:00+03:00",
                       "actual_start": "2026-12-03T17:59:50+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-04T10:00:00+03:00",
                       "status": "Вышел раньше на 8 часов",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -2455,8 +2501,32 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1699934392",
+                  "name": "Сапиев Ислам Идрисович",
+                  "slots": [
+                    {
+                      "slot_id": "80113",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T08:00:00+03:00",
+                      "planned_end": "2026-12-04T16:00:00+03:00",
+                      "actual_start": "2026-12-03T17:59:50+03:00",
+                      "actual_end": "2026-12-04T10:00:00+03:00",
+                      "status": "Вышел раньше на 8 часов",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Начало восстановлено из выгрузки за 2026-12-03. Исходное начало: 2026-12-04T00:00:00+03:00.",
+                      "worked_through": null,
+                      "shift_start_source_date": "2026-12-03",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Нет окончательных данных",
@@ -2591,6 +2661,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 16 минут",
                       "late_seconds": 984,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799880477",
+                  "name": "Корнеев Александр Евгеньевич",
+                  "slots": [
+                    {
+                      "slot_id": "80112",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T07:00:00+03:00",
+                      "planned_end": "2026-12-04T20:00:00+03:00",
+                      "actual_start": "2026-12-04T11:39:56+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 4 часа 39 минут",
+                      "late_seconds": 16796,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2757,29 +2850,6 @@
                       "note": "",
                       "worked_through": null,
                       "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1699934392",
-                  "name": "Сапиев Ислам Идрисович",
-                  "slots": [
-                    {
-                      "slot_id": "80113",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-04T08:00:00+03:00",
-                      "planned_end": "2026-12-04T16:00:00+03:00",
-                      "actual_start": "2026-12-03T17:59:50+03:00",
-                      "actual_end": null,
-                      "status": "Вышел раньше на 8 часов",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-03. Исходное начало: 2026-12-04T00:00:00+03:00.",
-                      "worked_through": null,
-                      "shift_start_source_date": "2026-12-03",
                       "shift_end_source_date": null
                     }
                   ]
