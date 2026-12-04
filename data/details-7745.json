@@ -146233,7 +146233,7 @@
       }
     },
     "2026-11-29": {
-      "generated_at": "2026-12-04T11:04:41.636182+00:00",
+      "generated_at": "2026-12-04T14:42:59.034910+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -150819,7 +150819,7 @@
       }
     },
     "2026-11-30": {
-      "generated_at": "2026-12-04T12:03:06.984876+00:00",
+      "generated_at": "2026-12-04T14:25:36.261913+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -153792,7 +153792,7 @@
       }
     },
     "2026-12-01": {
-      "generated_at": "2026-12-04T11:58:51.539989+00:00",
+      "generated_at": "2026-12-04T14:15:12.171588+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -156849,7 +156849,7 @@
       }
     },
     "2026-12-02": {
-      "generated_at": "2026-12-04T11:54:22.204703+00:00",
+      "generated_at": "2026-12-04T17:03:44.232053+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -160042,7 +160042,7 @@
       }
     },
     "2026-12-03": {
-      "generated_at": "2026-12-04T12:32:36.841481+00:00",
+      "generated_at": "2026-12-04T17:08:14.906117+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -163640,7 +163640,7 @@
       }
     },
     "2026-12-04": {
-      "generated_at": "2026-12-04T12:37:19.161603+00:00",
+      "generated_at": "2026-12-04T17:12:54.618837+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -163656,8 +163656,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 63.04,
-            "numerator": 29,
+            "value": 65.22,
+            "numerator": 30,
             "denominator": 46,
             "reason": null,
             "basis": "limited_slot_places"
@@ -164523,9 +164523,33 @@
               "planned_start": "2026-12-04T17:00:00+03:00",
               "planned_end": "2026-12-05T01:00:00+03:00",
               "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "80121",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T17:00:00+03:00",
+                      "planned_end": "2026-12-05T01:00:00+03:00",
+                      "actual_start": "2026-12-04T17:43:47+03:00",
+                      "actual_end": "2026-12-04T20:06:34+03:00",
+                      "status": "Опоздал на 43 минуты",
+                      "late_seconds": 2627,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "119488",
@@ -164558,10 +164582,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-04T20:00:00+03:00",
                       "planned_end": "2026-12-05T09:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-04T02:00:48+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел раньше на 17 часов 59 минут",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -164626,8 +164650,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 75.0,
-            "numerator": 18,
+            "value": 79.17,
+            "numerator": 19,
             "denominator": 24,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -164635,7 +164659,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 18,
+              "count": 19,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -164811,6 +164835,29 @@
                       "actual_start": "2026-12-04T09:40:19+03:00",
                       "actual_end": null,
                       "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович",
+                  "slots": [
+                    {
+                      "slot_id": "80122",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T20:00:00+03:00",
+                      "planned_end": "2026-12-05T09:00:00+03:00",
+                      "actual_start": "2026-12-04T02:00:48+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 17 часов 59 минут",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -165153,7 +165200,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 2,
+              "count": 1,
               "couriers": [
                 {
                   "courier_id": "1800091474",
@@ -165165,29 +165212,6 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-04T21:00:00+03:00",
                       "planned_end": "2026-12-05T10:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800056742",
-                  "name": "Маматкулов Хумоюдин Фарходович",
-                  "slots": [
-                    {
-                      "slot_id": "80122",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-04T20:00:00+03:00",
-                      "planned_end": "2026-12-05T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -165219,9 +165243,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 50.0,
+            "value": 47.37,
             "numerator": 9,
-            "denominator": 18,
+            "denominator": 19,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
@@ -165441,7 +165465,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 9,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -165559,6 +165583,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович",
+                  "slots": [
+                    {
+                      "slot_id": "80122",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T20:00:00+03:00",
+                      "planned_end": "2026-12-05T09:00:00+03:00",
+                      "actual_start": "2026-12-04T02:00:48+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 17 часов 59 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800015035",
                   "name": "Муцагов Алихан Мухтануевич",
                   "slots": [
@@ -165663,16 +165710,16 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 21.74,
-            "numerator": 5,
-            "denominator": 23,
+            "value": 24.0,
+            "numerator": 6,
+            "denominator": 25,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1799880477",
@@ -165788,12 +165835,35 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "80121",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T17:00:00+03:00",
+                      "planned_end": "2026-12-05T01:00:00+03:00",
+                      "actual_start": "2026-12-04T17:43:47+03:00",
+                      "actual_end": "2026-12-04T20:06:34+03:00",
+                      "status": "Опоздал на 43 минуты",
+                      "late_seconds": 2627,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Вышли по плану",
-              "count": 18,
+              "count": 19,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -165969,6 +166039,29 @@
                       "actual_start": "2026-12-04T09:40:19+03:00",
                       "actual_end": null,
                       "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800056742",
+                  "name": "Маматкулов Хумоюдин Фарходович",
+                  "slots": [
+                    {
+                      "slot_id": "80122",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T20:00:00+03:00",
+                      "planned_end": "2026-12-05T09:00:00+03:00",
+                      "actual_start": "2026-12-04T02:00:48+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 17 часов 59 минут",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -166255,8 +166348,32 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "80121",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-04T17:00:00+03:00",
+                      "planned_end": "2026-12-05T01:00:00+03:00",
+                      "actual_start": "2026-12-04T17:43:47+03:00",
+                      "actual_end": "2026-12-04T20:06:34+03:00",
+                      "status": "Опоздал на 43 минуты",
+                      "late_seconds": 2627,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Нет окончательных данных",
