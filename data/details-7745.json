@@ -163640,7 +163640,7 @@
       }
     },
     "2026-12-04": {
-      "generated_at": "2026-12-05T11:00:04.783566+00:00",
+      "generated_at": "2026-12-05T11:31:09.289981+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -164011,7 +164011,7 @@
                       "planned_start": "2026-12-04T23:00:00+03:00",
                       "planned_end": "2026-12-05T12:00:00+03:00",
                       "actual_start": "2026-12-05T00:00:00+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-05T12:00:00+03:00",
                       "status": "Опоздал на 1 час",
                       "late_seconds": null,
                       "removed_at": null,
@@ -164710,7 +164710,7 @@
                       "planned_start": "2026-12-04T23:00:00+03:00",
                       "planned_end": "2026-12-05T12:00:00+03:00",
                       "actual_start": "2026-12-05T00:00:00+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-05T12:00:00+03:00",
                       "status": "Опоздал на 1 час",
                       "late_seconds": null,
                       "removed_at": null,
@@ -166387,7 +166387,7 @@
                       "planned_start": "2026-12-04T23:00:00+03:00",
                       "planned_end": "2026-12-05T12:00:00+03:00",
                       "actual_start": "2026-12-05T00:00:00+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-05T12:00:00+03:00",
                       "status": "Опоздал на 1 час",
                       "late_seconds": null,
                       "removed_at": null,
@@ -167111,7 +167111,7 @@
       }
     },
     "2026-12-05": {
-      "generated_at": "2026-12-05T11:08:43.456014+00:00",
+      "generated_at": "2026-12-05T11:39:26.533761+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -167127,9 +167127,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 67.5,
-            "numerator": 27,
-            "denominator": 40,
+            "value": 71.79,
+            "numerator": 28,
+            "denominator": 39,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -167840,14 +167840,49 @@
               ]
             },
             {
+              "slot_id": "134326",
+              "scope": "7745ДС_Мосфильмовская74",
+              "slot_type": "limited",
+              "planned_start": "2026-12-05T15:00:00+03:00",
+              "planned_end": "2026-12-05T23:00:00+03:00",
+              "capacity": 1,
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1799984087",
+                  "name": "Худоёров Уткир Усмонкул Угли",
+                  "slots": [
+                    {
+                      "slot_id": "134326",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-05T15:00:00+03:00",
+                      "planned_end": "2026-12-05T23:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "slot_id": "80136",
               "scope": "7745ДС_Мосфильмовская74",
               "slot_type": "limited",
               "planned_start": "2026-12-05T16:00:00+03:00",
               "planned_end": "2026-12-06T00:00:00+03:00",
-              "capacity": 3,
+              "capacity": 1,
               "occupied": 1,
-              "free": 2,
+              "free": 0,
               "couriers": [
                 {
                   "courier_id": "1800135331",
@@ -169419,7 +169454,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
