@@ -95664,7 +95664,7 @@
       }
     },
     "2026-12-02": {
-      "generated_at": "2026-12-05T13:18:45.168913+00:00",
+      "generated_at": "2026-12-05T15:57:21.371136+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -99425,7 +99425,7 @@
       }
     },
     "2026-12-03": {
-      "generated_at": "2026-12-05T13:07:33.299053+00:00",
+      "generated_at": "2026-12-05T15:52:46.183874+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -103006,7 +103006,7 @@
       }
     },
     "2026-12-04": {
-      "generated_at": "2026-12-05T15:37:19.966718+00:00",
+      "generated_at": "2026-12-05T16:02:06.193763+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -106250,7 +106250,7 @@
       }
     },
     "2026-12-05": {
-      "generated_at": "2026-12-05T15:42:08.807596+00:00",
+      "generated_at": "2026-12-05T16:07:09.605957+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -107184,10 +107184,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-05T18:30:00+03:00",
                       "planned_end": "2026-12-06T09:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-05T18:52:27+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 22 минуты",
+                      "late_seconds": 1347,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -107217,8 +107217,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 73.33,
-            "numerator": 22,
+            "value": 76.67,
+            "numerator": 23,
             "denominator": 30,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -107226,7 +107226,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 22,
+              "count": 23,
               "couriers": [
                 {
                   "courier_id": "1800136967",
@@ -107692,6 +107692,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800094891",
+                  "name": "Тухлиев Достон Зоир Угли",
+                  "slots": [
+                    {
+                      "slot_id": "122887",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T18:30:00+03:00",
+                      "planned_end": "2026-12-06T09:00:00+03:00",
+                      "actual_start": "2026-12-05T18:52:27+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 22 минуты",
+                      "late_seconds": 1347,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800130000",
                   "name": "Чориев Аскарбек Аброр Угли",
                   "slots": [
@@ -107741,7 +107764,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 4,
+              "count": 3,
               "couriers": [
                 {
                   "courier_id": "1800120138",
@@ -107776,29 +107799,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-05T08:00:00+03:00",
                       "planned_end": "2026-12-05T16:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800094891",
-                  "name": "Тухлиев Достон Зоир Угли",
-                  "slots": [
-                    {
-                      "slot_id": "122887",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-05T18:30:00+03:00",
-                      "planned_end": "2026-12-06T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -108020,16 +108020,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 59.09,
-            "numerator": 13,
-            "denominator": 22,
+            "value": 60.87,
+            "numerator": 14,
+            "denominator": 23,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 13,
+              "count": 14,
               "couriers": [
                 {
                   "courier_id": "1800136967",
@@ -108284,6 +108284,29 @@
                       "shift_start_source_date": null,
                       "shift_end_source_date": null,
                       "fact_source_slot_id": "133300"
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800094891",
+                  "name": "Тухлиев Достон Зоир Угли",
+                  "slots": [
+                    {
+                      "slot_id": "122887",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T18:30:00+03:00",
+                      "planned_end": "2026-12-06T09:00:00+03:00",
+                      "actual_start": "2026-12-05T18:52:27+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 22 минуты",
+                      "late_seconds": 1347,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
                     }
                   ]
                 },
@@ -108559,9 +108582,9 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 15.38,
+            "value": 14.81,
             "numerator": 4,
-            "denominator": 26,
+            "denominator": 27,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -108666,7 +108689,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 22,
+              "count": 23,
               "couriers": [
                 {
                   "courier_id": "1800136967",
@@ -109119,6 +109142,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 8 минут",
                       "late_seconds": 492,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800094891",
+                  "name": "Тухлиев Достон Зоир Угли",
+                  "slots": [
+                    {
+                      "slot_id": "122887",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T18:30:00+03:00",
+                      "planned_end": "2026-12-06T09:00:00+03:00",
+                      "actual_start": "2026-12-05T18:52:27+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 22 минуты",
+                      "late_seconds": 1347,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
