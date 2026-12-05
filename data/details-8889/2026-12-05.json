@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-05": {
-      "generated_at": "2026-12-05T06:25:13.561812+00:00",
+      "generated_at": "2026-12-05T06:49:12.687222+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -384,6 +384,41 @@
               ]
             },
             {
+              "slot_id": "2024455",
+              "scope": "8889ДС_ЛиповыйПарк1",
+              "slot_type": "manual",
+              "planned_start": "2026-12-05T08:00:00+03:00",
+              "planned_end": "2026-12-05T11:00:00+03:00",
+              "capacity": null,
+              "occupied": 1,
+              "free": null,
+              "couriers": [
+                {
+                  "courier_id": "1800138218",
+                  "name": "Худойбердиев Азизбек Фарход Угли",
+                  "slots": [
+                    {
+                      "slot_id": "2024455",
+                      "slot_type": "manual",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T08:00:00+03:00",
+                      "planned_end": "2026-12-05T11:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "slot_id": "82509",
               "scope": "8889ДС_ЛиповыйПарк1",
               "slot_type": "limited",
@@ -472,10 +507,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-05T09:00:00+03:00",
                       "planned_end": "2026-12-05T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-05T09:31:20+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 1880,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -518,10 +553,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-05T09:00:00+03:00",
                       "planned_end": "2026-12-05T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-05T09:33:21+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 33 минуты",
+                      "late_seconds": 2001,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -829,8 +864,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 23.33,
-            "numerator": 7,
+            "value": 30.0,
+            "numerator": 9,
             "denominator": 30,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -838,7 +873,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 7,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800100778",
@@ -933,6 +968,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T09:31:20+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 1880,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800131972",
                   "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
                   "slots": [
@@ -1000,12 +1058,35 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800130000",
+                  "name": "Чориев Аскарбек Аброр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T09:33:21+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 33 минуты",
+                      "late_seconds": 2001,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 12,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1800136967",
@@ -1146,29 +1227,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800133871",
-                  "name": "Обиджонов Фаррух Фирдавсович",
-                  "slots": [
-                    {
-                      "slot_id": "82509",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-05T09:00:00+03:00",
-                      "planned_end": "2026-12-05T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800094666",
                   "name": "Петросян Геворг Гарегинович",
                   "slots": [
@@ -1201,29 +1259,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-05T08:00:00+03:00",
                       "planned_end": "2026-12-05T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800130000",
-                  "name": "Чориев Аскарбек Аброр Угли",
-                  "slots": [
-                    {
-                      "slot_id": "82509",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-05T09:00:00+03:00",
-                      "planned_end": "2026-12-05T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -1561,16 +1596,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 14.29,
-            "numerator": 1,
-            "denominator": 7,
+            "value": 33.33,
+            "numerator": 3,
+            "denominator": 9,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 1,
+              "count": 3,
               "couriers": [
                 {
                   "courier_id": "1800133631",
@@ -1586,6 +1621,52 @@
                       "actual_end": null,
                       "status": "Опоздал на 49 минут",
                       "late_seconds": 2970,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T09:31:20+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 1880,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800130000",
+                  "name": "Чориев Аскарбек Аброр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T09:33:21+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 33 минуты",
+                      "late_seconds": 2001,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1754,7 +1835,7 @@
           "aggregate": {
             "value": 0.0,
             "numerator": 0,
-            "denominator": 7,
+            "denominator": 9,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -1766,7 +1847,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 7,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800100778",
@@ -1861,6 +1942,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T09:31:20+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 1880,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800131972",
                   "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
                   "slots": [
@@ -1920,6 +2024,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 8 минут",
                       "late_seconds": 492,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800130000",
+                  "name": "Чориев Аскарбек Аброр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T09:33:21+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 33 минуты",
+                      "late_seconds": 2001,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1956,7 +2083,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 7,
+              "count": 9,
               "couriers": [
                 {
                   "courier_id": "1800100778",
@@ -2051,6 +2178,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800133871",
+                  "name": "Обиджонов Фаррух Фирдавсович",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T09:31:20+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 31 минута",
+                      "late_seconds": 1880,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800131972",
                   "name": "Саиджафъарзода Эмоммахдии Зикриоллох",
                   "slots": [
@@ -2110,6 +2260,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 8 минут",
                       "late_seconds": 492,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800130000",
+                  "name": "Чориев Аскарбек Аброр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T09:33:21+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 33 минуты",
+                      "late_seconds": 2001,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
