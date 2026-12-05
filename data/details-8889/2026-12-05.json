@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-05": {
-      "generated_at": "2026-12-05T08:45:07.055790+00:00",
+      "generated_at": "2026-12-05T09:11:57.871436+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 90.32,
-            "numerator": 28,
+            "value": 87.1,
+            "numerator": 27,
             "denominator": 31,
             "reason": null,
             "basis": "limited_slot_places"
@@ -668,32 +668,9 @@
               "planned_start": "2026-12-05T18:00:00+03:00",
               "planned_end": "2026-12-05T22:00:00+03:00",
               "capacity": 3,
-              "occupied": 3,
-              "free": 0,
+              "occupied": 2,
+              "free": 1,
               "couriers": [
-                {
-                  "courier_id": "1800033763",
-                  "name": "Алиев Ибрагим Эльдарович",
-                  "slots": [
-                    {
-                      "slot_id": "118197",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-05T18:00:00+03:00",
-                      "planned_end": "2026-12-05T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800120138",
                   "name": "Ахмедов Рустам Эльшанович",
@@ -1323,31 +1300,8 @@
             },
             {
               "title": "Ожидаются",
-              "count": 5,
+              "count": 4,
               "couriers": [
-                {
-                  "courier_id": "1800033763",
-                  "name": "Алиев Ибрагим Эльдарович",
-                  "slots": [
-                    {
-                      "slot_id": "118197",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-05T18:00:00+03:00",
-                      "planned_end": "2026-12-05T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800120138",
                   "name": "Ахмедов Рустам Эльшанович",
@@ -1449,8 +1403,31 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 5,
+              "count": 6,
               "couriers": [
+                {
+                  "courier_id": "1800033763",
+                  "name": "Алиев Ибрагим Эльдарович",
+                  "slots": [
+                    {
+                      "slot_id": "118197",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-05T18:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-12-05T11:42:16+03:00",
+                      "removed_by": "Алиев Ибрагим Эльдарович",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800106928",
                   "name": "Голенищенко Максим Константинович ",
