@@ -163640,7 +163640,7 @@
       }
     },
     "2026-12-04": {
-      "generated_at": "2026-12-05T04:17:44.573798+00:00",
+      "generated_at": "2026-12-05T04:41:40.233114+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -167111,7 +167111,7 @@
       }
     },
     "2026-12-05": {
-      "generated_at": "2026-12-05T04:22:11.357908+00:00",
+      "generated_at": "2026-12-05T04:46:03.695074+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -167127,8 +167127,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 55.81,
-            "numerator": 24,
+            "value": 53.49,
+            "numerator": 23,
             "denominator": 43,
             "reason": null,
             "basis": "limited_slot_places"
@@ -167278,32 +167278,9 @@
               "planned_start": "2026-12-05T08:00:00+03:00",
               "planned_end": "2026-12-05T16:00:00+03:00",
               "capacity": 3,
-              "occupied": 2,
-              "free": 1,
+              "occupied": 1,
+              "free": 2,
               "couriers": [
-                {
-                  "courier_id": "1800085741",
-                  "name": "Прокофьев Алексей Денисович",
-                  "slots": [
-                    {
-                      "slot_id": "80130",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-05T08:00:00+03:00",
-                      "planned_end": "2026-12-05T16:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1800109182",
                   "name": "Ходжаев Жасурбек",
@@ -168014,7 +167991,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 20,
+              "count": 19,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -168339,29 +168316,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800085741",
-                  "name": "Прокофьев Алексей Денисович",
-                  "slots": [
-                    {
-                      "slot_id": "80130",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-05T08:00:00+03:00",
-                      "planned_end": "2026-12-05T16:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1799950967",
                   "name": "Тагоев Лочин Хакимович",
                   "slots": [
@@ -168485,12 +168439,36 @@
             },
             {
               "title": "Снятые смены — история",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800085741",
+                  "name": "Прокофьев Алексей Денисович",
+                  "slots": [
+                    {
+                      "slot_id": "80130",
+                      "slot_type": "limited",
+                      "scope": "",
+                      "planned_start": "2026-12-05T08:00:00+03:00",
+                      "planned_end": "2026-12-05T16:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Снятая смена",
+                      "late_seconds": null,
+                      "removed_at": "2026-12-05T07:36:40+03:00",
+                      "removed_by": "Горбачева Дарья Дмитриевна ",
+                      "note": "Снятие подтверждено историей бронирования.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "reconciled": true,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "planned_late": {
           "aggregate": {
@@ -168542,7 +168520,7 @@
             }
           ],
           "reconciled": true,
-          "note": ""
+          "note": "Снятые смены остаются в исходном плане. История снятий показана отдельно и может пересекаться с группой вышедших после перезаписи."
         },
         "unplanned_work": {
           "aggregate": {
