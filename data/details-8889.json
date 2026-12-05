@@ -99425,7 +99425,7 @@
       }
     },
     "2026-12-03": {
-      "generated_at": "2026-12-05T04:50:15.767269+00:00",
+      "generated_at": "2026-12-05T05:52:14.050572+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -103006,7 +103006,7 @@
       }
     },
     "2026-12-04": {
-      "generated_at": "2026-12-05T05:30:18.910989+00:00",
+      "generated_at": "2026-12-05T05:56:35.411944+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -106250,7 +106250,7 @@
       }
     },
     "2026-12-05": {
-      "generated_at": "2026-12-05T05:34:43.249974+00:00",
+      "generated_at": "2026-12-05T06:01:01.735004+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -106455,10 +106455,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-05T08:00:00+03:00",
                       "planned_end": "2026-12-05T21:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-05T08:49:30+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 49 минут",
+                      "late_seconds": 2970,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -107077,8 +107077,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 13.33,
-            "numerator": 4,
+            "value": 16.67,
+            "numerator": 5,
             "denominator": 30,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
@@ -107086,7 +107086,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 4,
+              "count": 5,
               "couriers": [
                 {
                   "courier_id": "1800100778",
@@ -107125,6 +107125,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133631",
+                  "name": "Камолов Саидмурод Меликмуродович",
+                  "slots": [
+                    {
+                      "slot_id": "82508",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T08:00:00+03:00",
+                      "planned_end": "2026-12-05T21:00:00+03:00",
+                      "actual_start": "2026-12-05T08:49:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 49 минут",
+                      "late_seconds": 2970,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -107184,7 +107207,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 9,
+              "count": 8,
               "couriers": [
                 {
                   "courier_id": "1800136967",
@@ -107219,29 +107242,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-05T08:00:00+03:00",
                       "planned_end": "2026-12-05T16:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800133631",
-                  "name": "Камолов Саидмурод Меликмуродович",
-                  "slots": [
-                    {
-                      "slot_id": "82508",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-05T08:00:00+03:00",
-                      "planned_end": "2026-12-05T21:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -107809,17 +107809,41 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 0.0,
-            "numerator": 0,
-            "denominator": 4,
+            "value": 20.0,
+            "numerator": 1,
+            "denominator": 5,
             "reason": null,
             "basis": "frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800133631",
+                  "name": "Камолов Саидмурод Меликмуродович",
+                  "slots": [
+                    {
+                      "slot_id": "82508",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T08:00:00+03:00",
+                      "planned_end": "2026-12-05T21:00:00+03:00",
+                      "actual_start": "2026-12-05T08:49:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 49 минут",
+                      "late_seconds": 2970,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Без опоздания от 15 минут",
@@ -107932,7 +107956,7 @@
           "aggregate": {
             "value": 0.0,
             "numerator": 0,
-            "denominator": 4,
+            "denominator": 5,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
@@ -107944,7 +107968,7 @@
             },
             {
               "title": "Вышли по плану",
-              "count": 4,
+              "count": 5,
               "couriers": [
                 {
                   "courier_id": "1800100778",
@@ -107983,6 +108007,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133631",
+                  "name": "Камолов Саидмурод Меликмуродович",
+                  "slots": [
+                    {
+                      "slot_id": "82508",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T08:00:00+03:00",
+                      "planned_end": "2026-12-05T21:00:00+03:00",
+                      "actual_start": "2026-12-05T08:49:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 49 минут",
+                      "late_seconds": 2970,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -108065,7 +108112,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 4,
+              "count": 5,
               "couriers": [
                 {
                   "courier_id": "1800100778",
@@ -108104,6 +108151,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800133631",
+                  "name": "Камолов Саидмурод Меликмуродович",
+                  "slots": [
+                    {
+                      "slot_id": "82508",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T08:00:00+03:00",
+                      "planned_end": "2026-12-05T21:00:00+03:00",
+                      "actual_start": "2026-12-05T08:49:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 49 минут",
+                      "late_seconds": 2970,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
