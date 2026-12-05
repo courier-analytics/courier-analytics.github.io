@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-05": {
-      "generated_at": "2026-12-05T11:39:26.533761+00:00",
+      "generated_at": "2026-12-05T12:43:28.064040+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 86.11,
-            "numerator": 31,
+            "value": 88.89,
+            "numerator": 32,
             "denominator": 36,
             "reason": null,
             "basis": "limited_slot_places"
@@ -402,8 +402,8 @@
               "planned_start": "2026-12-05T09:00:00+03:00",
               "planned_end": "2026-12-05T22:00:00+03:00",
               "capacity": 6,
-              "occupied": 5,
-              "free": 1,
+              "occupied": 6,
+              "free": 0,
               "couriers": [
                 {
                   "courier_id": "1800017327",
@@ -442,6 +442,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 7 минут",
                       "late_seconds": 453,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800130881",
+                  "name": "Норкобилов Фазлиддин Михлибой",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T15:12:34+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов 12 минут",
+                      "late_seconds": 22354,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2208,17 +2231,40 @@
         },
         "unplanned_work": {
           "aggregate": {
-            "value": 9.09,
-            "numerator": 2,
-            "denominator": 22,
+            "value": 13.04,
+            "numerator": 3,
+            "denominator": 23,
             "reason": null,
             "basis": "worked_without_frozen_plan_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли вне плана",
-              "count": 2,
+              "count": 3,
               "couriers": [
+                {
+                  "courier_id": "1800130881",
+                  "name": "Норкобилов Фазлиддин Михлибой",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T15:12:34+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов 12 минут",
+                      "late_seconds": 22354,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1799917351",
                   "name": "Рахимов Аюбджон Тохирович",
@@ -2758,7 +2804,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 21,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800136967",
@@ -3050,6 +3096,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 3 часа 7 минут",
                       "late_seconds": 11245,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800130881",
+                  "name": "Норкобилов Фазлиддин Михлибой",
+                  "slots": [
+                    {
+                      "slot_id": "82509",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-05T09:00:00+03:00",
+                      "planned_end": "2026-12-05T22:00:00+03:00",
+                      "actual_start": "2026-12-05T15:12:34+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов 12 минут",
+                      "late_seconds": 22354,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
