@@ -1,3 +1,4 @@
+// dashboard_feed_resilience_v1
 /* This file reads public aggregates only. Authentication stays on the exporter. */
 "use strict";
 (function () {
@@ -36,7 +37,8 @@
   function validate(payload) {
     if (!payload || payload.schema_version !== 1 || !Array.isArray(payload.records)) throw Error("format");
     const seen = new Set();
-    return payload.records.map(row => {
+    return payload.records.filter(row => row && row.shop_id === shop).map(original => {
+      const row = {...original};
       if (!row || ![5818, 7745, 4747, 8092, 8889, 9107].includes(row.shop_id) ||
           !/^\d{4}-\d{2}-\d{2}$/.test(row.date) ||
           !Number.isFinite(Date.parse(row.date)) || new Date(row.date).toISOString().slice(0, 10) !== row.date ||
@@ -50,9 +52,11 @@
           (row.capacity && (typeof row.fill_percent !== "number" || !Number.isFinite(row.fill_percent) || Math.abs(expected - row.fill_percent) > .011))) throw Error("counts");
       if (row.metrics !== undefined) {
         if (!row.metrics || typeof row.metrics !== "object" || Array.isArray(row.metrics)) throw Error("metrics");
+        row.metrics = Object.fromEntries(Object.entries(row.metrics).filter(([key]) =>
+          Object.prototype.hasOwnProperty.call(metricIndexes, key)));
         Object.entries(row.metrics).forEach(([key, metric]) => {
           if (!Object.prototype.hasOwnProperty.call(metricIndexes, key) || !metric ||
-              (metric.reason !== null && !Object.prototype.hasOwnProperty.call(reasons, metric.reason))) throw Error("metric");
+              (metric.reason !== null && (typeof metric.reason !== "string" || !/^[a-z0-9_]{1,120}$/.test(metric.reason)))) throw Error("metric");
           for (const count of [metric.numerator, metric.denominator]) {
             if (count !== null && (!Number.isSafeInteger(count) || count < 0)) throw Error("metric counts");
           }
@@ -181,17 +185,17 @@
         if (["slot_completion_arrived_by_actual_night_end_date","current_limited_arrived_site_10min_tolerance","frozen_plan_arrived_site_10min_tolerance"].includes(metric.basis)) {
           basis.planned_completion = " фактически вышедших курьеров, завершивших все учитываемые смены. Невышедшие и ожидающиеся не входят в знаменатель. Допуск окончания — 10 минут. Ночные смены относятся к дате фактического ухода по Москве.";
         }
-        cell.title = metric.value === null ? reasons[metric.reason] :
+        cell.title = metric.value === null ? (reasons[metric.reason] || "Источник не предоставил подтверждённое значение.") :
           (key === "training" ? "По таблице обучения и базе 1С: " : "По данным сайта: ") + metric.numerator + " из " + metric.denominator + basis[key];
         if (metric.stale_reason) {
-          cell.title = "Последний подтверждённый расчёт от " + new Date(metric.last_success_at).toLocaleString("ru-RU", {timeZone:"Europe/Moscow"}) + " МСК. Сейчас обновление недоступно: " + reasons[metric.stale_reason] + " " + cell.title;
+          cell.title = "Последний подтверждённый расчёт от " + new Date(metric.last_success_at).toLocaleString("ru-RU", {timeZone:"Europe/Moscow"}) + " МСК. Сейчас обновление недоступно: " + (reasons[metric.stale_reason] || "Источник временно недоступен.") + " " + cell.title;
           const value=cell.querySelector('.cell');
           if(value){value.textContent+=' ⟳';value.style.outline='2px dashed #c58a17';value.style.outlineOffset='2px';}
         }
         cell.dataset.source = key === "training" ? "training_sheet" : "slots_export";
         if (window.metricDetails) window.metricDetails.attach(cell, {
           key, name: metrics[metricIndexes[key]].name, shop, day: row.date,
-          metric, explanation: metric.value === null ? reasons[metric.reason] + " " + basis[key] : cell.title,
+          metric, explanation: metric.value === null ? (reasons[metric.reason] || "Источник не предоставил подтверждённое значение.") + " " + basis[key] : cell.title,
           source: key === "training" ? "Таблица обучения и база 1С" : key === "shift_marked" && ["onec_accessible_nonmobile_unique_couriers","onec_connected_auto_velo_employment_3_5"].includes(metric.basis) ? "База 1С и API «Выходы курьеров»" : "API «Выходы курьеров»",
           reportedAt: metric.last_success_at || row.reported_at
         });
