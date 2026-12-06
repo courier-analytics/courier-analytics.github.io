@@ -110,20 +110,20 @@
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script>
 "use strict";
-const dates = ["19.11"];
+const dates = ["19.11", "25.11", "26.11", "27.11", "28.11", "29.11", "30.11", "01.12", "02.12", "03.12"];
 // Значения хранятся строками; отображение всех процентов единообразно: две цифры после запятой.
 // null означает, что показатель за дату не предоставлен.
 const metrics = [
-  {name:"Знание прогноза на завтра",goal:"100",better:"high",values:[null]},
-  {name:"Процент курьеров проставивших смену в МП",goal:"100",better:"high",values:[null]},
-  {name:"Заполнение слотов относительно ориентира",goal:"100",better:"high",values:[null]},
-  {name:"Курьеры, вышедшие по плану",goal:"100",better:"high",values:[null]},
-  {name:"Опоздавшие среди вышедших по плану",goal:"0",better:"low",values:[null]},
-  {name:"Курьеры, работавшие вне плана",goal:"0",better:"low",values:[null]},
-  {name:"Курьеры, доработавшие плановую смену до конца",goal:"100",better:"high",values:[null]},
-  {name:"Работа с обращениями",goal:"100",better:"high",values:[null]},
-  {name:"Обучение курьеров",goal:"100",better:"high",values:[null]},
-  {name:"Медицинские книжки",goal:"100",better:"high",values:[null]}
+  {name:"Знание прогноза на завтра",goal:"100",better:"high",values:[null, null, null, null, null, null, null, null, null, null]},
+  {name:"Процент курьеров проставивших смену в МП",goal:"100",better:"high",values:[null, null, null, null, null, null, null, null, null, null]},
+  {name:"Заполнение слотов относительно ориентира",goal:"100",better:"high",values:[null, null, null, null, null, null, null, null, null, null]},
+  {name:"Курьеры, вышедшие по плану",goal:"100",better:"high",values:[null, null, null, null, null, null, null, null, null, null]},
+  {name:"Опоздавшие среди вышедших по плану",goal:"0",better:"low",values:[null, null, null, null, null, null, null, null, null, null]},
+  {name:"Курьеры, работавшие вне плана",goal:"0",better:"low",values:[null, null, null, null, null, null, null, null, null, null]},
+  {name:"Курьеры, доработавшие плановую смену до конца",goal:"100",better:"high",values:[null, null, null, null, null, null, null, null, null, null]},
+  {name:"Работа с обращениями",goal:"100",better:"high",values:[null, "41.7", "72.7", "66.7", "33.3", "0", "0", "37.5", "40", "60"]},
+  {name:"Обучение курьеров",goal:"100",better:"high",values:[null, null, null, null, null, null, null, null, null, null]},
+  {name:"Медицинские книжки",goal:"100",better:"high",values:[null, null, null, null, null, null, null, null, null, null]}
 ];
 function formatPercent(value) {
   const number=Number(String(value).replace(",", "."));
@@ -237,6 +237,15 @@ async function copyLink(){
   }catch(e){notify("Скопируйте адрес из строки браузера");}
 }
 document.getElementById("storeSelect").addEventListener("change",function(e){window.location.href=({"5818":"index.html","7745":"dashboard.html","8889":"8889.html","9107":"9107.html"})[e.target.value]||"index.html";});
+// appeals_manual_9107_20261206_start
+const appealNotes9107={"25.11": "Утверждено пользователем: 41,7%. Числитель и знаменатель не предоставлены.", "26.11": "Ручная проверка: 8 из 11 обращений засчитаны; 72,7%.", "27.11": "Ручная проверка: 10 из 15 обращений засчитаны; 66,7%.", "28.11": "Ручная проверка: 5 из 15 обращений засчитаны; 33,3%.", "29.11": "Публикаций нет; метрика 0%. Общее число входящих обращений не указано.", "30.11": "Утверждено пользователем: 0%. Числитель и знаменатель не предоставлены.", "01.12": "Ручная проверка: 3 из 8 обращений засчитаны; 37,5%.", "02.12": "Ручная проверка: 6 из 15 обращений засчитаны; 40%.", "03.12": "Ручная проверка: 6 из 10 обращений засчитаны; 60%."};
+const renderBeforeAppeals9107=render;
+render=function(){
+ renderBeforeAppeals9107();
+ const row=document.querySelectorAll("#metricsBody tr")[7];
+ if(row) dates.forEach((day,i)=>{if(appealNotes9107[day]){const cell=row.querySelectorAll("td")[i];cell.title=appealNotes9107[day];cell.dataset.source="manual";}});
+};
+// appeals_manual_9107_20261206_end
 render();
 document.getElementById("downloadCsv").addEventListener("click",downloadCsv);
 document.getElementById("copyLink").addEventListener("click",copyLink);
