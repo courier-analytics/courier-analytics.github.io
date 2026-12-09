@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-09": {
-      "generated_at": "2026-12-09T17:14:43.699938+00:00",
+      "generated_at": "2026-12-09T17:42:28.842081+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -19,8 +19,8 @@
         "slot_fill": {
           "aggregate": {
             "value": 100.0,
-            "numerator": 37,
-            "denominator": 37,
+            "numerator": 36,
+            "denominator": 36,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -46,7 +46,7 @@
                       "planned_start": "2026-12-09T07:00:00+03:00",
                       "planned_end": "2026-12-09T20:00:00+03:00",
                       "actual_start": "2026-12-09T08:22:03+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-09T18:30:00+03:00",
                       "status": "Опоздал на 1 час 22 минуты",
                       "late_seconds": 4923,
                       "removed_at": null,
@@ -426,7 +426,7 @@
                       "planned_start": "2026-12-09T08:00:00+03:00",
                       "planned_end": "2026-12-09T21:00:00+03:00",
                       "actual_start": "2026-12-09T09:05:41+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-09T20:24:05+03:00",
                       "status": "Опоздал на 1 час 5 минут",
                       "late_seconds": 3941,
                       "removed_at": null,
@@ -782,8 +782,8 @@
               "slot_type": "limited",
               "planned_start": "2026-12-09T18:00:00+03:00",
               "planned_end": "2026-12-09T22:00:00+03:00",
-              "capacity": 5,
-              "occupied": 5,
+              "capacity": 3,
+              "occupied": 3,
               "free": 0,
               "couriers": [
                 {
@@ -810,29 +810,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800130881",
-                  "name": "Норкобилов Фазлиддин Михлибой",
-                  "slots": [
-                    {
-                      "slot_id": "124509",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:00:00+03:00",
-                      "planned_end": "2026-12-09T22:00:00+03:00",
-                      "actual_start": "2026-12-09T17:48:47+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800099889",
                   "name": "Олимов Абдуджамил Абдужалолович",
                   "slots": [
@@ -846,29 +823,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 16 минут",
                       "late_seconds": 996,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800095608",
-                  "name": "Осмиев Тимерлан Магомедович",
-                  "slots": [
-                    {
-                      "slot_id": "124509",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:00:00+03:00",
-                      "planned_end": "2026-12-09T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -990,10 +944,33 @@
               "slot_type": "limited",
               "planned_start": "2026-12-09T20:00:00+03:00",
               "planned_end": "2026-12-10T09:00:00+03:00",
-              "capacity": 1,
-              "occupied": 1,
+              "capacity": 2,
+              "occupied": 2,
               "free": 0,
               "couriers": [
+                {
+                  "courier_id": "1800130881",
+                  "name": "Норкобилов Фазлиддин Михлибой",
+                  "slots": [
+                    {
+                      "slot_id": "147593",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-09T20:00:00+03:00",
+                      "planned_end": "2026-12-10T09:00:00+03:00",
+                      "actual_start": "2026-12-09T17:48:47+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 2 часа 11 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800130000",
                   "name": "Чориев Аскарбек Аброр Угли",
@@ -1026,9 +1003,9 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 91.89,
+            "value": 94.44,
             "numerator": 34,
-            "denominator": 37,
+            "denominator": 36,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -1278,7 +1255,7 @@
                       "planned_start": "2026-12-09T07:00:00+03:00",
                       "planned_end": "2026-12-09T20:00:00+03:00",
                       "actual_start": "2026-12-09T08:22:03+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-09T18:30:00+03:00",
                       "status": "Опоздал на 1 час 22 минуты",
                       "late_seconds": 4923,
                       "removed_at": null,
@@ -1387,14 +1364,14 @@
                   "name": "Норкобилов Фазлиддин Михлибой",
                   "slots": [
                     {
-                      "slot_id": "124509",
+                      "slot_id": "147593",
                       "slot_type": "limited",
                       "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:00:00+03:00",
-                      "planned_end": "2026-12-09T22:00:00+03:00",
+                      "planned_start": "2026-12-09T20:00:00+03:00",
+                      "planned_end": "2026-12-10T09:00:00+03:00",
                       "actual_start": "2026-12-09T17:48:47+03:00",
                       "actual_end": null,
-                      "status": "Вышел",
+                      "status": "Вышел раньше на 2 часа 11 минут",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -1715,7 +1692,7 @@
                       "planned_start": "2026-12-09T08:00:00+03:00",
                       "planned_end": "2026-12-09T21:00:00+03:00",
                       "actual_start": "2026-12-09T09:05:41+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-09T20:24:05+03:00",
                       "status": "Опоздал на 1 час 5 минут",
                       "late_seconds": 3941,
                       "removed_at": null,
@@ -1823,7 +1800,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 3,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1799990068",
@@ -1858,29 +1835,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-09T07:00:00+03:00",
                       "planned_end": "2026-12-09T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800095608",
-                  "name": "Осмиев Тимерлан Магомедович",
-                  "slots": [
-                    {
-                      "slot_id": "124509",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:00:00+03:00",
-                      "planned_end": "2026-12-09T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -2054,7 +2008,7 @@
                       "planned_start": "2026-12-09T07:00:00+03:00",
                       "planned_end": "2026-12-09T20:00:00+03:00",
                       "actual_start": "2026-12-09T08:22:03+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-09T18:30:00+03:00",
                       "status": "Опоздал на 1 час 22 минуты",
                       "late_seconds": 4923,
                       "removed_at": null,
@@ -2215,7 +2169,7 @@
                       "planned_start": "2026-12-09T08:00:00+03:00",
                       "planned_end": "2026-12-09T21:00:00+03:00",
                       "actual_start": "2026-12-09T09:05:41+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-09T20:24:05+03:00",
                       "status": "Опоздал на 1 час 5 минут",
                       "late_seconds": 3941,
                       "removed_at": null,
@@ -2491,14 +2445,14 @@
                   "name": "Норкобилов Фазлиддин Михлибой",
                   "slots": [
                     {
-                      "slot_id": "124509",
+                      "slot_id": "147593",
                       "slot_type": "limited",
                       "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:00:00+03:00",
-                      "planned_end": "2026-12-09T22:00:00+03:00",
+                      "planned_start": "2026-12-09T20:00:00+03:00",
+                      "planned_end": "2026-12-10T09:00:00+03:00",
                       "actual_start": "2026-12-09T17:48:47+03:00",
                       "actual_end": null,
-                      "status": "Вышел",
+                      "status": "Вышел раньше на 2 часа 11 минут",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -2981,7 +2935,7 @@
                       "planned_start": "2026-12-09T07:00:00+03:00",
                       "planned_end": "2026-12-09T20:00:00+03:00",
                       "actual_start": "2026-12-09T08:22:03+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-09T18:30:00+03:00",
                       "status": "Опоздал на 1 час 22 минуты",
                       "late_seconds": 4923,
                       "removed_at": null,
@@ -3090,14 +3044,14 @@
                   "name": "Норкобилов Фазлиддин Михлибой",
                   "slots": [
                     {
-                      "slot_id": "124509",
+                      "slot_id": "147593",
                       "slot_type": "limited",
                       "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:00:00+03:00",
-                      "planned_end": "2026-12-09T22:00:00+03:00",
+                      "planned_start": "2026-12-09T20:00:00+03:00",
+                      "planned_end": "2026-12-10T09:00:00+03:00",
                       "actual_start": "2026-12-09T17:48:47+03:00",
                       "actual_end": null,
-                      "status": "Вышел",
+                      "status": "Вышел раньше на 2 часа 11 минут",
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
@@ -3418,7 +3372,7 @@
                       "planned_start": "2026-12-09T08:00:00+03:00",
                       "planned_end": "2026-12-09T21:00:00+03:00",
                       "actual_start": "2026-12-09T09:05:41+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-09T20:24:05+03:00",
                       "status": "Опоздал на 1 час 5 минут",
                       "late_seconds": 3941,
                       "removed_at": null,
@@ -3567,7 +3521,7 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 6,
+              "count": 8,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -3616,6 +3570,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800133631",
+                  "name": "Камолов Саидмурод Меликмуродович",
+                  "slots": [
+                    {
+                      "slot_id": "142578",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-09T07:00:00+03:00",
+                      "planned_end": "2026-12-09T20:00:00+03:00",
+                      "actual_start": "2026-12-09T08:22:03+03:00",
+                      "actual_end": "2026-12-09T18:30:00+03:00",
+                      "status": "Опоздал на 1 час 22 минуты",
+                      "late_seconds": 4923,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800134544",
                   "name": "Мамаражабов Уролбек Нуриддин Угли",
                   "slots": [
@@ -3650,23 +3627,6 @@
                       "planned_end": "2026-12-09T09:00:00+03:00",
                       "actual_start": "2026-12-08T18:14:40+03:00",
                       "actual_end": "2026-12-09T00:03:18+03:00",
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    },
-                    {
-                      "slot_id": "124509",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:00:00+03:00",
-                      "planned_end": "2026-12-09T22:00:00+03:00",
-                      "actual_start": "2026-12-09T17:48:47+03:00",
-                      "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -3723,12 +3683,35 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800139544",
+                  "name": "Хушвактов Фарход Собиржон Угли",
+                  "slots": [
+                    {
+                      "slot_id": "139131",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-09T08:00:00+03:00",
+                      "planned_end": "2026-12-09T21:00:00+03:00",
+                      "actual_start": "2026-12-09T09:05:41+03:00",
+                      "actual_end": "2026-12-09T20:24:05+03:00",
+                      "status": "Опоздал на 1 час 5 минут",
+                      "late_seconds": 3941,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Нет окончательных данных",
-              "count": 24,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -3859,29 +3842,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 8 минут",
                       "late_seconds": 501,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800133631",
-                  "name": "Камолов Саидмурод Меликмуродович",
-                  "slots": [
-                    {
-                      "slot_id": "142578",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T07:00:00+03:00",
-                      "planned_end": "2026-12-09T20:00:00+03:00",
-                      "actual_start": "2026-12-09T08:22:03+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 1 час 22 минуты",
-                      "late_seconds": 4923,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -4181,29 +4141,6 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800139544",
-                  "name": "Хушвактов Фарход Собиржон Угли",
-                  "slots": [
-                    {
-                      "slot_id": "139131",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T08:00:00+03:00",
-                      "planned_end": "2026-12-09T21:00:00+03:00",
-                      "actual_start": "2026-12-09T09:05:41+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 1 час 5 минут",
-                      "late_seconds": 3941,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
