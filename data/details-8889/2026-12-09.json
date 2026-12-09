@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-09": {
-      "generated_at": "2026-12-09T14:34:07.640039+00:00",
+      "generated_at": "2026-12-09T15:01:53.041586+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -19,8 +19,8 @@
         "slot_fill": {
           "aggregate": {
             "value": 100.0,
-            "numerator": 38,
-            "denominator": 38,
+            "numerator": 37,
+            "denominator": 37,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -784,10 +784,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-09T16:00:00+03:00",
                       "planned_end": "2026-12-09T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-09T17:29:38+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 1 час 29 минут",
+                      "late_seconds": 5378,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -932,8 +932,8 @@
               "slot_type": "limited",
               "planned_start": "2026-12-09T18:30:00+03:00",
               "planned_end": "2026-12-10T09:00:00+03:00",
-              "capacity": 4,
-              "occupied": 4,
+              "capacity": 3,
+              "occupied": 3,
               "free": 0,
               "couriers": [
                 {
@@ -1004,29 +1004,6 @@
                       "shift_end_source_date": null
                     }
                   ]
-                },
-                {
-                  "courier_id": "1800080693",
-                  "name": "Шарифов Хуршед Пулодович",
-                  "slots": [
-                    {
-                      "slot_id": "122893",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:30:00+03:00",
-                      "planned_end": "2026-12-10T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
                 }
               ]
             }
@@ -1037,16 +1014,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 68.42,
-            "numerator": 26,
-            "denominator": 38,
+            "value": 72.97,
+            "numerator": 27,
+            "denominator": 37,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 26,
+              "count": 27,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1085,6 +1062,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 4 минуты",
                       "late_seconds": 3867,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800106928",
+                  "name": "Голенищенко Максим Константинович",
+                  "slots": [
+                    {
+                      "slot_id": "145443",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-09T16:00:00+03:00",
+                      "planned_end": "2026-12-09T22:00:00+03:00",
+                      "actual_start": "2026-12-09T17:29:38+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 29 минут",
+                      "late_seconds": 5378,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1650,31 +1650,8 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 3,
+              "count": 2,
               "couriers": [
-                {
-                  "courier_id": "1800106928",
-                  "name": "Голенищенко Максим Константинович",
-                  "slots": [
-                    {
-                      "slot_id": "145443",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T16:00:00+03:00",
-                      "planned_end": "2026-12-09T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1799990068",
                   "name": "Джобирзода Хошимджони Музафар",
@@ -1725,7 +1702,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 9,
+              "count": 8,
               "couriers": [
                 {
                   "courier_id": "1799970585",
@@ -1889,29 +1866,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800080693",
-                  "name": "Шарифов Хуршед Пулодович",
-                  "slots": [
-                    {
-                      "slot_id": "122893",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-09T18:30:00+03:00",
-                      "planned_end": "2026-12-10T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800133468",
                   "name": "ШИХОВ ПАВЕЛ АНТОНОВИЧ",
                   "slots": [
@@ -1952,16 +1906,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 46.15,
-            "numerator": 12,
-            "denominator": 26,
+            "value": 48.15,
+            "numerator": 13,
+            "denominator": 27,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 12,
+              "count": 13,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2000,6 +1954,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 4 минуты",
                       "late_seconds": 3867,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800106928",
+                  "name": "Голенищенко Максим Константинович",
+                  "slots": [
+                    {
+                      "slot_id": "145443",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-09T16:00:00+03:00",
+                      "planned_end": "2026-12-09T22:00:00+03:00",
+                      "actual_start": "2026-12-09T17:29:38+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 29 минут",
+                      "late_seconds": 5378,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2589,7 +2566,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 27,
+              "count": 28,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2628,6 +2605,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 4 минуты",
                       "late_seconds": 3867,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800106928",
+                  "name": "Голенищенко Максим Константинович",
+                  "slots": [
+                    {
+                      "slot_id": "145443",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-09T16:00:00+03:00",
+                      "planned_end": "2026-12-09T22:00:00+03:00",
+                      "actual_start": "2026-12-09T17:29:38+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 29 минут",
+                      "late_seconds": 5378,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -3286,7 +3286,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 25,
+              "count": 26,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -3325,6 +3325,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 1 час 4 минуты",
                       "late_seconds": 3867,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800106928",
+                  "name": "Голенищенко Максим Константинович",
+                  "slots": [
+                    {
+                      "slot_id": "145443",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-09T16:00:00+03:00",
+                      "planned_end": "2026-12-09T22:00:00+03:00",
+                      "actual_start": "2026-12-09T17:29:38+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 29 минут",
+                      "late_seconds": 5378,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
