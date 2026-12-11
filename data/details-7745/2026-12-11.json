@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-11": {
-      "generated_at": "2026-12-11T08:25:10.670197+00:00",
+      "generated_at": "2026-12-11T09:25:49.436099+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,9 +18,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 100.0,
-            "numerator": 19,
-            "denominator": 19,
+            "value": 88.0,
+            "numerator": 22,
+            "denominator": 25,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -711,6 +711,87 @@
               ]
             },
             {
+              "slot_id": "149835",
+              "scope": "7745ДС_Мосфильмовская74",
+              "slot_type": "limited",
+              "planned_start": "2026-12-11T11:30:00+03:00",
+              "planned_end": "2026-12-11T20:00:00+03:00",
+              "capacity": 6,
+              "occupied": 3,
+              "free": 3,
+              "couriers": [
+                {
+                  "courier_id": "1800140176",
+                  "name": "Демидов Александр Александрович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800132979",
+                  "name": "Сайфуллоев Мухаммаджон Исомидинович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:21:28+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799898133",
+                  "name": "Худойдодов Абдурахман Низомович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:28:40+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "slot_id": "149549",
               "scope": "7745ДС_Мосфильмовская74",
               "slot_type": "limited",
@@ -845,16 +926,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 73.68,
-            "numerator": 14,
-            "denominator": 19,
+            "value": 72.73,
+            "numerator": 16,
+            "denominator": 22,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 14,
+              "count": 16,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -1064,6 +1145,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800132979",
+                  "name": "Сайфуллоев Мухаммаджон Исомидинович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:21:28+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799950967",
                   "name": "Тагоев Лочин Хакимович",
                   "slots": [
@@ -1133,6 +1237,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1799898133",
+                  "name": "Худойдодов Абдурахман Низомович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:28:40+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800139592",
                   "name": "Шахмаммадов Закир Узейир Оглы",
                   "slots": [
@@ -1182,8 +1309,31 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 2,
+              "count": 3,
               "couriers": [
+                {
+                  "courier_id": "1800140176",
+                  "name": "Демидов Александр Александрович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800132511",
                   "name": "Нематжонов Искандар Умаржон Угли",
@@ -1323,9 +1473,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 21.43,
+            "value": 18.75,
             "numerator": 3,
-            "denominator": 14,
+            "denominator": 16,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -1407,7 +1557,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 11,
+              "count": 13,
               "couriers": [
                 {
                   "courier_id": "1799951105",
@@ -1571,6 +1721,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800132979",
+                  "name": "Сайфуллоев Мухаммаджон Исомидинович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:21:28+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799950967",
                   "name": "Тагоев Лочин Хакимович",
                   "slots": [
@@ -1640,6 +1813,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1799898133",
+                  "name": "Худойдодов Абдурахман Низомович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:28:40+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800139504",
                   "name": "Шишкин Григорий Сергеевич",
                   "slots": [
@@ -1684,7 +1880,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 21,
+              "count": 23,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -2055,6 +2251,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800132979",
+                  "name": "Сайфуллоев Мухаммаджон Исомидинович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:21:28+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799950967",
                   "name": "Тагоев Лочин Хакимович",
                   "slots": [
@@ -2119,6 +2338,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-10. Исходное начало: 2026-12-11T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-10",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799898133",
+                  "name": "Худойдодов Абдурахман Низомович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:28:40+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -2196,7 +2438,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 14,
+              "count": 16,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -2406,6 +2648,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800132979",
+                  "name": "Сайфуллоев Мухаммаджон Исомидинович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:21:28+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799950967",
                   "name": "Тагоев Лочин Хакимович",
                   "slots": [
@@ -2470,6 +2735,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-10. Исходное начало: 2026-12-11T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-10",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799898133",
+                  "name": "Худойдодов Абдурахман Низомович",
+                  "slots": [
+                    {
+                      "slot_id": "149835",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-11T11:30:00+03:00",
+                      "planned_end": "2026-12-11T20:00:00+03:00",
+                      "actual_start": "2026-12-11T11:28:40+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
