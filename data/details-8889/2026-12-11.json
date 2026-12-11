@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-11": {
-      "generated_at": "2026-12-11T09:25:49.436099+00:00",
+      "generated_at": "2026-12-11T09:52:28.928336+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 84.21,
-            "numerator": 32,
+            "value": 86.84,
+            "numerator": 33,
             "denominator": 38,
             "reason": null,
             "basis": "limited_slot_places"
@@ -194,8 +194,8 @@
               "planned_start": "2026-12-11T08:00:00+03:00",
               "planned_end": "2026-12-11T21:00:00+03:00",
               "capacity": 10,
-              "occupied": 9,
-              "free": 1,
+              "occupied": 10,
+              "free": 0,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -276,10 +276,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-11T08:00:00+03:00",
                       "planned_end": "2026-12-11T21:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-11T12:36:31+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 4 часа 36 минут",
+                      "late_seconds": 16591,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -349,6 +349,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 7 минут",
                       "late_seconds": 452,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800051016",
+                  "name": "Холдоров Диловар Дилшодович",
+                  "slots": [
+                    {
+                      "slot_id": "142739",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-11T08:00:00+03:00",
+                      "planned_end": "2026-12-11T21:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -887,16 +910,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 59.38,
-            "numerator": 19,
-            "denominator": 32,
+            "value": 60.61,
+            "numerator": 20,
+            "denominator": 33,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -1027,6 +1050,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 15 минут",
                       "late_seconds": 912,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800094612",
+                  "name": "Маматкулов Асадбек Низомиддин Угли",
+                  "slots": [
+                    {
+                      "slot_id": "142739",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-11T08:00:00+03:00",
+                      "planned_end": "2026-12-11T21:00:00+03:00",
+                      "actual_start": "2026-12-11T12:36:31+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 4 часа 36 минут",
+                      "late_seconds": 16591,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1388,29 +1434,6 @@
                   ]
                 },
                 {
-                  "courier_id": "1800094612",
-                  "name": "Маматкулов Асадбек Низомиддин Угли",
-                  "slots": [
-                    {
-                      "slot_id": "142739",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-11T08:00:00+03:00",
-                      "planned_end": "2026-12-11T21:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
                   "courier_id": "1800095411",
                   "name": "Некрасов Алексей Владимирович",
                   "slots": [
@@ -1443,6 +1466,29 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-11T09:00:00+03:00",
                       "planned_end": "2026-12-11T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800051016",
+                  "name": "Холдоров Диловар Дилшодович",
+                  "slots": [
+                    {
+                      "slot_id": "142739",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-11T08:00:00+03:00",
+                      "planned_end": "2026-12-11T21:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -1664,16 +1710,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 36.84,
-            "numerator": 7,
-            "denominator": 19,
+            "value": 40.0,
+            "numerator": 8,
+            "denominator": 20,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 7,
+              "count": 8,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -1735,6 +1781,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 15 минут",
                       "late_seconds": 912,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800094612",
+                  "name": "Маматкулов Асадбек Низомиддин Угли",
+                  "slots": [
+                    {
+                      "slot_id": "142739",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-11T08:00:00+03:00",
+                      "planned_end": "2026-12-11T21:00:00+03:00",
+                      "actual_start": "2026-12-11T12:36:31+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 4 часа 36 минут",
+                      "late_seconds": 16591,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2140,7 +2209,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -2271,6 +2340,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 15 минут",
                       "late_seconds": 912,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800094612",
+                  "name": "Маматкулов Асадбек Низомиддин Угли",
+                  "slots": [
+                    {
+                      "slot_id": "142739",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-11T08:00:00+03:00",
+                      "planned_end": "2026-12-11T21:00:00+03:00",
+                      "actual_start": "2026-12-11T12:36:31+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 4 часа 36 минут",
+                      "late_seconds": 16591,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2606,7 +2698,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -2737,6 +2829,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 15 минут",
                       "late_seconds": 912,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800094612",
+                  "name": "Маматкулов Асадбек Низомиддин Угли",
+                  "slots": [
+                    {
+                      "slot_id": "142739",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-11T08:00:00+03:00",
+                      "planned_end": "2026-12-11T21:00:00+03:00",
+                      "actual_start": "2026-12-11T12:36:31+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 4 часа 36 минут",
+                      "late_seconds": 16591,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",

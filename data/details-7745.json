@@ -177615,7 +177615,7 @@
       }
     },
     "2026-12-10": {
-      "generated_at": "2026-12-11T09:29:55.537462+00:00",
+      "generated_at": "2026-12-11T10:02:01.150768+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -180826,7 +180826,7 @@
       }
     },
     "2026-12-11": {
-      "generated_at": "2026-12-11T09:25:49.436099+00:00",
+      "generated_at": "2026-12-11T09:52:28.928336+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -183246,14 +183246,38 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "completion_history_incomplete",
+            "reason": "shift_end_or_final_status_missing",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800080844",
+                  "name": "Рахимов Хафиз Абдурасулович",
+                  "slots": [
+                    {
+                      "slot_id": "147427",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-10T20:00:00+03:00",
+                      "planned_end": "2026-12-11T08:00:00+03:00",
+                      "actual_start": "2026-12-11T04:01:39+03:00",
+                      "actual_end": "2026-12-11T11:38:06+03:00",
+                      "status": "Опоздал на 8 часов 1 минута",
+                      "late_seconds": 28899,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Не завершили или ушли раньше",
