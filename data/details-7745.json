@@ -184333,7 +184333,7 @@
       }
     },
     "2026-12-12": {
-      "generated_at": "2026-12-13T18:17:32.424171+00:00",
+      "generated_at": "2026-12-13T18:44:02.046244+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -187025,10 +187025,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": null,
-            "numerator": null,
-            "denominator": null,
-            "reason": "completion_history_incomplete",
+            "value": 60.0,
+            "numerator": 12,
+            "denominator": 20,
+            "reason": null,
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -187510,7 +187510,7 @@
               "couriers": []
             }
           ],
-          "reconciled": false,
+          "reconciled": true,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         },
         "training": {
@@ -187528,7 +187528,7 @@
       }
     },
     "2026-12-13": {
-      "generated_at": "2026-12-13T18:14:17.154986+00:00",
+      "generated_at": "2026-12-13T18:39:06.062426+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -188430,10 +188430,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-13T20:00:00+03:00",
                       "planned_end": "2026-12-14T08:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-13T21:23:57+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 1 час 23 минуты",
+                      "late_seconds": 5037,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -188487,8 +188487,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 88.0,
-            "numerator": 22,
+            "value": 92.0,
+            "numerator": 23,
             "denominator": 25,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
@@ -188496,7 +188496,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 22,
+              "count": 23,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -188867,6 +188867,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800080844",
+                  "name": "Рахимов Хафиз Абдурасулович",
+                  "slots": [
+                    {
+                      "slot_id": "147603",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-13T20:00:00+03:00",
+                      "planned_end": "2026-12-14T08:00:00+03:00",
+                      "actual_start": "2026-12-13T21:23:57+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 23 минуты",
+                      "late_seconds": 5037,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1699917748",
                   "name": "Смирнов Станислав Николаевич",
                   "slots": [
@@ -189008,7 +189031,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 3,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800139691",
@@ -189055,29 +189078,6 @@
                       "shift_end_source_date": null
                     }
                   ]
-                },
-                {
-                  "courier_id": "1800080844",
-                  "name": "Рахимов Хафиз Абдурасулович",
-                  "slots": [
-                    {
-                      "slot_id": "147603",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-13T20:00:00+03:00",
-                      "planned_end": "2026-12-14T08:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
                 }
               ]
             },
@@ -189102,16 +189102,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 59.09,
-            "numerator": 13,
-            "denominator": 22,
+            "value": 60.87,
+            "numerator": 14,
+            "denominator": 23,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 13,
+              "count": 14,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -189334,6 +189334,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 39 минут",
                       "late_seconds": 2359,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800080844",
+                  "name": "Рахимов Хафиз Абдурасулович",
+                  "slots": [
+                    {
+                      "slot_id": "147603",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-13T20:00:00+03:00",
+                      "planned_end": "2026-12-14T08:00:00+03:00",
+                      "actual_start": "2026-12-13T21:23:57+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 23 минуты",
+                      "late_seconds": 5037,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -189647,7 +189670,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 27,
+              "count": 28,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -190123,6 +190146,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 21 минута",
                       "late_seconds": 1273,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800080844",
+                  "name": "Рахимов Хафиз Абдурасулович",
+                  "slots": [
+                    {
+                      "slot_id": "147603",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-13T20:00:00+03:00",
+                      "planned_end": "2026-12-14T08:00:00+03:00",
+                      "actual_start": "2026-12-13T21:23:57+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 1 час 23 минуты",
+                      "late_seconds": 5037,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
