@@ -135328,7 +135328,7 @@
       }
     },
     "2026-12-14": {
-      "generated_at": "2026-12-14T13:20:53.215164+00:00",
+      "generated_at": "2026-12-14T15:05:15.652968+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -135845,15 +135845,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T15:41:22+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -135868,15 +135868,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T17:33:21+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -135996,10 +135996,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T17:00:00+03:00",
                       "planned_end": "2026-12-14T20:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-14T17:16:35+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 995,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -136033,7 +136033,7 @@
                       "planned_end": "2026-12-14T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
@@ -136054,10 +136054,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T18:00:00+03:00",
                       "planned_end": "2026-12-14T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-14T17:39:25+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -136203,8 +136203,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 56.67,
-            "numerator": 17,
+            "value": 63.33,
+            "numerator": 19,
             "denominator": 30,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
@@ -136212,7 +136212,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 17,
+              "count": 19,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -136284,6 +136284,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800129523",
+                  "name": "Карапетян Димо Маратович",
+                  "slots": [
+                    {
+                      "slot_id": "161820",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T17:00:00+03:00",
+                      "planned_end": "2026-12-14T20:00:00+03:00",
+                      "actual_start": "2026-12-14T17:16:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 995,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800077308",
+                  "name": "Лапшин Родион Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "124512",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T18:00:00+03:00",
+                      "planned_end": "2026-12-14T22:00:00+03:00",
+                      "actual_start": "2026-12-14T17:39:25+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800094612",
                   "name": "Маматкулов Асадбек Низомиддин Угли",
                   "slots": [
@@ -136316,15 +136362,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T15:41:22+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -136385,15 +136431,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T17:33:21+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -136609,7 +136655,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -136620,6 +136666,29 @@
                       "slot_type": "limited",
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T09:00:00+03:00",
+                      "planned_end": "2026-12-14T22:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800122838",
+                  "name": "Воропаев Александр Сергеевич",
+                  "slots": [
+                    {
+                      "slot_id": "124512",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T18:00:00+03:00",
                       "planned_end": "2026-12-14T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
@@ -136730,31 +136799,8 @@
             },
             {
               "title": "Ожидаются",
-              "count": 8,
+              "count": 5,
               "couriers": [
-                {
-                  "courier_id": "1800122838",
-                  "name": "Воропаев Александр Сергеевич",
-                  "slots": [
-                    {
-                      "slot_id": "124512",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-14T18:00:00+03:00",
-                      "planned_end": "2026-12-14T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
                 {
                   "courier_id": "1799970585",
                   "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
@@ -136788,52 +136834,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T18:30:00+03:00",
                       "planned_end": "2026-12-15T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800129523",
-                  "name": "Карапетян Димо Маратович",
-                  "slots": [
-                    {
-                      "slot_id": "161820",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-14T17:00:00+03:00",
-                      "planned_end": "2026-12-14T20:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800077308",
-                  "name": "Лапшин Родион Антонович",
-                  "slots": [
-                    {
-                      "slot_id": "124512",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-14T18:00:00+03:00",
-                      "planned_end": "2026-12-14T22:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -136934,16 +136934,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 35.29,
-            "numerator": 6,
-            "denominator": 17,
+            "value": 36.84,
+            "numerator": 7,
+            "denominator": 19,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 6,
+              "count": 7,
               "couriers": [
                 {
                   "courier_id": "1800133631",
@@ -136959,6 +136959,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 39 минут",
                       "late_seconds": 2383,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800129523",
+                  "name": "Карапетян Димо Маратович",
+                  "slots": [
+                    {
+                      "slot_id": "161820",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T17:00:00+03:00",
+                      "planned_end": "2026-12-14T20:00:00+03:00",
+                      "actual_start": "2026-12-14T17:16:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 995,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -137087,7 +137110,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 11,
+              "count": 12,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -137136,6 +137159,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800077308",
+                  "name": "Лапшин Родион Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "124512",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T18:00:00+03:00",
+                      "planned_end": "2026-12-14T22:00:00+03:00",
+                      "actual_start": "2026-12-14T17:39:25+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800093276",
                   "name": "Мирзаагаев Ахмед Демирович",
                   "slots": [
@@ -137145,15 +137191,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T15:41:22+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -137191,15 +137237,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T17:33:21+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -137364,7 +137410,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 18,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -137436,6 +137482,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800129523",
+                  "name": "Карапетян Димо Маратович",
+                  "slots": [
+                    {
+                      "slot_id": "161820",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T17:00:00+03:00",
+                      "planned_end": "2026-12-14T20:00:00+03:00",
+                      "actual_start": "2026-12-14T17:16:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 995,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800077308",
+                  "name": "Лапшин Родион Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "124512",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T18:00:00+03:00",
+                      "planned_end": "2026-12-14T22:00:00+03:00",
+                      "actual_start": "2026-12-14T17:39:25+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800094612",
                   "name": "Маматкулов Асадбек Низомиддин Угли",
                   "slots": [
@@ -137468,15 +137560,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T15:41:22+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -137537,15 +137629,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T17:33:21+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -137831,7 +137923,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 16,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800108759",
@@ -137903,6 +137995,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1800129523",
+                  "name": "Карапетян Димо Маратович",
+                  "slots": [
+                    {
+                      "slot_id": "161820",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T17:00:00+03:00",
+                      "planned_end": "2026-12-14T20:00:00+03:00",
+                      "actual_start": "2026-12-14T17:16:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 16 минут",
+                      "late_seconds": 995,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800077308",
+                  "name": "Лапшин Родион Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "124512",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-14T18:00:00+03:00",
+                      "planned_end": "2026-12-14T22:00:00+03:00",
+                      "actual_start": "2026-12-14T17:39:25+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800094612",
                   "name": "Маматкулов Асадбек Низомиддин Угли",
                   "slots": [
@@ -137935,15 +138073,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T15:41:22+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -138004,15 +138142,15 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-14T10:00:00+03:00",
                       "planned_end": "2026-12-14T23:00:00+03:00",
-                      "actual_start": "2026-12-13T17:33:21+03:00",
+                      "actual_start": "2026-12-14T00:00:00+03:00",
                       "actual_end": null,
                       "status": "Вышел раньше на 10 часов",
-                      "late_seconds": 0,
+                      "late_seconds": null,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
+                      "note": "Начало 00:00 передано источником. Сборщик ищет предыдущий фрагмент смены.",
                       "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
