@@ -14177,7 +14177,7 @@
       "capacity": 0,
       "fill_percent": null,
       "source": "slots_export",
-      "reported_at": "2026-12-14T20:45:20.595460+00:00",
+      "reported_at": "2026-12-14T21:19:33.294233+00:00",
       "metrics": {
         "slot_fill": {
           "value": null,
@@ -14230,7 +14230,7 @@
       "capacity": 117,
       "fill_percent": 57.26,
       "source": "slots_export",
-      "reported_at": "2026-12-14T20:45:20.595460+00:00",
+      "reported_at": "2026-12-14T21:19:33.294233+00:00",
       "metrics": {
         "slot_fill": {
           "value": 57.26,
@@ -14283,7 +14283,7 @@
       "capacity": 23,
       "fill_percent": 100.0,
       "source": "slots_export",
-      "reported_at": "2026-12-14T20:45:20.595460+00:00",
+      "reported_at": "2026-12-14T21:19:33.294233+00:00",
       "metrics": {
         "slot_fill": {
           "value": 100.0,
@@ -14343,7 +14343,7 @@
       "capacity": 68,
       "fill_percent": 66.18,
       "source": "slots_export",
-      "reported_at": "2026-12-14T20:45:20.595460+00:00",
+      "reported_at": "2026-12-14T21:19:33.294233+00:00",
       "metrics": {
         "slot_fill": {
           "value": 66.18,
@@ -14396,7 +14396,7 @@
       "capacity": 31,
       "fill_percent": 96.77,
       "source": "slots_export",
-      "reported_at": "2026-12-14T20:45:20.595460+00:00",
+      "reported_at": "2026-12-14T21:19:33.294233+00:00",
       "metrics": {
         "slot_fill": {
           "value": 96.77,
@@ -14449,7 +14449,7 @@
       "capacity": 41,
       "fill_percent": 56.1,
       "source": "slots_export",
-      "reported_at": "2026-12-14T20:45:20.595460+00:00",
+      "reported_at": "2026-12-14T21:19:33.294233+00:00",
       "metrics": {
         "slot_fill": {
           "value": 56.1,
@@ -14477,6 +14477,331 @@
           "numerator": 11,
           "denominator": 22,
           "reason": null,
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "unplanned_work": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "frozen_plan_missing",
+          "basis": null
+        },
+        "planned_completion": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "completion_history_incomplete",
+          "basis": "slot_completion_arrived_by_actual_night_end_date"
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "shop_id": 4747,
+      "booked_places": 0,
+      "capacity": 0,
+      "fill_percent": null,
+      "source": "slots_export",
+      "reported_at": "2026-12-14T21:13:18.882140+00:00",
+      "metrics": {
+        "slot_fill": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "limited_slot_places"
+        },
+        "shift_marked": {
+          "value": 57.47,
+          "numerator": 50,
+          "denominator": 87,
+          "reason": null,
+          "basis": "direct_shop_scheduled_unique_5d_including_day"
+        },
+        "planned_attendance": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "planned_late": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "unplanned_work": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "frozen_plan_missing",
+          "basis": null
+        },
+        "planned_completion": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "slot_completion_arrived_by_actual_night_end_date"
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "shop_id": 5818,
+      "booked_places": 54,
+      "capacity": 118,
+      "fill_percent": 45.76,
+      "source": "slots_export",
+      "reported_at": "2026-12-14T21:13:18.882140+00:00",
+      "metrics": {
+        "slot_fill": {
+          "value": 45.76,
+          "numerator": 54,
+          "denominator": 118,
+          "reason": null,
+          "basis": "limited_slot_places"
+        },
+        "shift_marked": {
+          "value": 55.1,
+          "numerator": 54,
+          "denominator": 98,
+          "reason": null,
+          "basis": "direct_shop_scheduled_unique_5d_including_day"
+        },
+        "planned_attendance": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 54,
+          "reason": null,
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "planned_late": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "unplanned_work": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "frozen_plan_missing",
+          "basis": null
+        },
+        "planned_completion": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "completion_history_incomplete",
+          "basis": "slot_completion_arrived_by_actual_night_end_date"
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "shop_id": 7745,
+      "booked_places": 18,
+      "capacity": 21,
+      "fill_percent": 85.71,
+      "source": "slots_export",
+      "reported_at": "2026-12-14T21:13:18.882140+00:00",
+      "metrics": {
+        "slot_fill": {
+          "value": 85.71,
+          "numerator": 18,
+          "denominator": 21,
+          "reason": null,
+          "basis": "limited_slot_places"
+        },
+        "shift_marked": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "assigned_roster_not_verified",
+          "basis": null
+        },
+        "planned_attendance": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 18,
+          "reason": null,
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "planned_late": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "unplanned_work": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "frozen_plan_missing",
+          "basis": null
+        },
+        "planned_completion": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "slot_completion_arrived_by_actual_night_end_date"
+        },
+        "training": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "assigned_roster_not_verified",
+          "basis": "onec_training_named_intersection"
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "shop_id": 8092,
+      "booked_places": 34,
+      "capacity": 68,
+      "fill_percent": 50.0,
+      "source": "slots_export",
+      "reported_at": "2026-12-14T21:13:18.882140+00:00",
+      "metrics": {
+        "slot_fill": {
+          "value": 50.0,
+          "numerator": 34,
+          "denominator": 68,
+          "reason": null,
+          "basis": "limited_slot_places"
+        },
+        "shift_marked": {
+          "value": 46.15,
+          "numerator": 6,
+          "denominator": 13,
+          "reason": null,
+          "basis": "direct_shop_scheduled_unique_5d_including_day"
+        },
+        "planned_attendance": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 34,
+          "reason": null,
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "planned_late": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "unplanned_work": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "frozen_plan_missing",
+          "basis": null
+        },
+        "planned_completion": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "completion_history_incomplete",
+          "basis": "slot_completion_arrived_by_actual_night_end_date"
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "shop_id": 8889,
+      "booked_places": 36,
+      "capacity": 44,
+      "fill_percent": 81.82,
+      "source": "slots_export",
+      "reported_at": "2026-12-14T21:13:18.882140+00:00",
+      "metrics": {
+        "slot_fill": {
+          "value": 81.82,
+          "numerator": 36,
+          "denominator": 44,
+          "reason": null,
+          "basis": "limited_slot_places"
+        },
+        "shift_marked": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "assigned_roster_not_verified",
+          "basis": null
+        },
+        "planned_attendance": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 36,
+          "reason": null,
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "planned_late": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "unplanned_work": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "frozen_plan_missing",
+          "basis": null
+        },
+        "planned_completion": {
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "completion_history_incomplete",
+          "basis": "slot_completion_arrived_by_actual_night_end_date"
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "shop_id": 9107,
+      "booked_places": 22,
+      "capacity": 54,
+      "fill_percent": 40.74,
+      "source": "slots_export",
+      "reported_at": "2026-12-14T21:13:18.882140+00:00",
+      "metrics": {
+        "slot_fill": {
+          "value": 40.74,
+          "numerator": 22,
+          "denominator": 54,
+          "reason": null,
+          "basis": "limited_slot_places"
+        },
+        "shift_marked": {
+          "value": 72.73,
+          "numerator": 24,
+          "denominator": 33,
+          "reason": null,
+          "basis": "direct_shop_scheduled_unique_5d_including_day"
+        },
+        "planned_attendance": {
+          "value": 0.0,
+          "numerator": 0,
+          "denominator": 22,
+          "reason": null,
+          "basis": "current_limited_bookings_unique_couriers"
+        },
+        "planned_late": {
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "zero_denominator",
           "basis": "current_limited_bookings_unique_couriers"
         },
         "unplanned_work": {
