@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-14": {
-      "generated_at": "2026-12-14T21:46:22.152579+00:00",
+      "generated_at": "2026-12-15T09:33:02.087088+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -207,8 +207,8 @@
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
-                      "worked_through": null,
+                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00. 23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": "2026-12-13",
                       "shift_end_source_date": null
                     }
@@ -382,7 +382,7 @@
                       "planned_start": "2026-12-14T09:00:00+03:00",
                       "planned_end": "2026-12-14T21:00:00+03:00",
                       "actual_start": "2026-12-14T09:26:22+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-14T23:29:59+03:00",
                       "status": "Опоздал на 26 минут",
                       "late_seconds": 1582,
                       "removed_at": null,
@@ -428,7 +428,7 @@
                       "planned_start": "2026-12-14T09:00:00+03:00",
                       "planned_end": "2026-12-14T21:00:00+03:00",
                       "actual_start": "2026-12-14T09:08:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-14T22:59:59+03:00",
                       "status": "Опоздал на 8 минут",
                       "late_seconds": 517,
                       "removed_at": null,
@@ -677,8 +677,8 @@
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -712,8 +712,8 @@
                       "late_seconds": 889,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -730,9 +730,44 @@
                       "planned_start": "2026-12-14T19:30:00+03:00",
                       "planned_end": "2026-12-14T23:59:00+03:00",
                       "actual_start": "2026-12-14T19:53:28+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-15T10:00:00+03:00",
                       "status": "Опоздал на 23 минуты",
                       "late_seconds": 1408,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Окончание сшито с выгрузкой за 2026-12-15.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": "2026-12-15"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slot_id": "2095463",
+              "scope": "7745ДС_Мосфильмовская74",
+              "slot_type": "manual",
+              "planned_start": "2026-12-14T20:00:00+03:00",
+              "planned_end": "2026-12-15T10:00:00+03:00",
+              "capacity": null,
+              "occupied": 1,
+              "free": null,
+              "couriers": [
+                {
+                  "courier_id": "1800080844",
+                  "name": "Рахимов Хафиз Абдурасулович",
+                  "slots": [
+                    {
+                      "slot_id": "2095463",
+                      "slot_type": "manual",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-14T20:00:00+03:00",
+                      "planned_end": "2026-12-15T10:00:00+03:00",
+                      "actual_start": "2026-12-15T02:36:08+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов 36 минут",
+                      "late_seconds": 23768,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -810,8 +845,8 @@
                       "late_seconds": 600,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -873,8 +908,8 @@
                       "late_seconds": 2511,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -939,8 +974,8 @@
                       "late_seconds": 889,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -1025,8 +1060,8 @@
                       "late_seconds": 600,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -1043,7 +1078,7 @@
                       "planned_start": "2026-12-14T09:00:00+03:00",
                       "planned_end": "2026-12-14T21:00:00+03:00",
                       "actual_start": "2026-12-14T09:26:22+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-14T23:29:59+03:00",
                       "status": "Опоздал на 26 минут",
                       "late_seconds": 1582,
                       "removed_at": null,
@@ -1249,8 +1284,8 @@
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
-                      "worked_through": null,
+                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00. 23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": "2026-12-13",
                       "shift_end_source_date": null
                     }
@@ -1267,15 +1302,15 @@
                       "planned_start": "2026-12-14T19:30:00+03:00",
                       "planned_end": "2026-12-14T23:59:00+03:00",
                       "actual_start": "2026-12-14T19:53:28+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-15T10:00:00+03:00",
                       "status": "Опоздал на 23 минуты",
                       "late_seconds": 1408,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
+                      "note": "Окончание сшито с выгрузкой за 2026-12-15.",
                       "worked_through": null,
                       "shift_start_source_date": null,
-                      "shift_end_source_date": null
+                      "shift_end_source_date": "2026-12-15"
                     }
                   ]
                 },
@@ -1313,7 +1348,7 @@
                       "planned_start": "2026-12-14T09:00:00+03:00",
                       "planned_end": "2026-12-14T21:00:00+03:00",
                       "actual_start": "2026-12-14T09:08:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-14T22:59:59+03:00",
                       "status": "Опоздал на 8 минут",
                       "late_seconds": 517,
                       "removed_at": null,
@@ -1364,8 +1399,8 @@
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -1387,8 +1422,8 @@
                       "late_seconds": 2511,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -1531,7 +1566,7 @@
                       "planned_start": "2026-12-14T09:00:00+03:00",
                       "planned_end": "2026-12-14T21:00:00+03:00",
                       "actual_start": "2026-12-14T09:26:22+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-14T23:29:59+03:00",
                       "status": "Опоздал на 26 минут",
                       "late_seconds": 1582,
                       "removed_at": null,
@@ -1640,15 +1675,15 @@
                       "planned_start": "2026-12-14T19:30:00+03:00",
                       "planned_end": "2026-12-14T23:59:00+03:00",
                       "actual_start": "2026-12-14T19:53:28+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-15T10:00:00+03:00",
                       "status": "Опоздал на 23 минуты",
                       "late_seconds": 1408,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
+                      "note": "Окончание сшито с выгрузкой за 2026-12-15.",
                       "worked_through": null,
                       "shift_start_source_date": null,
-                      "shift_end_source_date": null
+                      "shift_end_source_date": "2026-12-15"
                     }
                   ]
                 },
@@ -1691,8 +1726,8 @@
                       "late_seconds": 2511,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -1720,8 +1755,8 @@
                       "late_seconds": 889,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -1766,8 +1801,8 @@
                       "late_seconds": 600,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -1881,8 +1916,8 @@
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
-                      "worked_through": null,
+                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00. 23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": "2026-12-13",
                       "shift_end_source_date": null
                     }
@@ -1899,7 +1934,7 @@
                       "planned_start": "2026-12-14T09:00:00+03:00",
                       "planned_end": "2026-12-14T21:00:00+03:00",
                       "actual_start": "2026-12-14T09:08:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-14T22:59:59+03:00",
                       "status": "Опоздал на 8 минут",
                       "late_seconds": 517,
                       "removed_at": null,
@@ -1950,8 +1985,8 @@
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -1979,7 +2014,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 24,
+              "count": 25,
               "couriers": [
                 {
                   "courier_id": "1799874691",
@@ -2020,8 +2055,8 @@
                       "late_seconds": 889,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -2152,8 +2187,8 @@
                       "late_seconds": 600,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -2170,7 +2205,7 @@
                       "planned_start": "2026-12-14T09:00:00+03:00",
                       "planned_end": "2026-12-14T21:00:00+03:00",
                       "actual_start": "2026-12-14T09:26:22+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-14T23:29:59+03:00",
                       "status": "Опоздал на 26 минут",
                       "late_seconds": 1582,
                       "removed_at": null,
@@ -2384,6 +2419,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800080844",
+                  "name": "Рахимов Хафиз Абдурасулович",
+                  "slots": [
+                    {
+                      "slot_id": "2095463",
+                      "slot_type": "manual",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-14T20:00:00+03:00",
+                      "planned_end": "2026-12-15T10:00:00+03:00",
+                      "actual_start": "2026-12-15T02:36:08+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 6 часов 36 минут",
+                      "late_seconds": 23768,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1699917748",
                   "name": "Смирнов Станислав Николаевич",
                   "slots": [
@@ -2399,8 +2457,8 @@
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
-                      "worked_through": null,
+                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00. 23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": "2026-12-13",
                       "shift_end_source_date": null
                     }
@@ -2417,15 +2475,15 @@
                       "planned_start": "2026-12-14T19:30:00+03:00",
                       "planned_end": "2026-12-14T23:59:00+03:00",
                       "actual_start": "2026-12-14T19:53:28+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-15T10:00:00+03:00",
                       "status": "Опоздал на 23 минуты",
                       "late_seconds": 1408,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
+                      "note": "Окончание сшито с выгрузкой за 2026-12-15.",
                       "worked_through": null,
                       "shift_start_source_date": null,
-                      "shift_end_source_date": null
+                      "shift_end_source_date": "2026-12-15"
                     }
                   ]
                 },
@@ -2486,7 +2544,7 @@
                       "planned_start": "2026-12-14T09:00:00+03:00",
                       "planned_end": "2026-12-14T21:00:00+03:00",
                       "actual_start": "2026-12-14T09:08:37+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-14T22:59:59+03:00",
                       "status": "Опоздал на 8 минут",
                       "late_seconds": 517,
                       "removed_at": null,
@@ -2537,8 +2595,8 @@
                       "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -2560,8 +2618,8 @@
                       "late_seconds": 2511,
                       "removed_at": null,
                       "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -2575,16 +2633,16 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": null,
-            "numerator": null,
-            "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "value": 66.67,
+            "numerator": 12,
+            "denominator": 18,
+            "reason": null,
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
             {
               "title": "Завершили учитываемые смены",
-              "count": 6,
+              "count": 12,
               "couriers": [
                 {
                   "courier_id": "1799874691",
@@ -2600,6 +2658,52 @@
                       "actual_end": "2026-12-14T21:29:59+03:00",
                       "status": "Опоздал на 37 минут",
                       "late_seconds": 2227,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800104389",
+                  "name": "Анисимов Арсений Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "165078",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-14T19:30:00+03:00",
+                      "planned_end": "2026-12-14T23:59:00+03:00",
+                      "actual_start": "2026-12-14T19:44:49+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 14 минут",
+                      "late_seconds": 889,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800132813",
+                  "name": "Киргизов Илёсбек Нуриддин Угли",
+                  "slots": [
+                    {
+                      "slot_id": "149444",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-14T09:00:00+03:00",
+                      "planned_end": "2026-12-14T21:00:00+03:00",
+                      "actual_start": "2026-12-14T09:26:22+03:00",
+                      "actual_end": "2026-12-14T23:29:59+03:00",
+                      "status": "Опоздал на 26 минут",
+                      "late_seconds": 1582,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2702,6 +2806,52 @@
                   ]
                 },
                 {
+                  "courier_id": "1699917748",
+                  "name": "Смирнов Станислав Николаевич",
+                  "slots": [
+                    {
+                      "slot_id": "159631",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-14T08:00:00+03:00",
+                      "planned_end": "2026-12-14T20:00:00+03:00",
+                      "actual_start": "2026-12-13T08:57:11+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 8 часов",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00. 23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
+                      "shift_start_source_date": "2026-12-13",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799950967",
+                  "name": "Тагоев Лочин Хакимович",
+                  "slots": [
+                    {
+                      "slot_id": "165078",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-14T19:30:00+03:00",
+                      "planned_end": "2026-12-14T23:59:00+03:00",
+                      "actual_start": "2026-12-14T19:53:28+03:00",
+                      "actual_end": "2026-12-15T10:00:00+03:00",
+                      "status": "Опоздал на 23 минуты",
+                      "late_seconds": 1408,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Окончание сшито с выгрузкой за 2026-12-15.",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": "2026-12-15"
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800026006",
                   "name": "Тарамов Казбек Хусейнович",
                   "slots": [
@@ -2719,6 +2869,52 @@
                       "removed_by": null,
                       "note": "",
                       "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799989427",
+                  "name": "Хакимов Кандил Асламович",
+                  "slots": [
+                    {
+                      "slot_id": "149444",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-14T09:00:00+03:00",
+                      "planned_end": "2026-12-14T21:00:00+03:00",
+                      "actual_start": "2026-12-14T09:08:37+03:00",
+                      "actual_end": "2026-12-14T22:59:59+03:00",
+                      "status": "Опоздал на 8 минут",
+                      "late_seconds": 517,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "163738",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-14T16:00:00+03:00",
+                      "planned_end": "2026-12-14T23:59:00+03:00",
+                      "actual_start": "2026-12-14T15:13:13+03:00",
+                      "actual_end": null,
+                      "status": "Вышел раньше на 46 минут",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "23:59:59 — граница выгрузки. Продолжение проверяется автоматически по соседним дням; окончательный уход пока не подтверждён.",
+                      "worked_through": "2026-12-14T23:59:59+03:00",
                       "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
@@ -2906,150 +3102,11 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 6,
-              "couriers": [
-                {
-                  "courier_id": "1800104389",
-                  "name": "Анисимов Арсений Антонович",
-                  "slots": [
-                    {
-                      "slot_id": "165078",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-14T19:30:00+03:00",
-                      "planned_end": "2026-12-14T23:59:00+03:00",
-                      "actual_start": "2026-12-14T19:44:49+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 14 минут",
-                      "late_seconds": 889,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800132813",
-                  "name": "Киргизов Илёсбек Нуриддин Угли",
-                  "slots": [
-                    {
-                      "slot_id": "149444",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-14T09:00:00+03:00",
-                      "planned_end": "2026-12-14T21:00:00+03:00",
-                      "actual_start": "2026-12-14T09:26:22+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 26 минут",
-                      "late_seconds": 1582,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1699917748",
-                  "name": "Смирнов Станислав Николаевич",
-                  "slots": [
-                    {
-                      "slot_id": "159631",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-14T08:00:00+03:00",
-                      "planned_end": "2026-12-14T20:00:00+03:00",
-                      "actual_start": "2026-12-13T08:57:11+03:00",
-                      "actual_end": null,
-                      "status": "Вышел раньше на 8 часов",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-13. Исходное начало: 2026-12-14T00:00:00+03:00.",
-                      "worked_through": null,
-                      "shift_start_source_date": "2026-12-13",
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1799950967",
-                  "name": "Тагоев Лочин Хакимович",
-                  "slots": [
-                    {
-                      "slot_id": "165078",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-14T19:30:00+03:00",
-                      "planned_end": "2026-12-14T23:59:00+03:00",
-                      "actual_start": "2026-12-14T19:53:28+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 23 минуты",
-                      "late_seconds": 1408,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1799989427",
-                  "name": "Хакимов Кандил Асламович",
-                  "slots": [
-                    {
-                      "slot_id": "149444",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-14T09:00:00+03:00",
-                      "planned_end": "2026-12-14T21:00:00+03:00",
-                      "actual_start": "2026-12-14T09:08:37+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 8 минут",
-                      "late_seconds": 517,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800135331",
-                  "name": "Шармазанов Илья Ильич",
-                  "slots": [
-                    {
-                      "slot_id": "163738",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-14T16:00:00+03:00",
-                      "planned_end": "2026-12-14T23:59:00+03:00",
-                      "actual_start": "2026-12-14T15:13:13+03:00",
-                      "actual_end": null,
-                      "status": "Вышел раньше на 46 минут",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                }
-              ]
+              "count": 0,
+              "couriers": []
             }
           ],
-          "reconciled": false,
+          "reconciled": true,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         },
         "training": {
