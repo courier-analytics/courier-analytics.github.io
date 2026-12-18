@@ -204191,7 +204191,7 @@
       }
     },
     "2026-12-18": {
-      "generated_at": "2026-12-18T12:41:03.089778+00:00",
+      "generated_at": "2026-12-18T13:31:40.077240+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -204235,7 +204235,7 @@
                       "planned_start": "2026-12-18T00:00:00+03:00",
                       "planned_end": "2026-12-18T23:59:00+03:00",
                       "actual_start": "2026-12-17T23:45:39+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-18T14:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -205124,7 +205124,7 @@
                       "planned_start": "2026-12-18T00:00:00+03:00",
                       "planned_end": "2026-12-18T23:59:00+03:00",
                       "actual_start": "2026-12-17T23:45:39+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-18T14:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -205976,7 +205976,7 @@
                       "planned_start": "2026-12-18T00:00:00+03:00",
                       "planned_end": "2026-12-18T23:59:00+03:00",
                       "actual_start": "2026-12-17T23:45:39+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-18T14:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -206230,7 +206230,7 @@
                       "planned_start": "2026-12-18T00:00:00+03:00",
                       "planned_end": "2026-12-18T23:59:00+03:00",
                       "actual_start": "2026-12-17T23:45:39+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-18T14:00:00+03:00",
                       "status": "Вышел",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -206621,7 +206621,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -206632,12 +206632,36 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800104389",
+                  "name": "Анисимов Арсений Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "175619",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-18T00:00:00+03:00",
+                      "planned_end": "2026-12-18T23:59:00+03:00",
+                      "actual_start": "2026-12-17T23:45:39+03:00",
+                      "actual_end": "2026-12-18T14:00:00+03:00",
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "Начало восстановлено из выгрузки за 2026-12-17. Исходное начало: 2026-12-18T00:00:00+03:00.",
+                      "worked_through": null,
+                      "shift_start_source_date": "2026-12-17",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Нет окончательных данных",
-              "count": 19,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -206704,29 +206728,6 @@
                       "note": "",
                       "worked_through": null,
                       "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800104389",
-                  "name": "Анисимов Арсений Антонович",
-                  "slots": [
-                    {
-                      "slot_id": "175619",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-18T00:00:00+03:00",
-                      "planned_end": "2026-12-18T23:59:00+03:00",
-                      "actual_start": "2026-12-17T23:45:39+03:00",
-                      "actual_end": null,
-                      "status": "Вышел",
-                      "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "Начало восстановлено из выгрузки за 2026-12-17. Исходное начало: 2026-12-18T00:00:00+03:00.",
-                      "worked_through": null,
-                      "shift_start_source_date": "2026-12-17",
                       "shift_end_source_date": null
                     }
                   ]
