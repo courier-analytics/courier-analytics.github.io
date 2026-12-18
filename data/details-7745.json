@@ -204191,7 +204191,7 @@
       }
     },
     "2026-12-18": {
-      "generated_at": "2026-12-18T10:55:59.907968+00:00",
+      "generated_at": "2026-12-18T11:31:21.292778+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -204207,9 +204207,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 96.15,
-            "numerator": 25,
-            "denominator": 26,
+            "value": 96.3,
+            "numerator": 26,
+            "denominator": 27,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -204904,8 +204904,8 @@
               "slot_type": "limited",
               "planned_start": "2026-12-18T14:00:00+03:00",
               "planned_end": "2026-12-18T23:59:00+03:00",
-              "capacity": 1,
-              "occupied": 1,
+              "capacity": 2,
+              "occupied": 2,
               "free": 0,
               "couriers": [
                 {
@@ -204920,8 +204920,31 @@
                       "planned_end": "2026-12-18T23:59:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
-                      "status": "Ожидается выход",
+                      "status": "Не вышел",
                       "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "175509",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-18T14:00:00+03:00",
+                      "planned_end": "2026-12-18T23:59:00+03:00",
+                      "actual_start": "2026-12-18T14:17:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1050,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -205010,16 +205033,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 72.0,
-            "numerator": 18,
-            "denominator": 25,
+            "value": 73.08,
+            "numerator": 19,
+            "denominator": 26,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 18,
+              "count": 19,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -205434,12 +205457,35 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "175509",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-18T14:00:00+03:00",
+                      "planned_end": "2026-12-18T23:59:00+03:00",
+                      "actual_start": "2026-12-18T14:17:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1050,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 4,
+              "count": 5,
               "couriers": [
                 {
                   "courier_id": "1120965906",
@@ -205511,6 +205557,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "175509",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-18T14:00:00+03:00",
+                      "planned_end": "2026-12-18T23:59:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800109112",
                   "name": "Потапенков Марк Олегович",
                   "slots": [
@@ -205537,7 +205606,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 3,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800091474",
@@ -205549,29 +205618,6 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-18T20:00:00+03:00",
                       "planned_end": "2026-12-19T09:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800121052",
-                  "name": "Маковский Иван Дмитриевич",
-                  "slots": [
-                    {
-                      "slot_id": "175509",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-18T14:00:00+03:00",
-                      "planned_end": "2026-12-18T23:59:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -205626,16 +205672,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 50.0,
-            "numerator": 9,
-            "denominator": 18,
+            "value": 52.63,
+            "numerator": 10,
+            "denominator": 19,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 9,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1799874691",
@@ -205835,6 +205881,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 5 часов 34 минуты",
                       "late_seconds": 20041,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "175509",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-18T14:00:00+03:00",
+                      "planned_end": "2026-12-18T23:59:00+03:00",
+                      "actual_start": "2026-12-18T14:17:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1050,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -206079,7 +206148,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 19,
+              "count": 20,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -206517,6 +206586,29 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "175509",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-18T14:00:00+03:00",
+                      "planned_end": "2026-12-18T23:59:00+03:00",
+                      "actual_start": "2026-12-18T14:17:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1050,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             }
@@ -206545,7 +206637,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 18,
+              "count": 19,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -206952,6 +207044,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 5 часов 34 минуты",
                       "late_seconds": 20041,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800135331",
+                  "name": "Шармазанов Илья Ильич",
+                  "slots": [
+                    {
+                      "slot_id": "175509",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-18T14:00:00+03:00",
+                      "planned_end": "2026-12-18T23:59:00+03:00",
+                      "actual_start": "2026-12-18T14:17:30+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 17 минут",
+                      "late_seconds": 1050,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
