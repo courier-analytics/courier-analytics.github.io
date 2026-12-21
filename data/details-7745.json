@@ -207098,7 +207098,7 @@
       }
     },
     "2026-12-20": {
-      "generated_at": "2026-12-21T09:59:04.412177+00:00",
+      "generated_at": "2026-12-21T10:31:45.611746+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -209732,10 +209732,10 @@
         },
         "planned_completion": {
           "aggregate": {
-            "value": null,
-            "numerator": null,
-            "denominator": null,
-            "reason": "completion_history_incomplete",
+            "value": 80.95,
+            "numerator": 17,
+            "denominator": 21,
+            "reason": null,
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -210257,7 +210257,7 @@
               "couriers": []
             }
           ],
-          "reconciled": false,
+          "reconciled": true,
           "note": "В знаменателе только фактически вышедшие курьеры. Ожидающиеся и невышедшие исключены. Ночные смены относятся к дате фактического завершения; допуск окончания — 10 минут."
         },
         "training": {
@@ -210275,7 +210275,7 @@
       }
     },
     "2026-12-21": {
-      "generated_at": "2026-12-21T09:49:50.150585+00:00",
+      "generated_at": "2026-12-21T10:21:51.569549+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -210319,7 +210319,7 @@
                       "planned_start": "2026-12-21T07:00:00+03:00",
                       "planned_end": "2026-12-21T16:00:00+03:00",
                       "actual_start": "2026-12-21T08:52:17+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-21T13:07:15+03:00",
                       "status": "Опоздал на 1 час 52 минуты",
                       "late_seconds": 6737,
                       "removed_at": null,
@@ -211250,7 +211250,7 @@
                       "planned_start": "2026-12-21T07:00:00+03:00",
                       "planned_end": "2026-12-21T16:00:00+03:00",
                       "actual_start": "2026-12-21T08:52:17+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-21T13:07:15+03:00",
                       "status": "Опоздал на 1 час 52 минуты",
                       "late_seconds": 6737,
                       "removed_at": null,
@@ -211635,7 +211635,7 @@
                       "planned_start": "2026-12-21T07:00:00+03:00",
                       "planned_end": "2026-12-21T16:00:00+03:00",
                       "actual_start": "2026-12-21T08:52:17+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-21T13:07:15+03:00",
                       "status": "Опоздал на 1 час 52 минуты",
                       "late_seconds": 6737,
                       "removed_at": null,
@@ -212217,7 +212217,7 @@
                       "planned_start": "2026-12-21T07:00:00+03:00",
                       "planned_end": "2026-12-21T16:00:00+03:00",
                       "actual_start": "2026-12-21T08:52:17+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-21T13:07:15+03:00",
                       "status": "Опоздал на 1 час 52 минуты",
                       "late_seconds": 6737,
                       "removed_at": null,
@@ -212297,12 +212297,36 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 0,
-              "couriers": []
+              "count": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800125641",
+                  "name": "Тургунов Нурилло Иномжон Угли",
+                  "slots": [
+                    {
+                      "slot_id": "184557",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T07:00:00+03:00",
+                      "planned_end": "2026-12-21T16:00:00+03:00",
+                      "actual_start": "2026-12-21T08:52:17+03:00",
+                      "actual_end": "2026-12-21T13:07:15+03:00",
+                      "status": "Опоздал на 1 час 52 минуты",
+                      "late_seconds": 6737,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "title": "Нет окончательных данных",
-              "count": 16,
+              "count": 15,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -212594,29 +212618,6 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800125641",
-                  "name": "Тургунов Нурилло Иномжон Угли",
-                  "slots": [
-                    {
-                      "slot_id": "184557",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-21T07:00:00+03:00",
-                      "planned_end": "2026-12-21T16:00:00+03:00",
-                      "actual_start": "2026-12-21T08:52:17+03:00",
-                      "actual_end": null,
-                      "status": "Опоздал на 1 час 52 минуты",
-                      "late_seconds": 6737,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
