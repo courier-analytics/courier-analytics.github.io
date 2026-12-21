@@ -210275,7 +210275,7 @@
       }
     },
     "2026-12-21": {
-      "generated_at": "2026-12-21T10:53:16.577207+00:00",
+      "generated_at": "2026-12-21T11:47:45.406847+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -210291,9 +210291,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 84.62,
-            "numerator": 22,
-            "denominator": 26,
+            "value": 88.89,
+            "numerator": 24,
+            "denominator": 27,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -210917,10 +210917,57 @@
               "slot_type": "limited",
               "planned_start": "2026-12-21T14:00:00+03:00",
               "planned_end": "2026-12-21T22:00:00+03:00",
-              "capacity": 1,
-              "occupied": 0,
-              "free": 1,
-              "couriers": []
+              "capacity": 2,
+              "occupied": 2,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:14:39+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 14 минут",
+                      "late_seconds": 879,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800109112",
+                  "name": "Потапенков Марк Олегович",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:09:56+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 9 минут",
+                      "late_seconds": 596,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "187142",
@@ -210940,16 +210987,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 72.73,
-            "numerator": 16,
-            "denominator": 22,
+            "value": 75.0,
+            "numerator": 18,
+            "denominator": 24,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 16,
+              "count": 18,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -211136,6 +211183,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:14:39+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 14 минут",
+                      "late_seconds": 879,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799882751",
                   "name": "Маматкулов Зияитдин Кимсанбаевич",
                   "slots": [
@@ -211195,6 +211265,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 40 минут",
                       "late_seconds": 2432,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800109112",
+                  "name": "Потапенков Марк Олегович",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:09:56+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 9 минут",
+                      "late_seconds": 596,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -211486,9 +211579,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 50.0,
+            "value": 44.44,
             "numerator": 8,
-            "denominator": 16,
+            "denominator": 18,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -211685,7 +211778,7 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 8,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -211780,6 +211873,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:14:39+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 14 минут",
+                      "late_seconds": 879,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799882751",
                   "name": "Маматкулов Зияитдин Кимсанбаевич",
                   "slots": [
@@ -211793,6 +211909,29 @@
                       "actual_end": null,
                       "status": "Вышел",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800109112",
+                  "name": "Потапенков Марк Олегович",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:09:56+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 9 минут",
+                      "late_seconds": 596,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -211893,7 +212032,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 17,
+              "count": 19,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -212103,6 +212242,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:14:39+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 14 минут",
+                      "late_seconds": 879,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799882751",
                   "name": "Маматкулов Зияитдин Кимсанбаевич",
                   "slots": [
@@ -212162,6 +212324,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 40 минут",
                       "late_seconds": 2432,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800109112",
+                  "name": "Потапенков Марк Олегович",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:09:56+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 9 минут",
+                      "late_seconds": 596,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -212297,7 +212482,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -212337,7 +212522,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 15,
+              "count": 17,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -212524,6 +212709,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800121052",
+                  "name": "Маковский Иван Дмитриевич",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:14:39+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 14 минут",
+                      "late_seconds": 879,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799882751",
                   "name": "Маматкулов Зияитдин Кимсанбаевич",
                   "slots": [
@@ -212583,6 +212791,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 40 минут",
                       "late_seconds": 2432,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800109112",
+                  "name": "Потапенков Марк Олегович",
+                  "slots": [
+                    {
+                      "slot_id": "188103",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T14:00:00+03:00",
+                      "planned_end": "2026-12-21T22:00:00+03:00",
+                      "actual_start": "2026-12-21T14:09:56+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 9 минут",
+                      "late_seconds": 596,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
