@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-21": {
-      "generated_at": "2026-12-21T08:55:18.032129+00:00",
+      "generated_at": "2026-12-21T09:18:14.122910+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,9 +18,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 67.65,
-            "numerator": 23,
-            "denominator": 34,
+            "value": 68.57,
+            "numerator": 24,
+            "denominator": 35,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -56,10 +56,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-21T08:00:00+03:00",
                       "planned_end": "2026-12-21T21:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-21T11:51:11+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 3 часа 51 минута",
+                      "late_seconds": 13871,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -430,6 +430,41 @@
               ]
             },
             {
+              "slot_id": "187896",
+              "scope": "8889ДС_ЛиповыйПарк1",
+              "slot_type": "limited",
+              "planned_start": "2026-12-21T12:10:00+03:00",
+              "planned_end": "2026-12-21T21:00:00+03:00",
+              "capacity": 1,
+              "occupied": 1,
+              "free": 0,
+              "couriers": [
+                {
+                  "courier_id": "1800142706",
+                  "name": "Ткач Анатолий Викторович",
+                  "slots": [
+                    {
+                      "slot_id": "187896",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T12:10:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "slot_id": "124519",
               "scope": "8889ДС_ЛиповыйПарк1",
               "slot_type": "limited",
@@ -644,16 +679,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 60.87,
-            "numerator": 14,
-            "denominator": 23,
+            "value": 62.5,
+            "numerator": 15,
+            "denominator": 24,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 14,
+              "count": 15,
               "couriers": [
                 {
                   "courier_id": "1800094697",
@@ -715,6 +750,29 @@
                       "actual_end": null,
                       "status": "Вышел раньше на 54 минуты",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800140379",
+                  "name": "Исмоилов Самандар Бахтиёр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "142732",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T08:00:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T11:51:11+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 51 минута",
+                      "late_seconds": 13871,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -984,14 +1042,14 @@
               "count": 1,
               "couriers": [
                 {
-                  "courier_id": "1800140379",
-                  "name": "Исмоилов Самандар Бахтиёр Угли",
+                  "courier_id": "1800142706",
+                  "name": "Ткач Анатолий Викторович",
                   "slots": [
                     {
-                      "slot_id": "142732",
+                      "slot_id": "187896",
                       "slot_type": "limited",
                       "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-21T08:00:00+03:00",
+                      "planned_start": "2026-12-21T12:10:00+03:00",
                       "planned_end": "2026-12-21T21:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
@@ -1214,17 +1272,40 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 42.86,
-            "numerator": 6,
-            "denominator": 14,
+            "value": 46.67,
+            "numerator": 7,
+            "denominator": 15,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 6,
+              "count": 7,
               "couriers": [
+                {
+                  "courier_id": "1800140379",
+                  "name": "Исмоилов Самандар Бахтиёр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "142732",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T08:00:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T11:51:11+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 51 минута",
+                      "late_seconds": 13871,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800133871",
                   "name": "Обиджонов Фаррух Фирдавсович",
@@ -1575,7 +1656,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 14,
+              "count": 15,
               "couriers": [
                 {
                   "courier_id": "1800094697",
@@ -1637,6 +1718,29 @@
                       "actual_end": null,
                       "status": "Вышел раньше на 54 минуты",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800140379",
+                  "name": "Исмоилов Самандар Бахтиёр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "142732",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T08:00:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T11:51:11+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 51 минута",
+                      "late_seconds": 13871,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1926,7 +2030,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 14,
+              "count": 15,
               "couriers": [
                 {
                   "courier_id": "1800094697",
@@ -1988,6 +2092,29 @@
                       "actual_end": null,
                       "status": "Вышел раньше на 54 минуты",
                       "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800140379",
+                  "name": "Исмоилов Самандар Бахтиёр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "142732",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T08:00:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T11:51:11+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 51 минута",
+                      "late_seconds": 13871,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
