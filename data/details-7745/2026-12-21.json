@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-21": {
-      "generated_at": "2026-12-21T14:57:18.356266+00:00",
+      "generated_at": "2026-12-21T15:40:32.897580+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 92.59,
-            "numerator": 25,
+            "value": 96.3,
+            "numerator": 26,
             "denominator": 27,
             "reason": null,
             "basis": "limited_slot_places"
@@ -703,9 +703,32 @@
               "planned_start": "2026-12-21T20:00:00+03:00",
               "planned_end": "2026-12-22T09:00:00+03:00",
               "capacity": 3,
-              "occupied": 1,
-              "free": 2,
+              "occupied": 2,
+              "free": 1,
               "couriers": [
+                {
+                  "courier_id": "1799905843",
+                  "name": "Кулаков Александр Владимирович",
+                  "slots": [
+                    {
+                      "slot_id": "187142",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T20:00:00+03:00",
+                      "planned_end": "2026-12-22T09:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800080844",
                   "name": "Рахимов Хафиз Абдурасулович",
@@ -738,9 +761,9 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 72.0,
+            "value": 69.23,
             "numerator": 18,
-            "denominator": 25,
+            "denominator": 26,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -1311,8 +1334,31 @@
             },
             {
               "title": "Ожидаются",
-              "count": 1,
+              "count": 2,
               "couriers": [
+                {
+                  "courier_id": "1799905843",
+                  "name": "Кулаков Александр Владимирович",
+                  "slots": [
+                    {
+                      "slot_id": "187142",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-21T20:00:00+03:00",
+                      "planned_end": "2026-12-22T09:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800080844",
                   "name": "Рахимов Хафиз Абдурасулович",
