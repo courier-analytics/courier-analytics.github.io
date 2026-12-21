@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-21": {
-      "generated_at": "2026-12-21T09:18:14.122910+00:00",
+      "generated_at": "2026-12-21T09:49:50.150585+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,9 +18,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 68.57,
-            "numerator": 24,
-            "denominator": 35,
+            "value": 69.44,
+            "numerator": 25,
+            "denominator": 36,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -435,10 +435,33 @@
               "slot_type": "limited",
               "planned_start": "2026-12-21T12:10:00+03:00",
               "planned_end": "2026-12-21T21:00:00+03:00",
-              "capacity": 1,
-              "occupied": 1,
+              "capacity": 2,
+              "occupied": 2,
               "free": 0,
               "couriers": [
+                {
+                  "courier_id": "1699938129",
+                  "name": "Алимагомедов Валентин Гаджикурбанович",
+                  "slots": [
+                    {
+                      "slot_id": "187896",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T12:10:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T12:22:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 12 минут",
+                      "late_seconds": 737,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800142706",
                   "name": "Ткач Анатолий Викторович",
@@ -679,17 +702,40 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 62.5,
-            "numerator": 15,
-            "denominator": 24,
+            "value": 64.0,
+            "numerator": 16,
+            "denominator": 25,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 15,
+              "count": 16,
               "couriers": [
+                {
+                  "courier_id": "1699938129",
+                  "name": "Алимагомедов Валентин Гаджикурбанович",
+                  "slots": [
+                    {
+                      "slot_id": "187896",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T12:10:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T12:22:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 12 минут",
+                      "late_seconds": 737,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800094697",
                   "name": "Ерохин Илья Эдуардович",
@@ -1272,9 +1318,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 46.67,
+            "value": 43.75,
             "numerator": 7,
-            "denominator": 15,
+            "denominator": 16,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -1448,8 +1494,31 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 8,
+              "count": 9,
               "couriers": [
+                {
+                  "courier_id": "1699938129",
+                  "name": "Алимагомедов Валентин Гаджикурбанович",
+                  "slots": [
+                    {
+                      "slot_id": "187896",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T12:10:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T12:22:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 12 минут",
+                      "late_seconds": 737,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800094697",
                   "name": "Ерохин Илья Эдуардович",
@@ -1656,8 +1725,31 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 15,
+              "count": 16,
               "couriers": [
+                {
+                  "courier_id": "1699938129",
+                  "name": "Алимагомедов Валентин Гаджикурбанович",
+                  "slots": [
+                    {
+                      "slot_id": "187896",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T12:10:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T12:22:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 12 минут",
+                      "late_seconds": 737,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800094697",
                   "name": "Ерохин Илья Эдуардович",
@@ -2030,8 +2122,31 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 15,
+              "count": 16,
               "couriers": [
+                {
+                  "courier_id": "1699938129",
+                  "name": "Алимагомедов Валентин Гаджикурбанович",
+                  "slots": [
+                    {
+                      "slot_id": "187896",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-21T12:10:00+03:00",
+                      "planned_end": "2026-12-21T21:00:00+03:00",
+                      "actual_start": "2026-12-21T12:22:17+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 12 минут",
+                      "late_seconds": 737,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800094697",
                   "name": "Ерохин Илья Эдуардович",
