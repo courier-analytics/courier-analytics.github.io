@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-22": {
-      "generated_at": "2026-12-22T13:08:10.636701+00:00",
+      "generated_at": "2026-12-22T13:35:37.751270+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,9 +18,9 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 92.31,
-            "numerator": 24,
-            "denominator": 26,
+            "value": 92.59,
+            "numerator": 25,
+            "denominator": 27,
             "reason": null,
             "basis": "limited_slot_places"
           },
@@ -611,10 +611,33 @@
               "slot_type": "limited",
               "planned_start": "2026-12-22T17:00:00+03:00",
               "planned_end": "2026-12-22T23:00:00+03:00",
-              "capacity": 1,
-              "occupied": 1,
+              "capacity": 2,
+              "occupied": 2,
               "free": 0,
               "couriers": [
+                {
+                  "courier_id": "1800102498",
+                  "name": "АНТОНОВ ЕГОР НИКОЛАЕВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "191518",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-22T17:00:00+03:00",
+                      "planned_end": "2026-12-22T23:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800121052",
                   "name": "Маковский Иван Дмитриевич",
@@ -751,9 +774,9 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 75.0,
+            "value": 72.0,
             "numerator": 18,
-            "denominator": 24,
+            "denominator": 25,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -1232,7 +1255,7 @@
             },
             {
               "title": "Ожидаются",
-              "count": 4,
+              "count": 5,
               "couriers": [
                 {
                   "courier_id": "1800104389",
@@ -1244,6 +1267,29 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-22T17:00:00+03:00",
                       "planned_end": "2026-12-22T23:59:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800102498",
+                  "name": "АНТОНОВ ЕГОР НИКОЛАЕВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "191518",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-22T17:00:00+03:00",
+                      "planned_end": "2026-12-22T23:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
