@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-23": {
-      "generated_at": "2026-12-23T13:27:58.216373+00:00",
+      "generated_at": "2026-12-23T14:01:11.738104+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -915,10 +915,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-23T16:30:00+03:00",
                       "planned_end": "2026-12-23T23:59:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-23T16:15:20+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2236,7 +2236,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 22,
+              "count": 23,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -2739,6 +2739,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800043710",
+                  "name": "Хаджи Зада Ахмад Саэль Абдул Фатаевич",
+                  "slots": [
+                    {
+                      "slot_id": "2160372",
+                      "slot_type": "manual",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-23T16:30:00+03:00",
+                      "planned_end": "2026-12-23T23:59:00+03:00",
+                      "actual_start": "2026-12-23T16:15:20+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1799956361",
                   "name": "Халилов Магомед Арифович",
                   "slots": [
@@ -2772,7 +2795,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
