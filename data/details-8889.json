@@ -161383,7 +161383,7 @@
       }
     },
     "2026-12-22": {
-      "generated_at": "2026-12-23T09:04:30.440506+00:00",
+      "generated_at": "2026-12-23T09:39:11.648082+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -165747,7 +165747,7 @@
       }
     },
     "2026-12-23": {
-      "generated_at": "2026-12-23T08:54:22.562095+00:00",
+      "generated_at": "2026-12-23T09:28:46.659304+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -165763,8 +165763,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 73.68,
-            "numerator": 28,
+            "value": 76.32,
+            "numerator": 29,
             "denominator": 38,
             "reason": null,
             "basis": "limited_slot_places"
@@ -165777,9 +165777,32 @@
               "planned_start": "2026-12-23T07:00:00+03:00",
               "planned_end": "2026-12-23T20:00:00+03:00",
               "capacity": 4,
-              "occupied": 2,
-              "free": 2,
+              "occupied": 3,
+              "free": 1,
               "couriers": [
+                {
+                  "courier_id": "1800077308",
+                  "name": "Лапшин Родион Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "142724",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-23T07:00:00+03:00",
+                      "planned_end": "2026-12-23T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800138217",
                   "name": "Раупов Бахтиёр Мирзоевич",
@@ -166504,9 +166527,9 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 78.57,
+            "value": 75.86,
             "numerator": 22,
-            "denominator": 28,
+            "denominator": 29,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -167025,8 +167048,31 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 3,
+              "count": 4,
               "couriers": [
+                {
+                  "courier_id": "1800077308",
+                  "name": "Лапшин Родион Антонович",
+                  "slots": [
+                    {
+                      "slot_id": "142724",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-23T07:00:00+03:00",
+                      "planned_end": "2026-12-23T20:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Не вышел",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800098576",
                   "name": "Погор Степан Александрович",
