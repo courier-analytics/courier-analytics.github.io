@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-24": {
-      "generated_at": "2026-12-24T14:57:51.641228+00:00",
+      "generated_at": "2026-12-24T15:29:29.293360+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 84.21,
-            "numerator": 32,
+            "value": 89.47,
+            "numerator": 34,
             "denominator": 38,
             "reason": null,
             "basis": "limited_slot_places"
@@ -750,10 +750,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-24T18:00:00+03:00",
                       "planned_end": "2026-12-24T22:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-24T17:54:50+03:00",
                       "actual_end": null,
-                      "status": "Ожидается выход",
-                      "late_seconds": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -772,12 +772,35 @@
               "planned_start": "2026-12-24T18:30:00+03:00",
               "planned_end": "2026-12-25T09:00:00+03:00",
               "capacity": 6,
-              "occupied": 4,
-              "free": 2,
+              "occupied": 6,
+              "free": 0,
               "couriers": [
                 {
                   "courier_id": "1799970585",
                   "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
+                  "slots": [
+                    {
+                      "slot_id": "122907",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-24T18:30:00+03:00",
+                      "planned_end": "2026-12-25T09:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1699900182",
+                  "name": "Идирисов Исмаил Бадурудинович",
                   "slots": [
                     {
                       "slot_id": "122907",
@@ -866,6 +889,29 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800130000",
+                  "name": "Чориев Аскарбек Аброр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "122907",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-24T18:30:00+03:00",
+                      "planned_end": "2026-12-25T09:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             }
@@ -876,16 +922,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 84.38,
-            "numerator": 27,
-            "denominator": 32,
+            "value": 82.35,
+            "numerator": 28,
+            "denominator": 34,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 27,
+              "count": 28,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -924,6 +970,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 33 минуты",
                       "late_seconds": 2003,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800033763",
+                  "name": "Алиев Ибрагим Эльдарович",
+                  "slots": [
+                    {
+                      "slot_id": "124521",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-24T18:00:00+03:00",
+                      "planned_end": "2026-12-24T22:00:00+03:00",
+                      "actual_start": "2026-12-24T17:54:50+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1517,18 +1586,18 @@
             },
             {
               "title": "Ожидаются",
-              "count": 5,
+              "count": 6,
               "couriers": [
                 {
-                  "courier_id": "1800033763",
-                  "name": "Алиев Ибрагим Эльдарович",
+                  "courier_id": "1799970585",
+                  "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
                   "slots": [
                     {
-                      "slot_id": "124521",
+                      "slot_id": "122907",
                       "slot_type": "limited",
                       "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-24T18:00:00+03:00",
-                      "planned_end": "2026-12-24T22:00:00+03:00",
+                      "planned_start": "2026-12-24T18:30:00+03:00",
+                      "planned_end": "2026-12-25T09:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Ожидается выход",
@@ -1543,8 +1612,8 @@
                   ]
                 },
                 {
-                  "courier_id": "1799970585",
-                  "name": "ДЖУМАЕВ ДАНИЁЛ НАСРУЛЛОЕВИЧ",
+                  "courier_id": "1699900182",
+                  "name": "Идирисов Исмаил Бадурудинович",
                   "slots": [
                     {
                       "slot_id": "122907",
@@ -1633,6 +1702,29 @@
                       "shift_end_source_date": null
                     }
                   ]
+                },
+                {
+                  "courier_id": "1800130000",
+                  "name": "Чориев Аскарбек Аброр Угли",
+                  "slots": [
+                    {
+                      "slot_id": "122907",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-24T18:30:00+03:00",
+                      "planned_end": "2026-12-25T09:00:00+03:00",
+                      "actual_start": null,
+                      "actual_end": null,
+                      "status": "Ожидается выход",
+                      "late_seconds": null,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
                 }
               ]
             },
@@ -1652,9 +1744,9 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 29.63,
+            "value": 28.57,
             "numerator": 8,
-            "denominator": 27,
+            "denominator": 28,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
@@ -1851,8 +1943,31 @@
             },
             {
               "title": "Без опоздания от 15 минут",
-              "count": 19,
+              "count": 20,
               "couriers": [
+                {
+                  "courier_id": "1800033763",
+                  "name": "Алиев Ибрагим Эльдарович",
+                  "slots": [
+                    {
+                      "slot_id": "124521",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-24T18:00:00+03:00",
+                      "planned_end": "2026-12-24T22:00:00+03:00",
+                      "actual_start": "2026-12-24T17:54:50+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
                 {
                   "courier_id": "1800108759",
                   "name": "Белкин Дмитрий Алексеевич",
@@ -2312,7 +2427,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 27,
+              "count": 28,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2351,6 +2466,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 33 минуты",
                       "late_seconds": 2003,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800033763",
+                  "name": "Алиев Ибрагим Эльдарович",
+                  "slots": [
+                    {
+                      "slot_id": "124521",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-24T18:00:00+03:00",
+                      "planned_end": "2026-12-24T22:00:00+03:00",
+                      "actual_start": "2026-12-24T17:54:50+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2962,7 +3100,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 27,
+              "count": 28,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -3001,6 +3139,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 33 минуты",
                       "late_seconds": 2003,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800033763",
+                  "name": "Алиев Ибрагим Эльдарович",
+                  "slots": [
+                    {
+                      "slot_id": "124521",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-24T18:00:00+03:00",
+                      "planned_end": "2026-12-24T22:00:00+03:00",
+                      "actual_start": "2026-12-24T17:54:50+03:00",
+                      "actual_end": null,
+                      "status": "Вышел",
+                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
