@@ -2,7 +2,7 @@
   "shop_id": 7745,
   "records": {
     "2026-12-25": {
-      "generated_at": "2026-12-25T09:06:53.197924+00:00",
+      "generated_at": "2026-12-25T09:39:11.727206+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -18,8 +18,8 @@
         },
         "slot_fill": {
           "aggregate": {
-            "value": 91.43,
-            "numerator": 32,
+            "value": 94.29,
+            "numerator": 33,
             "denominator": 35,
             "reason": null,
             "basis": "limited_slot_places"
@@ -554,10 +554,10 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-25T09:00:00+03:00",
                       "planned_end": "2026-12-25T21:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-25T12:22:45+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 3 часа 22 минуты",
+                      "late_seconds": 12165,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -866,9 +866,33 @@
               "planned_start": "2026-12-25T12:00:00+03:00",
               "planned_end": "2026-12-25T23:59:00+03:00",
               "capacity": 2,
-              "occupied": 0,
-              "free": 2,
-              "couriers": []
+              "occupied": 1,
+              "free": 1,
+              "couriers": [
+                {
+                  "courier_id": "1800123151",
+                  "name": "Усманов Магомед Анварович",
+                  "slots": [
+                    {
+                      "slot_id": "191558",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T12:00:00+03:00",
+                      "planned_end": "2026-12-25T23:59:00+03:00",
+                      "actual_start": "2026-12-25T12:24:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 24 минуты",
+                      "late_seconds": 1475,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                }
+              ]
             },
             {
               "slot_id": "191534",
@@ -970,16 +994,16 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 81.25,
-            "numerator": 26,
-            "denominator": 32,
+            "value": 84.85,
+            "numerator": 28,
+            "denominator": 33,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Вышли",
-              "count": 26,
+              "count": 28,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -1465,6 +1489,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800123151",
+                  "name": "Усманов Магомед Анварович",
+                  "slots": [
+                    {
+                      "slot_id": "191558",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T12:00:00+03:00",
+                      "planned_end": "2026-12-25T23:59:00+03:00",
+                      "actual_start": "2026-12-25T12:24:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 24 минуты",
+                      "late_seconds": 1475,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800043710",
                   "name": "Хаджи Зада Ахмад Саэль Абдул Фатаевич",
                   "slots": [
@@ -1483,6 +1530,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-24. Исходное начало: 2026-12-25T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-24",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799989427",
+                  "name": "Хакимов Кандил Асламович",
+                  "slots": [
+                    {
+                      "slot_id": "149719",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T09:00:00+03:00",
+                      "planned_end": "2026-12-25T21:00:00+03:00",
+                      "actual_start": "2026-12-25T12:22:45+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 22 минуты",
+                      "late_seconds": 12165,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -1583,7 +1653,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 3,
+              "count": 2,
               "couriers": [
                 {
                   "courier_id": "1800132813",
@@ -1618,29 +1688,6 @@
                       "scope": "7745ДС_Мосфильмовская74",
                       "planned_start": "2026-12-25T10:00:00+03:00",
                       "planned_end": "2026-12-25T22:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1799989427",
-                  "name": "Хакимов Кандил Асламович",
-                  "slots": [
-                    {
-                      "slot_id": "149719",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-25T09:00:00+03:00",
-                      "planned_end": "2026-12-25T21:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -1747,16 +1794,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 30.77,
-            "numerator": 8,
-            "denominator": 26,
+            "value": 35.71,
+            "numerator": 10,
+            "denominator": 28,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 8,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1799948166",
@@ -1910,6 +1957,52 @@
                       "actual_end": null,
                       "status": "Опоздал на 26 минут",
                       "late_seconds": 1576,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800123151",
+                  "name": "Усманов Магомед Анварович",
+                  "slots": [
+                    {
+                      "slot_id": "191558",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T12:00:00+03:00",
+                      "planned_end": "2026-12-25T23:59:00+03:00",
+                      "actual_start": "2026-12-25T12:24:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 24 минуты",
+                      "late_seconds": 1475,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799989427",
+                  "name": "Хакимов Кандил Асламович",
+                  "slots": [
+                    {
+                      "slot_id": "149719",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T09:00:00+03:00",
+                      "planned_end": "2026-12-25T21:00:00+03:00",
+                      "actual_start": "2026-12-25T12:22:45+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 22 минуты",
+                      "late_seconds": 12165,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2384,7 +2477,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 27,
+              "count": 29,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -2893,6 +2986,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800123151",
+                  "name": "Усманов Магомед Анварович",
+                  "slots": [
+                    {
+                      "slot_id": "191558",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T12:00:00+03:00",
+                      "planned_end": "2026-12-25T23:59:00+03:00",
+                      "actual_start": "2026-12-25T12:24:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 24 минуты",
+                      "late_seconds": 1475,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800043710",
                   "name": "Хаджи Зада Ахмад Саэль Абдул Фатаевич",
                   "slots": [
@@ -2911,6 +3027,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-24. Исходное начало: 2026-12-25T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-24",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799989427",
+                  "name": "Хакимов Кандил Асламович",
+                  "slots": [
+                    {
+                      "slot_id": "149719",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T09:00:00+03:00",
+                      "planned_end": "2026-12-25T21:00:00+03:00",
+                      "actual_start": "2026-12-25T12:22:45+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 22 минуты",
+                      "late_seconds": 12165,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -3058,7 +3197,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 25,
+              "count": 27,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -3534,6 +3673,52 @@
                       "actual_end": null,
                       "status": "Опоздал на 26 минут",
                       "late_seconds": 1576,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800123151",
+                  "name": "Усманов Магомед Анварович",
+                  "slots": [
+                    {
+                      "slot_id": "191558",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T12:00:00+03:00",
+                      "planned_end": "2026-12-25T23:59:00+03:00",
+                      "actual_start": "2026-12-25T12:24:35+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 24 минуты",
+                      "late_seconds": 1475,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1799989427",
+                  "name": "Хакимов Кандил Асламович",
+                  "slots": [
+                    {
+                      "slot_id": "149719",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-25T09:00:00+03:00",
+                      "planned_end": "2026-12-25T21:00:00+03:00",
+                      "actual_start": "2026-12-25T12:22:45+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 3 часа 22 минуты",
+                      "late_seconds": 12165,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
