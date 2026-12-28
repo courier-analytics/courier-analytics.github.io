@@ -2,7 +2,7 @@
   "shop_id": 8889,
   "records": {
     "2026-12-28": {
-      "generated_at": "2026-12-28T07:50:19.997472+00:00",
+      "generated_at": "2026-12-28T08:20:23.297953+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -264,10 +264,10 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-28T08:00:00+03:00",
                       "planned_end": "2026-12-28T20:00:00+03:00",
-                      "actual_start": null,
+                      "actual_start": "2026-12-28T10:47:29+03:00",
                       "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
+                      "status": "Опоздал на 2 часа 47 минут",
+                      "late_seconds": 10049,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -783,8 +783,8 @@
         },
         "planned_attendance": {
           "aggregate": {
-            "value": 75.0,
-            "numerator": 21,
+            "value": 78.57,
+            "numerator": 22,
             "denominator": 28,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
@@ -792,7 +792,7 @@
           "groups": [
             {
               "title": "Вышли",
-              "count": 21,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -1232,6 +1232,29 @@
                   ]
                 },
                 {
+                  "courier_id": "1800012132",
+                  "name": "Шеров Абдумалик Сайвалиевич",
+                  "slots": [
+                    {
+                      "slot_id": "142738",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-28T08:00:00+03:00",
+                      "planned_end": "2026-12-28T20:00:00+03:00",
+                      "actual_start": "2026-12-28T10:47:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 47 минут",
+                      "late_seconds": 10049,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
                   "courier_id": "1800119813",
                   "name": "Шокаримов Жахонгир Шохсалимович",
                   "slots": [
@@ -1281,7 +1304,7 @@
             },
             {
               "title": "Не вышли по статусу источника",
-              "count": 4,
+              "count": 3,
               "couriers": [
                 {
                   "courier_id": "1800143737",
@@ -1339,29 +1362,6 @@
                       "scope": "8889ДС_ЛиповыйПарк1",
                       "planned_start": "2026-12-28T07:00:00+03:00",
                       "planned_end": "2026-12-28T19:00:00+03:00",
-                      "actual_start": null,
-                      "actual_end": null,
-                      "status": "Не вышел",
-                      "late_seconds": null,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1800012132",
-                  "name": "Шеров Абдумалик Сайвалиевич",
-                  "slots": [
-                    {
-                      "slot_id": "142738",
-                      "slot_type": "limited",
-                      "scope": "8889ДС_ЛиповыйПарк1",
-                      "planned_start": "2026-12-28T08:00:00+03:00",
-                      "planned_end": "2026-12-28T20:00:00+03:00",
                       "actual_start": null,
                       "actual_end": null,
                       "status": "Не вышел",
@@ -1468,16 +1468,16 @@
         },
         "planned_late": {
           "aggregate": {
-            "value": 42.86,
-            "numerator": 9,
-            "denominator": 21,
+            "value": 45.45,
+            "numerator": 10,
+            "denominator": 22,
             "reason": null,
             "basis": "current_limited_bookings_unique_couriers"
           },
           "groups": [
             {
               "title": "Опоздали от 15 минут",
-              "count": 9,
+              "count": 10,
               "couriers": [
                 {
                   "courier_id": "1800122838",
@@ -1631,6 +1631,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 23 минуты",
                       "late_seconds": 1420,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800012132",
+                  "name": "Шеров Абдумалик Сайвалиевич",
+                  "slots": [
+                    {
+                      "slot_id": "142738",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-28T08:00:00+03:00",
+                      "planned_end": "2026-12-28T20:00:00+03:00",
+                      "actual_start": "2026-12-28T10:47:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 47 минут",
+                      "late_seconds": 10049,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -1990,7 +2013,7 @@
           "groups": [
             {
               "title": "Фактически вышли",
-              "count": 21,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2420,6 +2443,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 23 минуты",
                       "late_seconds": 1420,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800012132",
+                  "name": "Шеров Абдумалик Сайвалиевич",
+                  "slots": [
+                    {
+                      "slot_id": "142738",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-28T08:00:00+03:00",
+                      "planned_end": "2026-12-28T20:00:00+03:00",
+                      "actual_start": "2026-12-28T10:47:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 47 минут",
+                      "late_seconds": 10049,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
@@ -2502,7 +2548,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 21,
+              "count": 22,
               "couriers": [
                 {
                   "courier_id": "1800134558",
@@ -2932,6 +2978,29 @@
                       "actual_end": null,
                       "status": "Опоздал на 23 минуты",
                       "late_seconds": 1420,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1800012132",
+                  "name": "Шеров Абдумалик Сайвалиевич",
+                  "slots": [
+                    {
+                      "slot_id": "142738",
+                      "slot_type": "limited",
+                      "scope": "8889ДС_ЛиповыйПарк1",
+                      "planned_start": "2026-12-28T08:00:00+03:00",
+                      "planned_end": "2026-12-28T20:00:00+03:00",
+                      "actual_start": "2026-12-28T10:47:29+03:00",
+                      "actual_end": null,
+                      "status": "Опоздал на 2 часа 47 минут",
+                      "late_seconds": 10049,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
