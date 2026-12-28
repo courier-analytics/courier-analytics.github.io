@@ -232428,7 +232428,7 @@
       }
     },
     "2026-12-27": {
-      "generated_at": "2026-12-28T15:17:25.971309+00:00",
+      "generated_at": "2026-12-28T15:49:05.339906+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -236486,7 +236486,7 @@
       }
     },
     "2026-12-28": {
-      "generated_at": "2026-12-28T15:08:08.304917+00:00",
+      "generated_at": "2026-12-28T15:42:10.115989+00:00",
       "metrics": {
         "shift_marked": {
           "aggregate": {
@@ -236727,7 +236727,7 @@
                       "planned_start": "2026-12-28T07:00:00+03:00",
                       "planned_end": "2026-12-28T23:59:00+03:00",
                       "actual_start": "2026-12-28T06:28:21+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-28T16:29:59+03:00",
                       "status": "Вышел раньше на 31 минута",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -237823,7 +237823,7 @@
                       "planned_start": "2026-12-28T07:00:00+03:00",
                       "planned_end": "2026-12-28T23:59:00+03:00",
                       "actual_start": "2026-12-28T06:28:21+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-28T16:29:59+03:00",
                       "status": "Вышел раньше на 31 минута",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -238582,7 +238582,7 @@
                       "planned_start": "2026-12-28T07:00:00+03:00",
                       "planned_end": "2026-12-28T23:59:00+03:00",
                       "actual_start": "2026-12-28T06:28:21+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-28T16:29:59+03:00",
                       "status": "Вышел раньше на 31 минута",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -239204,7 +239204,7 @@
                       "planned_start": "2026-12-28T07:00:00+03:00",
                       "planned_end": "2026-12-28T23:59:00+03:00",
                       "actual_start": "2026-12-28T06:28:21+03:00",
-                      "actual_end": null,
+                      "actual_end": "2026-12-28T16:29:59+03:00",
                       "status": "Вышел раньше на 31 минута",
                       "late_seconds": 0,
                       "removed_at": null,
@@ -239434,7 +239434,7 @@
             "value": null,
             "numerator": null,
             "denominator": null,
-            "reason": "shift_end_or_final_status_missing",
+            "reason": "completion_history_incomplete",
             "basis": "slot_completion_arrived_by_actual_night_end_date"
           },
           "groups": [
@@ -239445,7 +239445,7 @@
             },
             {
               "title": "Не завершили или ушли раньше",
-              "count": 2,
+              "count": 3,
               "couriers": [
                 {
                   "courier_id": "1800109112",
@@ -239466,6 +239466,29 @@
                       "note": "Начало восстановлено из выгрузки за 2026-12-27. Исходное начало: 2026-12-28T00:00:00+03:00.",
                       "worked_through": null,
                       "shift_start_source_date": "2026-12-27",
+                      "shift_end_source_date": null
+                    }
+                  ]
+                },
+                {
+                  "courier_id": "1699917748",
+                  "name": "Смирнов Станислав Николаевич",
+                  "slots": [
+                    {
+                      "slot_id": "248565",
+                      "slot_type": "limited",
+                      "scope": "7745ДС_Мосфильмовская74",
+                      "planned_start": "2026-12-28T07:00:00+03:00",
+                      "planned_end": "2026-12-28T23:59:00+03:00",
+                      "actual_start": "2026-12-28T06:28:21+03:00",
+                      "actual_end": "2026-12-28T16:29:59+03:00",
+                      "status": "Вышел раньше на 31 минута",
+                      "late_seconds": 0,
+                      "removed_at": null,
+                      "removed_by": null,
+                      "note": "",
+                      "worked_through": null,
+                      "shift_start_source_date": null,
                       "shift_end_source_date": null
                     }
                   ]
@@ -239497,7 +239520,7 @@
             },
             {
               "title": "Нет окончательных данных",
-              "count": 26,
+              "count": 25,
               "couriers": [
                 {
                   "courier_id": "1800128719",
@@ -239881,29 +239904,6 @@
                       "actual_end": null,
                       "status": "Опоздал на 38 минут",
                       "late_seconds": 2286,
-                      "removed_at": null,
-                      "removed_by": null,
-                      "note": "",
-                      "worked_through": null,
-                      "shift_start_source_date": null,
-                      "shift_end_source_date": null
-                    }
-                  ]
-                },
-                {
-                  "courier_id": "1699917748",
-                  "name": "Смирнов Станислав Николаевич",
-                  "slots": [
-                    {
-                      "slot_id": "248565",
-                      "slot_type": "limited",
-                      "scope": "7745ДС_Мосфильмовская74",
-                      "planned_start": "2026-12-28T07:00:00+03:00",
-                      "planned_end": "2026-12-28T23:59:00+03:00",
-                      "actual_start": "2026-12-28T06:28:21+03:00",
-                      "actual_end": null,
-                      "status": "Вышел раньше на 31 минута",
-                      "late_seconds": 0,
                       "removed_at": null,
                       "removed_by": null,
                       "note": "",
